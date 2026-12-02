@@ -1,0 +1,2 @@
+experiment_name,split,epoch,loss,accuracy,macro_precision,macro_recall,macro_f1
+SC-LR01_s42_44ae2704cd13,validation,19,1.6711743354797364,0.48125,0.5043192559597863,0.48125,0.4800655497388633

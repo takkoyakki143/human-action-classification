@@ -1,0 +1,2 @@
+experiment_name,split,epoch,loss,accuracy,macro_precision,macro_recall,macro_f1
+EXP15_erasing_scratch_s42_368e646e47e1,validation,15,1.7682544469833374,0.50625,0.5251879699248121,0.5062500000000001,0.5009476649876206

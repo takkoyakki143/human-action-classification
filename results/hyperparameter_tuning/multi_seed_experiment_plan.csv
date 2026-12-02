@@ -1,0 +1,13 @@
+experiment_id,stage,strategy,preprocessing_id,seed,epochs,batch_size,optimizer,lr,backbone_lr,weight_decay,momentum,scheduler,scheduler_t_max,scheduler_eta_min
+SC-SCH01,3,scratch,3,123,30,32,AdamW,0.001,,0.01,,CosineAnnealingLR,30.0,0.0
+SC-SCH01,3,scratch,3,2026,30,32,AdamW,0.001,,0.01,,CosineAnnealingLR,30.0,0.0
+SC-OPT02,2,scratch,3,123,30,32,AdamW,0.001,,0.01,,None,,
+SC-OPT02,2,scratch,3,2026,30,32,AdamW,0.001,,0.01,,None,,
+FE-OPT01,2,feature_extraction,24,123,30,32,AdamW,0.001,,0.001,,None,,
+FE-OPT01,2,feature_extraction,24,2026,30,32,AdamW,0.001,,0.001,,None,,
+FE-LR02,1,feature_extraction,24,123,30,32,Adam,0.003,,0.0,,None,,
+FE-LR02,1,feature_extraction,24,2026,30,32,Adam,0.003,,0.0,,None,,
+FT-OPT01,2,fine_tuning,24,123,30,32,AdamW,0.001,3e-05,0.001,,None,,
+FT-OPT01,2,fine_tuning,24,2026,30,32,AdamW,0.001,3e-05,0.001,,None,,
+FT-LR01,1,fine_tuning,24,123,30,32,Adam,0.001,3e-05,0.0,,None,,
+FT-LR01,1,fine_tuning,24,2026,30,32,Adam,0.001,3e-05,0.0,,None,,

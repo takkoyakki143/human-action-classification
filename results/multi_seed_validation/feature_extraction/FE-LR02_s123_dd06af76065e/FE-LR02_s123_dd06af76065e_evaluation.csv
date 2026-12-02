@@ -1,0 +1,2 @@
+experiment_name,split,epoch,loss,accuracy,macro_precision,macro_recall,macro_f1
+FE-LR02_s123_dd06af76065e,validation,12,0.30227521657943723,0.91875,0.9192945508242822,0.91875,0.916114336218562

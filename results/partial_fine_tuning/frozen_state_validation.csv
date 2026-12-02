@@ -1,0 +1,5 @@
+﻿experiment_id,frozen_parameter_tensors,changed_frozen_parameters,frozen_buffer_tensors,changed_frozen_buffers,trainable_parameter_tensors,changed_trainable_parameters,trainable_buffer_tensors,changed_trainable_buffers,validation
+FE-BASE,60,0,60,0,2,2,0,0,PASSED
+PFT-01,45,0,45,0,17,17,15,15,PASSED
+PFT-02,30,0,30,0,32,32,30,30,PASSED
+FT-BASE,0,0,0,0,62,62,60,60,PASSED

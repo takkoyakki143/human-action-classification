@@ -1,0 +1,2 @@
+experiment_name,split,epoch,loss,accuracy,macro_precision,macro_recall,macro_f1
+SC-SCH01_s2026_3f767de9259f,validation,29,1.5116093635559082,0.55,0.556420857757639,0.55,0.5385054516401813

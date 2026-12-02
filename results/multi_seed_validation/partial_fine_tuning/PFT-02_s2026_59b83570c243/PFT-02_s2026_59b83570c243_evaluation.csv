@@ -1,0 +1,2 @@
+experiment_name,split,epoch,loss,accuracy,macro_precision,macro_recall,macro_f1
+PFT-02_s2026_59b83570c243,validation,5,0.2981246590614319,0.925,0.9331018518518518,0.925,0.9245130779075348

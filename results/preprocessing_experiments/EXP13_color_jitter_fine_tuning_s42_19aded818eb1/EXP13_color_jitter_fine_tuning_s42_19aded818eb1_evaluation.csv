@@ -1,0 +1,2 @@
+experiment_name,split,epoch,loss,accuracy,macro_precision,macro_recall,macro_f1
+EXP13_color_jitter_fine_tuning_s42_19aded818eb1,validation,17,0.44739173650741576,0.875,0.8771336485152273,0.875,0.8715228238750099

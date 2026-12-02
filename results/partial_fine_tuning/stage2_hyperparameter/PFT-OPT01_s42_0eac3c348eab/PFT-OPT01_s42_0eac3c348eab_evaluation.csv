@@ -1,0 +1,2 @@
+experiment_name,split,epoch,loss,accuracy,macro_precision,macro_recall,macro_f1
+PFT-OPT01_s42_0eac3c348eab,validation,3,0.31210013628005984,0.91875,0.923931623931624,0.91875,0.9159494843871577

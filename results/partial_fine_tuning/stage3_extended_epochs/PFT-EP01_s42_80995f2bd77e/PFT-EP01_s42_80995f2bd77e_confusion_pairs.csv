@@ -1,0 +1,10 @@
+true_class,predicted_class,count
+Throwing Frisbee,Jumping,3
+Running,Throwing Frisbee,2
+Running,Jumping,2
+Jumping,Running,1
+Running,Riding Bike,1
+Running,Riding Horse,1
+Shooting Arrow,Riding Bike,1
+Shooting Arrow,Throwing Frisbee,1
+Throwing Frisbee,Running,1

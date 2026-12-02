@@ -1,0 +1,3 @@
+﻿experiment_id,stage,strategy,preprocessing_id,model,weights,trainable_layers,optimizer,lr,backbone_lr,weight_decay,momentum,scheduler,batch_size,epochs,seed,bn_policy,expected_trainable_params
+PFT-01,1,partial_fine_tuning,24,resnet18,IMAGENET1K_V1,"['layer4', 'fc']",Adam,0.001,0.0001,0.0,,,32,30,42,freeze_non_trainable_bn,8397832
+PFT-02,1,partial_fine_tuning,24,resnet18,IMAGENET1K_V1,"['layer3', 'layer4', 'fc']",Adam,0.001,0.0001,0.0,,,32,30,42,freeze_non_trainable_bn,10497544

@@ -1,0 +1,5 @@
+﻿experiment_id,trainable_layers,total_params,trainable_params,frozen_params,trainable_ratio_pct,optimizer_groups,fc_lr,backbone_lr,validation
+FE-BASE,fc,11180616,4104,11176512,0.0367063854084605,1,0.001,,PASSED
+PFT-01,layer4 + fc,11180616,8397832,2782784,75.11063791118487,2,0.001,0.0001,PASSED
+PFT-02,layer3 + layer4 + fc,11180616,10497544,683072,93.89056917794154,2,0.001,0.0001,PASSED
+FT-BASE,conv1 + bn1 + layer1 + layer2 + layer3 + layer4 + fc,11180616,11180616,0,100.0,2,0.001,0.0001,PASSED

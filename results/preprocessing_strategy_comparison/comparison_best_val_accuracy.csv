@@ -1,0 +1,10 @@
+experiment_id,preprocessing_name,scratch,feature_extraction,fine_tuning
+0,baseline,0.54375,0.88125,0.86875
+1,direct_resize,0.54375,0.90625,0.89375
+2,center_crop,0.54375,0.9125,0.9
+3,padding_256,0.61875,0.8875,0.90625
+4,padding_320,0.5,0.90625,0.90625
+15,erasing,0.50625,0.8875,0.89375
+23,flip_rotation_erasing,0.54375,0.89375,0.9
+24,320_flip_color,0.49375,0.91875,0.90625
+25,320_flip_rotation_color,0.5,0.90625,0.90625

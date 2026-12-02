@@ -1,0 +1,2 @@
+experiment_name,split,epoch,loss,accuracy,macro_precision,macro_recall,macro_f1
+EXP00_baseline_fine_tuning_s2026_faff0d05cebb,validation,21,0.4191199719905853,0.89375,0.8958521963670705,0.89375,0.8913503735122089

@@ -1,0 +1,27 @@
+{
+  "experiment_name": "SC-SCH01_s42_a9f3dcbee21d",
+  "experiment": {
+    "experiment_id": "SC-SCH01",
+    "stage": 3,
+    "strategy": "scratch",
+    "preprocessing_id": 3,
+    "model": "resnet18",
+    "weights": null,
+    "optimizer": "AdamW",
+    "lr": 0.001,
+    "backbone_lr": null,
+    "weight_decay": 0.01,
+    "momentum": null,
+    "scheduler": {
+      "name": "CosineAnnealingLR",
+      "T_max": 30,
+      "eta_min": 0.0
+    },
+    "batch_size": 32,
+    "epochs": 30,
+    "seed": 42,
+    "freeze_backbone_bn": false
+  },
+  "error_type": "ValueError",
+  "error_message": "{'name': 'CosineAnnealingLR', 'T_max': 30, 'eta_min': 0.0}"
+}

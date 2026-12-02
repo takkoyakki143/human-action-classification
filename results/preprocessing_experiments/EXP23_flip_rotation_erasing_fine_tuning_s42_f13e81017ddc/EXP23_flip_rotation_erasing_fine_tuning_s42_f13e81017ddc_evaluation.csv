@@ -1,0 +1,2 @@
+experiment_name,split,epoch,loss,accuracy,macro_precision,macro_recall,macro_f1
+EXP23_flip_rotation_erasing_fine_tuning_s42_f13e81017ddc,validation,19,0.48345556259155276,0.9,0.9085505997270703,0.8999999999999999,0.9010602606977558

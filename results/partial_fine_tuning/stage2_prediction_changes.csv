@@ -1,0 +1,4 @@
+﻿experiment_id,correct_to_correct,wrong_to_correct,correct_to_wrong,wrong_to_wrong,changed_predictions,prediction_agreement
+PFT-LR01,146,1,1,12,3,0.98125
+PFT-OPT01,147,0,0,13,0,1.0
+PFT-02,143,4,4,9,8,0.95

@@ -1,0 +1,2 @@
+original_30epoch_best_f1,extended_first30_best_f1,additional20_best_f1,extended_50epoch_best_f1,additional20_best_epoch,best_f1_gain_vs_original_pp,best_f1_gain_vs_first30_pp,new_best_after_epoch30,mean_f1_change_pp,additional_training_time_sec
+0.9171607614322633,0.9171607614322633,0.916990894927352,0.9171607614322633,31,0.0,0.0,False,0.1936612540421101,152.25274639997224

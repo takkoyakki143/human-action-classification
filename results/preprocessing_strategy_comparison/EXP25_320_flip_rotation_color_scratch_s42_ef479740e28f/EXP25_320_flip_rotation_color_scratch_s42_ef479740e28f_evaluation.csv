@@ -1,0 +1,2 @@
+experiment_name,split,epoch,loss,accuracy,macro_precision,macro_recall,macro_f1
+EXP25_320_flip_rotation_color_scratch_s42_ef479740e28f,validation,30,1.646185564994812,0.5,0.5568674728049728,0.5,0.48698501366235014

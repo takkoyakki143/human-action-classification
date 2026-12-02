@@ -1,0 +1,358 @@
+true_class,predicted_class,count,training_strategy,experiment_id,seed
+Throwing Frisbee,Shooting Arrow,3,feature_extraction,FE-LR02,42
+Running,Jumping,2,feature_extraction,FE-LR02,42
+Running,Riding Horse,2,feature_extraction,FE-LR02,42
+Running,Throwing Frisbee,2,feature_extraction,FE-LR02,42
+Running,Riding Bike,1,feature_extraction,FE-LR02,42
+Jumping,Climbing,1,feature_extraction,FE-LR02,42
+Climbing,Jumping,1,feature_extraction,FE-LR02,42
+Throwing Frisbee,Running,1,feature_extraction,FE-LR02,42
+Throwing Frisbee,Shooting Arrow,3,feature_extraction,FE-LR02,123
+Running,Riding Horse,2,feature_extraction,FE-LR02,123
+Running,Jumping,2,feature_extraction,FE-LR02,123
+Climbing,Jumping,1,feature_extraction,FE-LR02,123
+Jumping,Climbing,1,feature_extraction,FE-LR02,123
+Running,Riding Bike,1,feature_extraction,FE-LR02,123
+Jumping,Running,1,feature_extraction,FE-LR02,123
+Running,Throwing Frisbee,1,feature_extraction,FE-LR02,123
+Throwing Frisbee,Running,1,feature_extraction,FE-LR02,123
+Throwing Frisbee,Shooting Arrow,2,feature_extraction,FE-LR02,2026
+Throwing Frisbee,Running,2,feature_extraction,FE-LR02,2026
+Running,Throwing Frisbee,2,feature_extraction,FE-LR02,2026
+Jumping,Climbing,1,feature_extraction,FE-LR02,2026
+Riding Bike,Climbing,1,feature_extraction,FE-LR02,2026
+Running,Climbing,1,feature_extraction,FE-LR02,2026
+Running,Riding Horse,1,feature_extraction,FE-LR02,2026
+Running,Riding Bike,1,feature_extraction,FE-LR02,2026
+Running,Jumping,1,feature_extraction,FE-LR02,2026
+Throwing Frisbee,Jumping,1,feature_extraction,FE-LR02,2026
+Throwing Frisbee,Shooting Arrow,3,feature_extraction,FE-OPT01,42
+Running,Riding Horse,2,feature_extraction,FE-OPT01,42
+Running,Jumping,2,feature_extraction,FE-OPT01,42
+Climbing,Jumping,1,feature_extraction,FE-OPT01,42
+Jumping,Climbing,1,feature_extraction,FE-OPT01,42
+Running,Riding Bike,1,feature_extraction,FE-OPT01,42
+Running,Shooting Arrow,1,feature_extraction,FE-OPT01,42
+Running,Throwing Frisbee,1,feature_extraction,FE-OPT01,42
+Throwing Frisbee,Running,1,feature_extraction,FE-OPT01,42
+Throwing Frisbee,Shooting Arrow,3,feature_extraction,FE-OPT01,123
+Running,Throwing Frisbee,2,feature_extraction,FE-OPT01,123
+Running,Jumping,2,feature_extraction,FE-OPT01,123
+Running,Riding Horse,2,feature_extraction,FE-OPT01,123
+Climbing,Jumping,1,feature_extraction,FE-OPT01,123
+Running,Riding Bike,1,feature_extraction,FE-OPT01,123
+Jumping,Climbing,1,feature_extraction,FE-OPT01,123
+Throwing Frisbee,Jumping,1,feature_extraction,FE-OPT01,123
+Throwing Frisbee,Running,1,feature_extraction,FE-OPT01,123
+Running,Riding Horse,3,feature_extraction,FE-OPT01,2026
+Throwing Frisbee,Shooting Arrow,3,feature_extraction,FE-OPT01,2026
+Running,Throwing Frisbee,2,feature_extraction,FE-OPT01,2026
+Throwing Frisbee,Running,2,feature_extraction,FE-OPT01,2026
+Running,Riding Bike,1,feature_extraction,FE-OPT01,2026
+Jumping,Climbing,1,feature_extraction,FE-OPT01,2026
+Running,Jumping,1,feature_extraction,FE-OPT01,2026
+Running,Jumping,3,fine_tuning,FT-LR01,42
+Throwing Frisbee,Jumping,3,fine_tuning,FT-LR01,42
+Jumping,Shooting Arrow,1,fine_tuning,FT-LR01,42
+Riding Horse,Jumping,1,fine_tuning,FT-LR01,42
+Riding Bike,Climbing,1,fine_tuning,FT-LR01,42
+Running,Riding Bike,1,fine_tuning,FT-LR01,42
+Running,Riding Horse,1,fine_tuning,FT-LR01,42
+Running,Throwing Frisbee,1,fine_tuning,FT-LR01,42
+Throwing Frisbee,Running,1,fine_tuning,FT-LR01,42
+Jumping,Shooting Arrow,2,fine_tuning,FT-LR01,123
+Running,Jumping,2,fine_tuning,FT-LR01,123
+Throwing Frisbee,Jumping,2,fine_tuning,FT-LR01,123
+Riding Bike,Climbing,1,fine_tuning,FT-LR01,123
+Running,Riding Horse,1,fine_tuning,FT-LR01,123
+Running,Riding Bike,1,fine_tuning,FT-LR01,123
+Running,Shooting Arrow,1,fine_tuning,FT-LR01,123
+Running,Throwing Frisbee,1,fine_tuning,FT-LR01,123
+Throwing Frisbee,Running,1,fine_tuning,FT-LR01,123
+Throwing Frisbee,Shooting Arrow,1,fine_tuning,FT-LR01,123
+Running,Jumping,4,fine_tuning,FT-LR01,2026
+Throwing Frisbee,Jumping,3,fine_tuning,FT-LR01,2026
+Riding Bike,Climbing,1,fine_tuning,FT-LR01,2026
+Jumping,Running,1,fine_tuning,FT-LR01,2026
+Running,Riding Bike,1,fine_tuning,FT-LR01,2026
+Running,Throwing Frisbee,1,fine_tuning,FT-LR01,2026
+Shooting Arrow,Throwing Frisbee,1,fine_tuning,FT-LR01,2026
+Throwing Frisbee,Running,1,fine_tuning,FT-LR01,2026
+Running,Jumping,3,fine_tuning,FT-OPT01,42
+Throwing Frisbee,Jumping,3,fine_tuning,FT-OPT01,42
+Jumping,Shooting Arrow,1,fine_tuning,FT-OPT01,42
+Riding Horse,Jumping,1,fine_tuning,FT-OPT01,42
+Riding Bike,Climbing,1,fine_tuning,FT-OPT01,42
+Running,Riding Bike,1,fine_tuning,FT-OPT01,42
+Running,Riding Horse,1,fine_tuning,FT-OPT01,42
+Running,Throwing Frisbee,1,fine_tuning,FT-OPT01,42
+Throwing Frisbee,Running,1,fine_tuning,FT-OPT01,42
+Jumping,Shooting Arrow,2,fine_tuning,FT-OPT01,123
+Running,Jumping,2,fine_tuning,FT-OPT01,123
+Throwing Frisbee,Jumping,2,fine_tuning,FT-OPT01,123
+Riding Bike,Climbing,1,fine_tuning,FT-OPT01,123
+Running,Riding Horse,1,fine_tuning,FT-OPT01,123
+Running,Riding Bike,1,fine_tuning,FT-OPT01,123
+Running,Shooting Arrow,1,fine_tuning,FT-OPT01,123
+Running,Throwing Frisbee,1,fine_tuning,FT-OPT01,123
+Throwing Frisbee,Running,1,fine_tuning,FT-OPT01,123
+Throwing Frisbee,Shooting Arrow,1,fine_tuning,FT-OPT01,123
+Running,Jumping,4,fine_tuning,FT-OPT01,2026
+Throwing Frisbee,Jumping,3,fine_tuning,FT-OPT01,2026
+Riding Bike,Climbing,1,fine_tuning,FT-OPT01,2026
+Jumping,Running,1,fine_tuning,FT-OPT01,2026
+Running,Riding Bike,1,fine_tuning,FT-OPT01,2026
+Running,Throwing Frisbee,1,fine_tuning,FT-OPT01,2026
+Shooting Arrow,Throwing Frisbee,1,fine_tuning,FT-OPT01,2026
+Throwing Frisbee,Running,1,fine_tuning,FT-OPT01,2026
+Throwing Frisbee,Jumping,3,partial_fine_tuning,PFT-02,42
+Running,Throwing Frisbee,2,partial_fine_tuning,PFT-02,42
+Running,Jumping,2,partial_fine_tuning,PFT-02,42
+Jumping,Running,1,partial_fine_tuning,PFT-02,42
+Running,Riding Bike,1,partial_fine_tuning,PFT-02,42
+Running,Riding Horse,1,partial_fine_tuning,PFT-02,42
+Shooting Arrow,Riding Bike,1,partial_fine_tuning,PFT-02,42
+Shooting Arrow,Throwing Frisbee,1,partial_fine_tuning,PFT-02,42
+Throwing Frisbee,Running,1,partial_fine_tuning,PFT-02,42
+Running,Jumping,3,partial_fine_tuning,PFT-02,123
+Running,Throwing Frisbee,2,partial_fine_tuning,PFT-02,123
+Throwing Frisbee,Jumping,2,partial_fine_tuning,PFT-02,123
+Riding Bike,Jumping,1,partial_fine_tuning,PFT-02,123
+Running,Riding Bike,1,partial_fine_tuning,PFT-02,123
+Shooting Arrow,Throwing Frisbee,1,partial_fine_tuning,PFT-02,123
+Throwing Frisbee,Running,1,partial_fine_tuning,PFT-02,123
+Throwing Frisbee,Shooting Arrow,1,partial_fine_tuning,PFT-02,123
+Running,Jumping,5,partial_fine_tuning,PFT-02,2026
+Throwing Frisbee,Jumping,2,partial_fine_tuning,PFT-02,2026
+Jumping,Running,1,partial_fine_tuning,PFT-02,2026
+Riding Bike,Jumping,1,partial_fine_tuning,PFT-02,2026
+Running,Riding Bike,1,partial_fine_tuning,PFT-02,2026
+Running,Throwing Frisbee,1,partial_fine_tuning,PFT-02,2026
+Throwing Frisbee,Running,1,partial_fine_tuning,PFT-02,2026
+Running,Jumping,3,partial_fine_tuning,PFT-LR01,42
+Throwing Frisbee,Jumping,3,partial_fine_tuning,PFT-LR01,42
+Running,Throwing Frisbee,2,partial_fine_tuning,PFT-LR01,42
+Riding Horse,Jumping,1,partial_fine_tuning,PFT-LR01,42
+Running,Riding Horse,1,partial_fine_tuning,PFT-LR01,42
+Running,Riding Bike,1,partial_fine_tuning,PFT-LR01,42
+Shooting Arrow,Throwing Frisbee,1,partial_fine_tuning,PFT-LR01,42
+Throwing Frisbee,Running,1,partial_fine_tuning,PFT-LR01,42
+Running,Jumping,4,partial_fine_tuning,PFT-LR01,123
+Throwing Frisbee,Jumping,2,partial_fine_tuning,PFT-LR01,123
+Running,Riding Horse,1,partial_fine_tuning,PFT-LR01,123
+Running,Riding Bike,1,partial_fine_tuning,PFT-LR01,123
+Running,Throwing Frisbee,1,partial_fine_tuning,PFT-LR01,123
+Shooting Arrow,Throwing Frisbee,1,partial_fine_tuning,PFT-LR01,123
+Throwing Frisbee,Running,1,partial_fine_tuning,PFT-LR01,123
+Throwing Frisbee,Shooting Arrow,1,partial_fine_tuning,PFT-LR01,123
+Running,Jumping,4,partial_fine_tuning,PFT-LR01,2026
+Throwing Frisbee,Jumping,3,partial_fine_tuning,PFT-LR01,2026
+Running,Throwing Frisbee,2,partial_fine_tuning,PFT-LR01,2026
+Jumping,Riding Bike,1,partial_fine_tuning,PFT-LR01,2026
+Running,Riding Bike,1,partial_fine_tuning,PFT-LR01,2026
+Throwing Frisbee,Running,1,partial_fine_tuning,PFT-LR01,2026
+Riding Horse,Riding Bike,6,scratch,SC-OPT02,42
+Jumping,Shooting Arrow,4,scratch,SC-OPT02,42
+Riding Horse,Jumping,3,scratch,SC-OPT02,42
+Jumping,Running,3,scratch,SC-OPT02,42
+Jumping,Riding Horse,3,scratch,SC-OPT02,42
+Throwing Frisbee,Shooting Arrow,3,scratch,SC-OPT02,42
+Running,Shooting Arrow,2,scratch,SC-OPT02,42
+Running,Rowing Boat,2,scratch,SC-OPT02,42
+Jumping,Rowing Boat,2,scratch,SC-OPT02,42
+Running,Throwing Frisbee,2,scratch,SC-OPT02,42
+Shooting Arrow,Riding Horse,2,scratch,SC-OPT02,42
+Throwing Frisbee,Running,2,scratch,SC-OPT02,42
+Shooting Arrow,Running,2,scratch,SC-OPT02,42
+Climbing,Jumping,1,scratch,SC-OPT02,42
+Riding Bike,Climbing,1,scratch,SC-OPT02,42
+Climbing,Shooting Arrow,1,scratch,SC-OPT02,42
+Climbing,Throwing Frisbee,1,scratch,SC-OPT02,42
+Running,Climbing,1,scratch,SC-OPT02,42
+Rowing Boat,Riding Horse,1,scratch,SC-OPT02,42
+Riding Horse,Shooting Arrow,1,scratch,SC-OPT02,42
+Riding Horse,Running,1,scratch,SC-OPT02,42
+Riding Bike,Riding Horse,1,scratch,SC-OPT02,42
+Riding Horse,Climbing,1,scratch,SC-OPT02,42
+Jumping,Throwing Frisbee,1,scratch,SC-OPT02,42
+Running,Jumping,1,scratch,SC-OPT02,42
+Shooting Arrow,Riding Bike,1,scratch,SC-OPT02,42
+Shooting Arrow,Climbing,1,scratch,SC-OPT02,42
+Running,Riding Bike,1,scratch,SC-OPT02,42
+Running,Riding Horse,1,scratch,SC-OPT02,42
+Throwing Frisbee,Climbing,1,scratch,SC-OPT02,42
+Shooting Arrow,Throwing Frisbee,1,scratch,SC-OPT02,42
+Throwing Frisbee,Riding Horse,1,scratch,SC-OPT02,42
+Throwing Frisbee,Jumping,1,scratch,SC-OPT02,42
+Riding Horse,Riding Bike,5,scratch,SC-OPT02,123
+Throwing Frisbee,Running,4,scratch,SC-OPT02,123
+Riding Horse,Rowing Boat,4,scratch,SC-OPT02,123
+Shooting Arrow,Riding Horse,4,scratch,SC-OPT02,123
+Running,Throwing Frisbee,4,scratch,SC-OPT02,123
+Jumping,Shooting Arrow,3,scratch,SC-OPT02,123
+Jumping,Riding Horse,3,scratch,SC-OPT02,123
+Climbing,Jumping,2,scratch,SC-OPT02,123
+Riding Bike,Riding Horse,2,scratch,SC-OPT02,123
+Running,Jumping,2,scratch,SC-OPT02,123
+Running,Rowing Boat,2,scratch,SC-OPT02,123
+Shooting Arrow,Climbing,2,scratch,SC-OPT02,123
+Running,Shooting Arrow,2,scratch,SC-OPT02,123
+Running,Riding Bike,2,scratch,SC-OPT02,123
+Riding Horse,Jumping,2,scratch,SC-OPT02,123
+Jumping,Running,2,scratch,SC-OPT02,123
+Jumping,Throwing Frisbee,2,scratch,SC-OPT02,123
+Throwing Frisbee,Riding Horse,2,scratch,SC-OPT02,123
+Shooting Arrow,Jumping,2,scratch,SC-OPT02,123
+Riding Horse,Running,1,scratch,SC-OPT02,123
+Riding Bike,Shooting Arrow,1,scratch,SC-OPT02,123
+Jumping,Rowing Boat,1,scratch,SC-OPT02,123
+Jumping,Riding Bike,1,scratch,SC-OPT02,123
+Jumping,Climbing,1,scratch,SC-OPT02,123
+Riding Bike,Climbing,1,scratch,SC-OPT02,123
+Rowing Boat,Running,1,scratch,SC-OPT02,123
+Riding Horse,Shooting Arrow,1,scratch,SC-OPT02,123
+Running,Climbing,1,scratch,SC-OPT02,123
+Rowing Boat,Shooting Arrow,1,scratch,SC-OPT02,123
+Shooting Arrow,Throwing Frisbee,1,scratch,SC-OPT02,123
+Shooting Arrow,Running,1,scratch,SC-OPT02,123
+Throwing Frisbee,Jumping,1,scratch,SC-OPT02,123
+Throwing Frisbee,Shooting Arrow,1,scratch,SC-OPT02,123
+Riding Horse,Jumping,5,scratch,SC-OPT02,2026
+Riding Horse,Running,4,scratch,SC-OPT02,2026
+Climbing,Riding Bike,4,scratch,SC-OPT02,2026
+Shooting Arrow,Running,4,scratch,SC-OPT02,2026
+Throwing Frisbee,Shooting Arrow,4,scratch,SC-OPT02,2026
+Running,Throwing Frisbee,3,scratch,SC-OPT02,2026
+Shooting Arrow,Riding Bike,3,scratch,SC-OPT02,2026
+Jumping,Throwing Frisbee,3,scratch,SC-OPT02,2026
+Riding Horse,Riding Bike,3,scratch,SC-OPT02,2026
+Jumping,Riding Bike,3,scratch,SC-OPT02,2026
+Jumping,Running,3,scratch,SC-OPT02,2026
+Running,Riding Bike,3,scratch,SC-OPT02,2026
+Running,Jumping,3,scratch,SC-OPT02,2026
+Throwing Frisbee,Running,3,scratch,SC-OPT02,2026
+Shooting Arrow,Riding Horse,3,scratch,SC-OPT02,2026
+Throwing Frisbee,Jumping,2,scratch,SC-OPT02,2026
+Shooting Arrow,Throwing Frisbee,2,scratch,SC-OPT02,2026
+Rowing Boat,Jumping,2,scratch,SC-OPT02,2026
+Jumping,Riding Horse,2,scratch,SC-OPT02,2026
+Throwing Frisbee,Riding Horse,2,scratch,SC-OPT02,2026
+Running,Shooting Arrow,2,scratch,SC-OPT02,2026
+Climbing,Riding Horse,1,scratch,SC-OPT02,2026
+Climbing,Jumping,1,scratch,SC-OPT02,2026
+Climbing,Running,1,scratch,SC-OPT02,2026
+Climbing,Shooting Arrow,1,scratch,SC-OPT02,2026
+Riding Bike,Riding Horse,1,scratch,SC-OPT02,2026
+Riding Bike,Rowing Boat,1,scratch,SC-OPT02,2026
+Rowing Boat,Throwing Frisbee,1,scratch,SC-OPT02,2026
+Rowing Boat,Shooting Arrow,1,scratch,SC-OPT02,2026
+Rowing Boat,Riding Bike,1,scratch,SC-OPT02,2026
+Riding Bike,Throwing Frisbee,1,scratch,SC-OPT02,2026
+Shooting Arrow,Jumping,1,scratch,SC-OPT02,2026
+Running,Riding Horse,1,scratch,SC-OPT02,2026
+Running,Climbing,1,scratch,SC-OPT02,2026
+Throwing Frisbee,Riding Bike,1,scratch,SC-OPT02,2026
+Running,Throwing Frisbee,4,scratch,SC-SCH01,42
+Riding Horse,Riding Bike,4,scratch,SC-SCH01,42
+Riding Horse,Jumping,3,scratch,SC-SCH01,42
+Shooting Arrow,Running,3,scratch,SC-SCH01,42
+Jumping,Shooting Arrow,3,scratch,SC-SCH01,42
+Jumping,Riding Horse,3,scratch,SC-SCH01,42
+Running,Shooting Arrow,3,scratch,SC-SCH01,42
+Jumping,Running,3,scratch,SC-SCH01,42
+Running,Jumping,2,scratch,SC-SCH01,42
+Shooting Arrow,Throwing Frisbee,2,scratch,SC-SCH01,42
+Running,Rowing Boat,2,scratch,SC-SCH01,42
+Throwing Frisbee,Jumping,2,scratch,SC-SCH01,42
+Throwing Frisbee,Running,2,scratch,SC-SCH01,42
+Climbing,Jumping,1,scratch,SC-SCH01,42
+Climbing,Riding Bike,1,scratch,SC-SCH01,42
+Climbing,Throwing Frisbee,1,scratch,SC-SCH01,42
+Jumping,Rowing Boat,1,scratch,SC-SCH01,42
+Climbing,Riding Horse,1,scratch,SC-SCH01,42
+Riding Horse,Shooting Arrow,1,scratch,SC-SCH01,42
+Riding Horse,Running,1,scratch,SC-SCH01,42
+Riding Horse,Rowing Boat,1,scratch,SC-SCH01,42
+Riding Horse,Climbing,1,scratch,SC-SCH01,42
+Riding Bike,Running,1,scratch,SC-SCH01,42
+Riding Bike,Shooting Arrow,1,scratch,SC-SCH01,42
+Riding Bike,Riding Horse,1,scratch,SC-SCH01,42
+Riding Bike,Rowing Boat,1,scratch,SC-SCH01,42
+Shooting Arrow,Jumping,1,scratch,SC-SCH01,42
+Shooting Arrow,Climbing,1,scratch,SC-SCH01,42
+Running,Climbing,1,scratch,SC-SCH01,42
+Rowing Boat,Riding Horse,1,scratch,SC-SCH01,42
+Throwing Frisbee,Climbing,1,scratch,SC-SCH01,42
+Shooting Arrow,Riding Horse,1,scratch,SC-SCH01,42
+Throwing Frisbee,Riding Horse,1,scratch,SC-SCH01,42
+Throwing Frisbee,Shooting Arrow,1,scratch,SC-SCH01,42
+Throwing Frisbee,Running,4,scratch,SC-SCH01,123
+Riding Horse,Riding Bike,4,scratch,SC-SCH01,123
+Jumping,Shooting Arrow,4,scratch,SC-SCH01,123
+Running,Rowing Boat,4,scratch,SC-SCH01,123
+Throwing Frisbee,Shooting Arrow,3,scratch,SC-SCH01,123
+Riding Horse,Rowing Boat,3,scratch,SC-SCH01,123
+Throwing Frisbee,Riding Horse,3,scratch,SC-SCH01,123
+Riding Bike,Rowing Boat,3,scratch,SC-SCH01,123
+Jumping,Running,3,scratch,SC-SCH01,123
+Jumping,Throwing Frisbee,3,scratch,SC-SCH01,123
+Jumping,Riding Horse,3,scratch,SC-SCH01,123
+Shooting Arrow,Running,2,scratch,SC-SCH01,123
+Shooting Arrow,Riding Horse,2,scratch,SC-SCH01,123
+Climbing,Riding Bike,2,scratch,SC-SCH01,123
+Shooting Arrow,Riding Bike,2,scratch,SC-SCH01,123
+Riding Horse,Jumping,2,scratch,SC-SCH01,123
+Running,Throwing Frisbee,2,scratch,SC-SCH01,123
+Running,Riding Horse,2,scratch,SC-SCH01,123
+Riding Horse,Shooting Arrow,2,scratch,SC-SCH01,123
+Climbing,Riding Horse,1,scratch,SC-SCH01,123
+Climbing,Jumping,1,scratch,SC-SCH01,123
+Riding Horse,Climbing,1,scratch,SC-SCH01,123
+Riding Horse,Running,1,scratch,SC-SCH01,123
+Jumping,Rowing Boat,1,scratch,SC-SCH01,123
+Climbing,Throwing Frisbee,1,scratch,SC-SCH01,123
+Riding Bike,Climbing,1,scratch,SC-SCH01,123
+Riding Bike,Shooting Arrow,1,scratch,SC-SCH01,123
+Rowing Boat,Riding Horse,1,scratch,SC-SCH01,123
+Shooting Arrow,Climbing,1,scratch,SC-SCH01,123
+Running,Jumping,1,scratch,SC-SCH01,123
+Running,Riding Bike,1,scratch,SC-SCH01,123
+Running,Climbing,1,scratch,SC-SCH01,123
+Running,Shooting Arrow,1,scratch,SC-SCH01,123
+Shooting Arrow,Jumping,1,scratch,SC-SCH01,123
+Throwing Frisbee,Jumping,1,scratch,SC-SCH01,123
+Riding Horse,Riding Bike,5,scratch,SC-SCH01,2026
+Shooting Arrow,Throwing Frisbee,5,scratch,SC-SCH01,2026
+Riding Horse,Jumping,4,scratch,SC-SCH01,2026
+Running,Throwing Frisbee,4,scratch,SC-SCH01,2026
+Throwing Frisbee,Shooting Arrow,4,scratch,SC-SCH01,2026
+Running,Jumping,4,scratch,SC-SCH01,2026
+Jumping,Throwing Frisbee,4,scratch,SC-SCH01,2026
+Throwing Frisbee,Jumping,3,scratch,SC-SCH01,2026
+Running,Riding Bike,3,scratch,SC-SCH01,2026
+Climbing,Riding Bike,3,scratch,SC-SCH01,2026
+Riding Horse,Running,3,scratch,SC-SCH01,2026
+Riding Bike,Rowing Boat,2,scratch,SC-SCH01,2026
+Jumping,Riding Bike,2,scratch,SC-SCH01,2026
+Running,Shooting Arrow,2,scratch,SC-SCH01,2026
+Shooting Arrow,Jumping,2,scratch,SC-SCH01,2026
+Jumping,Running,2,scratch,SC-SCH01,2026
+Jumping,Riding Horse,2,scratch,SC-SCH01,2026
+Climbing,Running,1,scratch,SC-SCH01,2026
+Climbing,Jumping,1,scratch,SC-SCH01,2026
+Rowing Boat,Throwing Frisbee,1,scratch,SC-SCH01,2026
+Rowing Boat,Running,1,scratch,SC-SCH01,2026
+Riding Horse,Shooting Arrow,1,scratch,SC-SCH01,2026
+Riding Horse,Rowing Boat,1,scratch,SC-SCH01,2026
+Riding Bike,Throwing Frisbee,1,scratch,SC-SCH01,2026
+Climbing,Shooting Arrow,1,scratch,SC-SCH01,2026
+Jumping,Rowing Boat,1,scratch,SC-SCH01,2026
+Riding Bike,Running,1,scratch,SC-SCH01,2026
+Running,Rowing Boat,1,scratch,SC-SCH01,2026
+Running,Riding Horse,1,scratch,SC-SCH01,2026
+Running,Climbing,1,scratch,SC-SCH01,2026
+Shooting Arrow,Riding Bike,1,scratch,SC-SCH01,2026
+Shooting Arrow,Running,1,scratch,SC-SCH01,2026
+Shooting Arrow,Riding Horse,1,scratch,SC-SCH01,2026
+Throwing Frisbee,Climbing,1,scratch,SC-SCH01,2026
+Throwing Frisbee,Riding Bike,1,scratch,SC-SCH01,2026

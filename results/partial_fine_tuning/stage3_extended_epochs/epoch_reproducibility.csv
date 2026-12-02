@@ -1,0 +1,9 @@
+metric,mean_absolute_diff,max_absolute_diff,all_close
+train_loss,0.0,0.0,True
+train_accuracy,0.0,0.0,True
+train_f1,0.0,0.0,True
+val_loss,0.0,0.0,True
+val_accuracy,0.0,0.0,True
+val_f1,0.0,0.0,True
+lr,0.0,0.0,True
+backbone_lr,0.0,0.0,True

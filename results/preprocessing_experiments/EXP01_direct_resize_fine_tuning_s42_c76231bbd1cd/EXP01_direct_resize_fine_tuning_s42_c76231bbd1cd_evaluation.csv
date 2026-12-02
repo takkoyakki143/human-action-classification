@@ -1,0 +1,2 @@
+experiment_name,split,epoch,loss,accuracy,macro_precision,macro_recall,macro_f1
+EXP01_direct_resize_fine_tuning_s42_c76231bbd1cd,validation,9,0.38720362186431884,0.89375,0.89592296248643,0.89375,0.8932290286590672

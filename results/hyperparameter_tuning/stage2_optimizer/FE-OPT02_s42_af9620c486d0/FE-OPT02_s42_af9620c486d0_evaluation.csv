@@ -1,0 +1,2 @@
+experiment_name,split,epoch,loss,accuracy,macro_precision,macro_recall,macro_f1
+FE-OPT02_s42_af9620c486d0,validation,25,0.32692165970802306,0.91875,0.9222736822001527,0.91875,0.9151767836936416

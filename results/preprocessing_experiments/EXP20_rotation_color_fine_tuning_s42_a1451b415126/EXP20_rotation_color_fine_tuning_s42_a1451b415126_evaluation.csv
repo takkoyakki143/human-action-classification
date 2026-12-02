@@ -1,0 +1,2 @@
+experiment_name,split,epoch,loss,accuracy,macro_precision,macro_recall,macro_f1
+EXP20_rotation_color_fine_tuning_s42_a1451b415126,validation,5,0.3848444640636444,0.89375,0.8976824162679427,0.89375,0.8926302863802864

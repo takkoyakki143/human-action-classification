@@ -1,0 +1,2 @@
+experiment_name,split,epoch,loss,accuracy,macro_precision,macro_recall,macro_f1
+FT-SCH01_s42_1b521d06b3f5,validation,10,0.30452323853969576,0.91875,0.926255117431588,0.91875,0.9177714166977158

@@ -1,0 +1,2 @@
+experiment_id,strategy,seed,error_type,error_message
+SC-SCH01,scratch,42,ValueError,"{'name': 'CosineAnnealingLR', 'T_max': 30, 'eta_min': 0.0}"

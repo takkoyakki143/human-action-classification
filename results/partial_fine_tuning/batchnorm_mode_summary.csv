@@ -1,0 +1,5 @@
+﻿experiment_id,Train,Eval,Total
+FE-BASE,0,20,20
+PFT-01,5,15,20
+PFT-02,10,10,20
+FT-BASE,20,0,20

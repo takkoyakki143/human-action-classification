@@ -1,0 +1,2 @@
+experiment_name,split,epoch,loss,accuracy,macro_precision,macro_recall,macro_f1
+FT-LR04_s42_8686a17b3b1d,validation,21,0.30324414372444153,0.90625,0.9139742384808174,0.90625,0.9069033748447852

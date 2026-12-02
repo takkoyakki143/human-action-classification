@@ -1,0 +1,12 @@
+experiment_id,stage,strategy,preprocessing_id,model,weights,optimizer,lr,backbone_lr,weight_decay,momentum,scheduler,batch_size,epochs,seed,freeze_backbone_bn
+SC-OPT01,2,scratch,3,resnet18,,AdamW,0.001,,0.001,,,32,30,42,False
+SC-OPT02,2,scratch,3,resnet18,,AdamW,0.001,,0.01,,,32,30,42,False
+SC-OPT03,2,scratch,3,resnet18,,AdamW,0.0003,,0.001,,,32,30,42,False
+SC-OPT04,2,scratch,3,resnet18,,SGD,0.01,,0.0,0.9,,32,30,42,False
+SC-OPT05,2,scratch,3,resnet18,,SGD,0.03,,0.0,0.9,,32,30,42,False
+FE-OPT01,2,feature_extraction,24,resnet18,IMAGENET1K_V1,AdamW,0.001,,0.001,,,32,30,42,True
+FE-OPT02,2,feature_extraction,24,resnet18,IMAGENET1K_V1,AdamW,0.001,,0.01,,,32,30,42,True
+FE-OPT03,2,feature_extraction,24,resnet18,IMAGENET1K_V1,AdamW,0.0003,,0.01,,,32,30,42,True
+FT-OPT01,2,fine_tuning,24,resnet18,IMAGENET1K_V1,AdamW,0.001,3e-05,0.001,,,32,30,42,False
+FT-OPT02,2,fine_tuning,24,resnet18,IMAGENET1K_V1,AdamW,0.001,3e-05,0.01,,,32,30,42,False
+FT-OPT03,2,fine_tuning,24,resnet18,IMAGENET1K_V1,AdamW,0.0003,9e-06,0.01,,,32,30,42,False

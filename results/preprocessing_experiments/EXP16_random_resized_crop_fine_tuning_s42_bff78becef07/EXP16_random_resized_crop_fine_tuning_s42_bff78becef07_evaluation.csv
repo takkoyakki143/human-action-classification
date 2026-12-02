@@ -1,0 +1,2 @@
+experiment_name,split,epoch,loss,accuracy,macro_precision,macro_recall,macro_f1
+EXP16_random_resized_crop_fine_tuning_s42_bff78becef07,validation,4,0.43878668546676636,0.8875,0.9037288079800951,0.8875,0.8882248670702674

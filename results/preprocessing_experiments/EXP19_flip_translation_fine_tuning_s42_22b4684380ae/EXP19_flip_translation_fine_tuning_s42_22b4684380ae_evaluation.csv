@@ -1,0 +1,2 @@
+experiment_name,split,epoch,loss,accuracy,macro_precision,macro_recall,macro_f1
+EXP19_flip_translation_fine_tuning_s42_22b4684380ae,validation,5,0.4301649272441864,0.89375,0.8951975108225108,0.89375,0.8926088477917746
