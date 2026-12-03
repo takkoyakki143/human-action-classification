@@ -32,3 +32,6 @@ Thumbs.db
 
 # ZIP archive
 *.zip
+
+# API keys
+.env
