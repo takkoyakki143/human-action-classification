@@ -1,0 +1,31 @@
+{
+  "blind_id": "Q11",
+  "stage": "A",
+  "repeat": 1,
+  "prompt_version": "c5da9a7cbc",
+  "prompt_text": "이 이미지의 관찰 항목을 정의에 따라 기록하세요.\n그다음 8개 행동 클래스 중 가장 그럴듯한 행동을 고르고(action_guess),\n확신 정도와 판단이 어려운 점이 있다면 함께 기록하세요.",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_09c30cedd1dd7054006b10c6eb472487d089c9ba0ebaf165a5",
+  "called_at": "2026-12-03T10:33:35",
+  "input_tokens": 1545,
+  "output_tokens": 397,
+  "output": {
+    "person_count": "four_plus",
+    "main_actor_clear": "yes",
+    "person_size": "large",
+    "camera_view": "front",
+    "body_truncation": "none",
+    "body_occlusion": "none",
+    "ground_contact": "grounded",
+    "pose_clarity": "clear",
+    "tool_visibility": "not_visible",
+    "background_type": "urban",
+    "background_distractor": "no",
+    "static_ambiguity": "clear",
+    "action_guess": "Running",
+    "guess_confidence": "high",
+    "visible_description": "도심 도로에서 검은 옷을 입은 남성이 카메라 쪽으로 달리고 있다. 뒤쪽에도 보행자들이 보인다.",
+    "uncertainty_notes": "손에 든 흰 물체의 용도는 분명하지 않지만, 달리는 자세는 뚜렷하다."
+  }
+}

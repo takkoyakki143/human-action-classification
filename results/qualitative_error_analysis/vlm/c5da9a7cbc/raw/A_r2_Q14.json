@@ -1,0 +1,31 @@
+{
+  "blind_id": "Q14",
+  "stage": "A",
+  "repeat": 2,
+  "prompt_version": "c5da9a7cbc",
+  "prompt_text": "이 이미지의 관찰 항목을 정의에 따라 기록하세요.\n그다음 8개 행동 클래스 중 가장 그럴듯한 행동을 고르고(action_guess),\n확신 정도와 판단이 어려운 점이 있다면 함께 기록하세요.",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0615214efca3c1ad006b10c77dfd1087d0a62ccdad53d1c865",
+  "called_at": "2026-12-03T10:36:02",
+  "input_tokens": 1272,
+  "output_tokens": 456,
+  "output": {
+    "person_count": "four_plus",
+    "main_actor_clear": "yes",
+    "person_size": "small",
+    "camera_view": "side",
+    "body_truncation": "none",
+    "body_occlusion": "none",
+    "ground_contact": "unclear",
+    "pose_clarity": "clear",
+    "tool_visibility": "not_visible",
+    "background_type": "natural_terrain",
+    "background_distractor": "yes",
+    "static_ambiguity": "ambiguous",
+    "action_guess": "Running",
+    "guess_confidence": "medium",
+    "visible_description": "해변 모래밭 앞쪽 오른편에 한 사람이 옆을 향해 달리는 자세로 보인다. 뒤쪽에는 여러 사람과 배구 네트, 바다와 수평선이 보인다.",
+    "uncertainty_notes": "한 장의 이미지라 달리는 동작인지 빠르게 걷는 순간인지 완전히 확정하기 어렵고, 발이 지면에 닿았는지도 분명하지 않다."
+  }
+}

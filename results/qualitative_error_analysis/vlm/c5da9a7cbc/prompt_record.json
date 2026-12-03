@@ -1,0 +1,343 @@
+{
+  "prompt_version": "c5da9a7cbc",
+  "vlm_config": {
+    "model": "gpt-6-luna",
+    "reasoning_effort": "medium",
+    "image_detail": "high",
+    "a_repeats": 2,
+    "max_retries": 3,
+    "sleep_sec": 0.5,
+    "price_input_per_1m": 0.1,
+    "price_output_per_1m": 0.5
+  },
+  "system_prompt": "당신은 이미지 분류 모델의 오류 분석을 돕는 시각 관찰자입니다.\n이미지에서 실제로 보이는 것만 근거로 판단하고, 보이지 않는 내용은 추측하지 마세요.\n판단이 어려우면 선택지의 ambiguous, unclear, uncertain 등을 사용하세요.\n자유 서술 항목은 한국어로 간결하게 작성하세요.\n\n[관찰 항목 정의]\n- person_count: 화면에 보이는 사람 수 (일부만 보이는 사람 포함) (선택지: one, two_to_three, four_plus)\n- main_actor_clear: 행동의 주체로 보이는 인물이 한 명으로 명확한가 (선택지: yes, no)\n- person_size: 주요 인물의 세로 길이가 이미지 높이의 1/2 이상(large), 1/4~1/2(medium), 1/4 미만(small) (선택지: large, medium, small)\n- camera_view: 주요 인물을 바라보는 촬영 방향 (선택지: front, side, back, above_or_below, other)\n- body_truncation: 주요 인물의 신체가 이미지 경계에서 잘린 정도. partial: 손·발 등 일부, severe: 상체 또는 하체의 절반 이상 (선택지: none, partial, severe)\n- body_occlusion: 다른 사람이나 물체에 주요 인물의 신체가 가려진 정도 (선택지: none, partial, severe)\n- ground_contact: 주요 인물의 발(탈것을 탄 경우 탈것)이 지면이나 지지면에 닿아 있는가 (선택지: grounded, airborne, unclear)\n- pose_clarity: 자세만 보고 행동을 특정할 수 있는가 (선택지: clear, ambiguous)\n- tool_visibility: 행동을 규정하는 도구(자전거, 말, 보트·노, 활·화살, 프리스비, 등반 장비)의 가시성. 도구 크기가 이미지 높이의 1/10 미만이면 clear_small, 도구가 없거나 보이지 않으면 not_visible (선택지: clear_large, clear_small, partial, not_visible)\n- background_type: 주된 배경 유형 (선택지: sports_field, track_or_road, natural_terrain, water, indoor, urban, other)\n- background_distractor: 주요 행동과 다른 행동을 연상시키는 사물이나 사람이 배경에 있는가 (예: 주차된 자전거, 다른 운동을 하는 사람) (선택지: yes, no)\n- static_ambiguity: 정지 이미지 한 장만으로 행동을 판단하기 모호한가 (선택지: clear, ambiguous)\n\n[행동 클래스 정의]\n- Climbing: 암벽, 인공 암벽, 산 등을 손과 발로 오르는 행동\n- Jumping: 몸이 지면에서 떠오르는 도약 행동\n- Riding Bike: 자전거를 타고 이동하는 행동\n- Riding Horse: 말을 타는 행동\n- Rowing Boat: 노를 사용해 보트를 젓는 행동\n- Running: 달리기 행동 (조깅, 경주 포함)\n- Shooting Arrow: 활을 당기거나 화살을 쏘는 행동\n- Throwing Frisbee: 프리스비를 던지는 행동\n",
+  "prompt_a": "이 이미지의 관찰 항목을 정의에 따라 기록하세요.\n그다음 8개 행동 클래스 중 가장 그럴듯한 행동을 고르고(action_guess),\n확신 정도와 판단이 어려운 점이 있다면 함께 기록하세요.",
+  "prompt_b": "이 이미지의 실제 라벨은 \"{true_class}\"입니다.\n{model_context}\n\n1. 관찰 항목을 정의에 따라 기록하세요.\n2. 실제 라벨을 뒷받침하는 시각적 근거와 \"{compare_class}\"로 보일 수 있는 시각적 근거를 각각 기록하세요.\n3. 두 클래스를 구분하는 데 중요한 특징을 설명하세요.\n4. 분류 모델이 혼동했을 가능성이 있는 이미지 요인을 고르고 설명하세요. 확인할 수 없는 요인은 고르지 마세요.\n5. 라벨이 이미지 내용과 일치하는지, 추가로 확인할 사항, 판단하기 어려운 점을 기록하세요.",
+  "schemas": {
+    "A": {
+      "type": "object",
+      "properties": {
+        "person_count": {
+          "type": "string",
+          "enum": [
+            "one",
+            "two_to_three",
+            "four_plus"
+          ]
+        },
+        "main_actor_clear": {
+          "type": "string",
+          "enum": [
+            "yes",
+            "no"
+          ]
+        },
+        "person_size": {
+          "type": "string",
+          "enum": [
+            "large",
+            "medium",
+            "small"
+          ]
+        },
+        "camera_view": {
+          "type": "string",
+          "enum": [
+            "front",
+            "side",
+            "back",
+            "above_or_below",
+            "other"
+          ]
+        },
+        "body_truncation": {
+          "type": "string",
+          "enum": [
+            "none",
+            "partial",
+            "severe"
+          ]
+        },
+        "body_occlusion": {
+          "type": "string",
+          "enum": [
+            "none",
+            "partial",
+            "severe"
+          ]
+        },
+        "ground_contact": {
+          "type": "string",
+          "enum": [
+            "grounded",
+            "airborne",
+            "unclear"
+          ]
+        },
+        "pose_clarity": {
+          "type": "string",
+          "enum": [
+            "clear",
+            "ambiguous"
+          ]
+        },
+        "tool_visibility": {
+          "type": "string",
+          "enum": [
+            "clear_large",
+            "clear_small",
+            "partial",
+            "not_visible"
+          ]
+        },
+        "background_type": {
+          "type": "string",
+          "enum": [
+            "sports_field",
+            "track_or_road",
+            "natural_terrain",
+            "water",
+            "indoor",
+            "urban",
+            "other"
+          ]
+        },
+        "background_distractor": {
+          "type": "string",
+          "enum": [
+            "yes",
+            "no"
+          ]
+        },
+        "static_ambiguity": {
+          "type": "string",
+          "enum": [
+            "clear",
+            "ambiguous"
+          ]
+        },
+        "action_guess": {
+          "type": "string",
+          "enum": [
+            "Climbing",
+            "Jumping",
+            "Riding Bike",
+            "Riding Horse",
+            "Rowing Boat",
+            "Running",
+            "Shooting Arrow",
+            "Throwing Frisbee",
+            "uncertain"
+          ]
+        },
+        "guess_confidence": {
+          "type": "string",
+          "enum": [
+            "high",
+            "medium",
+            "low"
+          ]
+        },
+        "visible_description": {
+          "type": "string"
+        },
+        "uncertainty_notes": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "person_count",
+        "main_actor_clear",
+        "person_size",
+        "camera_view",
+        "body_truncation",
+        "body_occlusion",
+        "ground_contact",
+        "pose_clarity",
+        "tool_visibility",
+        "background_type",
+        "background_distractor",
+        "static_ambiguity",
+        "action_guess",
+        "guess_confidence",
+        "visible_description",
+        "uncertainty_notes"
+      ],
+      "additionalProperties": false
+    },
+    "B": {
+      "type": "object",
+      "properties": {
+        "person_count": {
+          "type": "string",
+          "enum": [
+            "one",
+            "two_to_three",
+            "four_plus"
+          ]
+        },
+        "main_actor_clear": {
+          "type": "string",
+          "enum": [
+            "yes",
+            "no"
+          ]
+        },
+        "person_size": {
+          "type": "string",
+          "enum": [
+            "large",
+            "medium",
+            "small"
+          ]
+        },
+        "camera_view": {
+          "type": "string",
+          "enum": [
+            "front",
+            "side",
+            "back",
+            "above_or_below",
+            "other"
+          ]
+        },
+        "body_truncation": {
+          "type": "string",
+          "enum": [
+            "none",
+            "partial",
+            "severe"
+          ]
+        },
+        "body_occlusion": {
+          "type": "string",
+          "enum": [
+            "none",
+            "partial",
+            "severe"
+          ]
+        },
+        "ground_contact": {
+          "type": "string",
+          "enum": [
+            "grounded",
+            "airborne",
+            "unclear"
+          ]
+        },
+        "pose_clarity": {
+          "type": "string",
+          "enum": [
+            "clear",
+            "ambiguous"
+          ]
+        },
+        "tool_visibility": {
+          "type": "string",
+          "enum": [
+            "clear_large",
+            "clear_small",
+            "partial",
+            "not_visible"
+          ]
+        },
+        "background_type": {
+          "type": "string",
+          "enum": [
+            "sports_field",
+            "track_or_road",
+            "natural_terrain",
+            "water",
+            "indoor",
+            "urban",
+            "other"
+          ]
+        },
+        "background_distractor": {
+          "type": "string",
+          "enum": [
+            "yes",
+            "no"
+          ]
+        },
+        "static_ambiguity": {
+          "type": "string",
+          "enum": [
+            "clear",
+            "ambiguous"
+          ]
+        },
+        "true_class_evidence": {
+          "type": "string"
+        },
+        "compare_class_evidence": {
+          "type": "string"
+        },
+        "distinguishing_features": {
+          "type": "string"
+        },
+        "possible_error_factors": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "pose_similarity",
+              "tool_small",
+              "tool_occluded_or_absent",
+              "person_small",
+              "body_truncated",
+              "body_occluded",
+              "multiple_people",
+              "background_context",
+              "unusual_viewpoint",
+              "static_ambiguity",
+              "label_questionable",
+              "image_quality",
+              "other"
+            ]
+          }
+        },
+        "factor_explanation": {
+          "type": "string"
+        },
+        "label_consistency": {
+          "type": "string",
+          "enum": [
+            "consistent",
+            "questionable",
+            "inconsistent"
+          ]
+        },
+        "things_to_verify": {
+          "type": "string"
+        },
+        "hard_to_judge": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "person_count",
+        "main_actor_clear",
+        "person_size",
+        "camera_view",
+        "body_truncation",
+        "body_occlusion",
+        "ground_contact",
+        "pose_clarity",
+        "tool_visibility",
+        "background_type",
+        "background_distractor",
+        "static_ambiguity",
+        "true_class_evidence",
+        "compare_class_evidence",
+        "distinguishing_features",
+        "possible_error_factors",
+        "factor_explanation",
+        "label_consistency",
+        "things_to_verify",
+        "hard_to_judge"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

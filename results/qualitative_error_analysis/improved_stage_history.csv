@@ -1,0 +1,7 @@
+﻿image_id,feature_extraction__baseline,feature_extraction__preprocessing,feature_extraction__representative,fine_tuning__baseline,fine_tuning__preprocessing,fine_tuning__representative,partial_fine_tuning__representative,scratch__baseline,scratch__preprocessing,scratch__representative
+s40_04058d1f29ea3929d31c,False,True,True,False,True,False,True,False,False,False
+s40_3b77ca8207bd1f31e6aa,False,True,True,False,True,True,True,False,False,False
+s40_762c544fe130664503fe,True,True,True,True,False,True,False,False,False,False
+s40_b44a82f7664c7de7fd3c,True,True,True,True,False,True,False,True,True,True
+s40_c8b963fa206c2294b784,False,True,True,False,True,True,True,False,False,False
+s40_f19bbfc4498a1929c0a3,True,False,False,False,False,True,True,False,False,False

@@ -1,0 +1,39 @@
+{
+  "blind_id": "Q09",
+  "stage": "B",
+  "repeat": 1,
+  "prompt_version": "c5da9a7cbc",
+  "prompt_text": "이 이미지의 실제 라벨은 \"Running\"입니다.\nResNet18 분류 모델은 9회 예측 중 9회 오분류했으며, 가장 많이 예측한 오답은 \"Jumping\"(7회)입니다.\n\n1. 관찰 항목을 정의에 따라 기록하세요.\n2. 실제 라벨을 뒷받침하는 시각적 근거와 \"Jumping\"로 보일 수 있는 시각적 근거를 각각 기록하세요.\n3. 두 클래스를 구분하는 데 중요한 특징을 설명하세요.\n4. 분류 모델이 혼동했을 가능성이 있는 이미지 요인을 고르고 설명하세요. 확인할 수 없는 요인은 고르지 마세요.\n5. 라벨이 이미지 내용과 일치하는지, 추가로 확인할 사항, 판단하기 어려운 점을 기록하세요.",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0480d625d8bd686d006b10c808384c87d0adae9c24dc703ecc",
+  "called_at": "2026-12-03T10:38:22",
+  "input_tokens": 1454,
+  "output_tokens": 850,
+  "output": {
+    "person_count": "one",
+    "main_actor_clear": "yes",
+    "person_size": "small",
+    "camera_view": "back",
+    "body_truncation": "none",
+    "body_occlusion": "none",
+    "ground_contact": "unclear",
+    "pose_clarity": "ambiguous",
+    "tool_visibility": "not_visible",
+    "background_type": "urban",
+    "background_distractor": "no",
+    "static_ambiguity": "ambiguous",
+    "true_class_evidence": "다리와 팔을 움직이며 다리 위 보행로를 멀어지는 인물이 보인다. 달리는 동작일 가능성이 있다.",
+    "compare_class_evidence": "한쪽 다리가 들리고 다리가 벌어진 순간 포착은 점프 동작처럼 보일 여지가 있다.",
+    "distinguishing_features": "달리기는 발이 번갈아 지면을 딛는 보폭과 팔 흔들림이 이어지는 동작인 반면, 점프는 도약으로 몸 전체가 지면에서 떠오르는 것이 핵심이다. 이 한 장에서는 지면 접촉 여부가 뚜렷하지 않다.",
+    "possible_error_factors": [
+      "pose_similarity",
+      "person_small",
+      "unusual_viewpoint"
+    ],
+    "factor_explanation": "인물이 화면에서 매우 작고 뒤쪽에서 보여 다리와 발의 자세를 판별하기 어렵다. 한쪽 다리가 들린 순간의 실루엣이 점프와 비슷하게 보일 수 있다.",
+    "label_consistency": "consistent",
+    "things_to_verify": "원본 해상도에서 발이 보행로에 닿아 있는지, 달리는 보폭과 팔 흔들림이 확인되는지 살펴볼 필요가 있다.",
+    "hard_to_judge": "인물이 멀리 있어 지면 접촉 여부와 자세의 세부가 불분명하다. 정지 이미지 하나만으로 달리기와 점프를 확정적으로 구분하기 어렵다."
+  }
+}

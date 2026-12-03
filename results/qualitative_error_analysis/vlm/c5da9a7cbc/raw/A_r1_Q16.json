@@ -1,0 +1,31 @@
+{
+  "blind_id": "Q16",
+  "stage": "A",
+  "repeat": 1,
+  "prompt_version": "c5da9a7cbc",
+  "prompt_text": "이 이미지의 관찰 항목을 정의에 따라 기록하세요.\n그다음 8개 행동 클래스 중 가장 그럴듯한 행동을 고르고(action_guess),\n확신 정도와 판단이 어려운 점이 있다면 함께 기록하세요.",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_068cf0f42af68963006b10c703b5fc87d0a9f12056598fb2d6",
+  "called_at": "2026-12-03T10:33:59",
+  "input_tokens": 1369,
+  "output_tokens": 358,
+  "output": {
+    "person_count": "four_plus",
+    "main_actor_clear": "yes",
+    "person_size": "large",
+    "camera_view": "front",
+    "body_truncation": "none",
+    "body_occlusion": "none",
+    "ground_contact": "airborne",
+    "pose_clarity": "clear",
+    "tool_visibility": "not_visible",
+    "background_type": "indoor",
+    "background_distractor": "no",
+    "static_ambiguity": "clear",
+    "action_guess": "Jumping",
+    "guess_confidence": "high",
+    "visible_description": "분홍색 상의를 입은 인물이 양팔을 들어 올리고 다리를 굽힌 채 공중에 떠 있다. 주변 사람들은 박수를 치고 있으며, 유리벽이 있는 실내 공간이다.",
+    "uncertainty_notes": "행동을 뒷받침하는 도구는 보이지 않으며, 자세상 점프하는 장면으로 판단된다."
+  }
+}

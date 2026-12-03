@@ -1,0 +1,31 @@
+{
+  "blind_id": "Q08",
+  "stage": "A",
+  "repeat": 1,
+  "prompt_version": "c5da9a7cbc",
+  "prompt_text": "이 이미지의 관찰 항목을 정의에 따라 기록하세요.\n그다음 8개 행동 클래스 중 가장 그럴듯한 행동을 고르고(action_guess),\n확신 정도와 판단이 어려운 점이 있다면 함께 기록하세요.",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0e2bef9cdfb700a2006b10c6dd062087d0bdd22184913a6e1d",
+  "called_at": "2026-12-03T10:33:21",
+  "input_tokens": 1260,
+  "output_tokens": 392,
+  "output": {
+    "person_count": "one",
+    "main_actor_clear": "yes",
+    "person_size": "large",
+    "camera_view": "side",
+    "body_truncation": "severe",
+    "body_occlusion": "none",
+    "ground_contact": "unclear",
+    "pose_clarity": "clear",
+    "tool_visibility": "clear_large",
+    "background_type": "other",
+    "background_distractor": "no",
+    "static_ambiguity": "clear",
+    "action_guess": "Throwing Frisbee",
+    "guess_confidence": "high",
+    "visible_description": "한 사람이 한 손에 프리스비를 들고 팔을 머리 뒤로 젖힌 채 던지려는 자세를 취하고 있다. 배경에는 하늘과 구름이 보인다.",
+    "uncertainty_notes": "하체와 발이 화면에 보이지 않아 지면 접촉 여부는 판단하기 어렵다."
+  }
+}

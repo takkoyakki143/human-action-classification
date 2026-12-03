@@ -1,0 +1,39 @@
+{
+  "blind_id": "Q20",
+  "stage": "B",
+  "repeat": 1,
+  "prompt_version": "c5da9a7cbc",
+  "prompt_text": "이 이미지의 실제 라벨은 \"Running\"입니다.\nResNet18 분류 모델은 9회 예측 모두 정분류했습니다. 정답 다음으로 확률이 높았던 경쟁 클래스는 \"Jumping\"입니다.\n\n1. 관찰 항목을 정의에 따라 기록하세요.\n2. 실제 라벨을 뒷받침하는 시각적 근거와 \"Jumping\"로 보일 수 있는 시각적 근거를 각각 기록하세요.\n3. 두 클래스를 구분하는 데 중요한 특징을 설명하세요.\n4. 분류 모델이 혼동했을 가능성이 있는 이미지 요인을 고르고 설명하세요. 확인할 수 없는 요인은 고르지 마세요.\n5. 라벨이 이미지 내용과 일치하는지, 추가로 확인할 사항, 판단하기 어려운 점을 기록하세요.",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0a302db22d865e23006b10c866b20887d08ef675143e9c2f60",
+  "called_at": "2026-12-03T10:39:58",
+  "input_tokens": 1464,
+  "output_tokens": 1131,
+  "output": {
+    "person_count": "one",
+    "main_actor_clear": "yes",
+    "person_size": "large",
+    "camera_view": "front",
+    "body_truncation": "partial",
+    "body_occlusion": "none",
+    "ground_contact": "unclear",
+    "pose_clarity": "clear",
+    "tool_visibility": "not_visible",
+    "background_type": "natural_terrain",
+    "background_distractor": "no",
+    "static_ambiguity": "ambiguous",
+    "true_class_evidence": "아이가 팔을 굽힌 채 다리를 앞뒤로 벌리고 앞으로 달려오는 듯한 자세를 취하고 있다.",
+    "compare_class_evidence": "한쪽 다리가 들리고 몸이 떠 있는 듯한 순간 포착이라면 도약 동작으로도 보일 수 있다.",
+    "distinguishing_features": "달리기는 발을 번갈아 디디며 앞으로 나아가는 보폭이 핵심이다. 점프는 두 발이 지면에서 떨어져 도약하는 동작이 더 뚜렷해야 한다. 이 사진에서는 발의 지면 접촉이 명확하지 않다.",
+    "possible_error_factors": [
+      "pose_similarity",
+      "body_truncated",
+      "static_ambiguity"
+    ],
+    "factor_explanation": "달리기와 점프 모두 팔·다리가 크게 움직이는 자세로 나타날 수 있다. 발이 화면 아래쪽 경계에 걸려 일부 잘려 있어 지면 접촉 여부를 확인하기 어렵고, 정지 이미지라 움직임의 방향도 확정하기 어렵다.",
+    "label_consistency": "consistent",
+    "things_to_verify": "연속 프레임에서 발이 번갈아 지면에 닿으며 전진하는지 확인하면 달리기와 점프를 구분하는 데 도움이 된다.",
+    "hard_to_judge": "발이 지면에 닿아 있는지, 실제로 전진 중인지 정지 이미지 한 장만으로는 확실하지 않다."
+  }
+}

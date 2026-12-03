@@ -1,0 +1,41 @@
+{
+  "blind_id": "Q28",
+  "stage": "B",
+  "repeat": 1,
+  "prompt_version": "c5da9a7cbc",
+  "prompt_text": "이 이미지의 실제 라벨은 \"Rowing Boat\"입니다.\nResNet18 분류 모델은 9회 예측 모두 정분류했습니다. 정답 다음으로 확률이 높았던 경쟁 클래스는 \"Riding Horse\"입니다.\n\n1. 관찰 항목을 정의에 따라 기록하세요.\n2. 실제 라벨을 뒷받침하는 시각적 근거와 \"Riding Horse\"로 보일 수 있는 시각적 근거를 각각 기록하세요.\n3. 두 클래스를 구분하는 데 중요한 특징을 설명하세요.\n4. 분류 모델이 혼동했을 가능성이 있는 이미지 요인을 고르고 설명하세요. 확인할 수 없는 요인은 고르지 마세요.\n5. 라벨이 이미지 내용과 일치하는지, 추가로 확인할 사항, 판단하기 어려운 점을 기록하세요.",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_00400f265220a389006b10c8a97aac87d08e5bcae0c4da9713",
+  "called_at": "2026-12-03T10:41:04",
+  "input_tokens": 1468,
+  "output_tokens": 1034,
+  "output": {
+    "person_count": "two_to_three",
+    "main_actor_clear": "no",
+    "person_size": "medium",
+    "camera_view": "side",
+    "body_truncation": "none",
+    "body_occlusion": "partial",
+    "ground_contact": "grounded",
+    "pose_clarity": "ambiguous",
+    "tool_visibility": "clear_large",
+    "background_type": "water",
+    "background_distractor": "no",
+    "static_ambiguity": "ambiguous",
+    "true_class_evidence": "물 위의 고무보트에 여러 사람이 타고 있으며, 보트 옆에 긴 패들이 보입니다.",
+    "compare_class_evidence": "사람들이 야외에서 몸을 세워 앉아 있어 말을 탄 사람의 자세와 일부 비슷해 보일 수 있습니다. 다만 말은 보이지 않습니다.",
+    "distinguishing_features": "보트와 패들이 물 위에 보이는 점은 노 젓기와 부합합니다. 승마라면 말의 몸체와 안장 등이 보여야 하지만 이 이미지에는 없습니다.",
+    "possible_error_factors": [
+      "pose_similarity",
+      "body_occluded",
+      "multiple_people",
+      "background_context",
+      "static_ambiguity"
+    ],
+    "factor_explanation": "사람들이 앉은 자세라 정지 화면에서 승마 자세와 부분적으로 비슷할 수 있고, 여러 사람과 짐이 하체를 가립니다. 주변의 바위가 많은 야외 배경만으로 행동을 판단하기도 어렵습니다. 다만 보트와 패들은 크게 보여 도구 단서는 분명합니다.",
+    "label_consistency": "consistent",
+    "things_to_verify": "패들을 실제로 젓는 동작이 포착된 것인지, 보트에 함께 탄 사람들 중 주된 행동 주체를 특정할 필요가 있는지 확인할 수 있습니다.",
+    "hard_to_judge": "정지 이미지라 패들이 물을 젓는 순간인지, 보트가 이동 중인지 확정하기 어렵습니다."
+  }
+}

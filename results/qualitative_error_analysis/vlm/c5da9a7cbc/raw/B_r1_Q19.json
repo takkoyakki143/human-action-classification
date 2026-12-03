@@ -1,0 +1,41 @@
+{
+  "blind_id": "Q19",
+  "stage": "B",
+  "repeat": 1,
+  "prompt_version": "c5da9a7cbc",
+  "prompt_text": "이 이미지의 실제 라벨은 \"Running\"입니다.\nResNet18 분류 모델은 9회 예측 중 5회 오분류했으며, 가장 많이 예측한 오답은 \"Riding Horse\"(5회)입니다.\n\n1. 관찰 항목을 정의에 따라 기록하세요.\n2. 실제 라벨을 뒷받침하는 시각적 근거와 \"Riding Horse\"로 보일 수 있는 시각적 근거를 각각 기록하세요.\n3. 두 클래스를 구분하는 데 중요한 특징을 설명하세요.\n4. 분류 모델이 혼동했을 가능성이 있는 이미지 요인을 고르고 설명하세요. 확인할 수 없는 요인은 고르지 마세요.\n5. 라벨이 이미지 내용과 일치하는지, 추가로 확인할 사항, 판단하기 어려운 점을 기록하세요.",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_04f2c0e72c5c15c8006b10c85b443c87d0b881b81c3160549a",
+  "called_at": "2026-12-03T10:39:50",
+  "input_tokens": 1534,
+  "output_tokens": 1577,
+  "output": {
+    "person_count": "two_to_three",
+    "main_actor_clear": "yes",
+    "person_size": "large",
+    "camera_view": "back",
+    "body_truncation": "none",
+    "body_occlusion": "none",
+    "ground_contact": "grounded",
+    "pose_clarity": "ambiguous",
+    "tool_visibility": "not_visible",
+    "background_type": "urban",
+    "background_distractor": "yes",
+    "static_ambiguity": "ambiguous",
+    "true_class_evidence": "계단 위에서 팔을 굽히고 다리를 움직이며 앞으로 나아가는 인물이 보여 달리거나 계단을 뛰어오르는 모습으로 보입니다.",
+    "compare_class_evidence": "말은 보이지 않습니다. 인물이 뒤를 보이고 다리를 벌린 채 계단을 오르는 자세가 말 위에 탄 모습의 실루엣과 약하게 겹쳐 보일 수 있습니다.",
+    "distinguishing_features": "달리기는 두 발로 지면을 딛거나 도약하며 이동하지만, 승마는 말의 몸체와 그 위에 앉은 자세가 보여야 합니다. 이 이미지에는 말이나 승마 장비가 보이지 않습니다.",
+    "possible_error_factors": [
+      "pose_similarity",
+      "tool_occluded_or_absent",
+      "multiple_people",
+      "static_ambiguity",
+      "label_questionable"
+    ],
+    "factor_explanation": "뒤에서 본 인물이 계단을 오르는 순간이라 정지 자세만으로 달리기와 걷기를 확정하기 어렵습니다. 먼 배경에도 작은 인물들이 보이며, 승마를 뒷받침할 말은 보이지 않습니다.",
+    "label_consistency": "questionable",
+    "things_to_verify": "연속 프레임이나 원본 영상에서 인물이 실제로 달리는지, 계단을 걷는지 확인할 필요가 있습니다.",
+    "hard_to_judge": "한 장의 뒷모습만으로 달리기와 빠르게 계단을 오르는 동작을 구분하기 어렵습니다."
+  }
+}

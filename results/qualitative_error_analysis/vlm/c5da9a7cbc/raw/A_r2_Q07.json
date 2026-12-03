@@ -1,0 +1,31 @@
+{
+  "blind_id": "Q07",
+  "stage": "A",
+  "repeat": 2,
+  "prompt_version": "c5da9a7cbc",
+  "prompt_text": "이 이미지의 관찰 항목을 정의에 따라 기록하세요.\n그다음 8개 행동 클래스 중 가장 그럴듯한 행동을 고르고(action_guess),\n확신 정도와 판단이 어려운 점이 있다면 함께 기록하세요.",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_007c01aa97c8bba7006b10c75d148887d0893e4ab384399ee3",
+  "called_at": "2026-12-03T10:35:29",
+  "input_tokens": 1674,
+  "output_tokens": 445,
+  "output": {
+    "person_count": "two_to_three",
+    "main_actor_clear": "yes",
+    "person_size": "large",
+    "camera_view": "side",
+    "body_truncation": "partial",
+    "body_occlusion": "partial",
+    "ground_contact": "grounded",
+    "pose_clarity": "clear",
+    "tool_visibility": "clear_large",
+    "background_type": "track_or_road",
+    "background_distractor": "no",
+    "static_ambiguity": "clear",
+    "action_guess": "Throwing Frisbee",
+    "guess_confidence": "high",
+    "visible_description": "숲과 포장된 길을 배경으로 남성이 몸을 앞으로 뻗어 원반을 던지고 있으며, 옆의 여성도 보인다.",
+    "uncertainty_notes": "남성의 발 일부가 화면 아래쪽 경계에 가까워 신체가 조금 잘려 보인다."
+  }
+}

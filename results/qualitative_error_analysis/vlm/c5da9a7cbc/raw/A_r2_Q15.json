@@ -1,0 +1,31 @@
+{
+  "blind_id": "Q15",
+  "stage": "A",
+  "repeat": 2,
+  "prompt_version": "c5da9a7cbc",
+  "prompt_text": "이 이미지의 관찰 항목을 정의에 따라 기록하세요.\n그다음 8개 행동 클래스 중 가장 그럴듯한 행동을 고르고(action_guess),\n확신 정도와 판단이 어려운 점이 있다면 함께 기록하세요.",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0e15ef2e1d8e9389006b10c78303e087d0ae12d2928e729bc5",
+  "called_at": "2026-12-03T10:36:06",
+  "input_tokens": 1284,
+  "output_tokens": 340,
+  "output": {
+    "person_count": "one",
+    "main_actor_clear": "yes",
+    "person_size": "large",
+    "camera_view": "front",
+    "body_truncation": "none",
+    "body_occlusion": "none",
+    "ground_contact": "airborne",
+    "pose_clarity": "clear",
+    "tool_visibility": "not_visible",
+    "background_type": "indoor",
+    "background_distractor": "no",
+    "static_ambiguity": "clear",
+    "action_guess": "Jumping",
+    "guess_confidence": "high",
+    "visible_description": "실내 매장 통로에서 한 사람이 팔과 다리를 벌린 채 공중에 떠 있다.",
+    "uncertainty_notes": "발이 바닥에서 떨어져 있어 도약으로 보인다."
+  }
+}

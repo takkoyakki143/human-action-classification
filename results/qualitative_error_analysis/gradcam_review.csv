@@ -1,0 +1,29 @@
+﻿blind_id,image_id,true_class,case_group,cam_focus_pred,note
+Q01,s40_c8b963fa206c2294b784,Riding Horse,stable_correct,tool,"말의 가슴·앞다리 중심, 아래 장애물까지 일부 퍼짐. 기수에는 반응 적음"
+Q02,s40_7efa6b8e74daf839cf70,Running,stable_correct,person,배경이 사람이 많으나 주요 인물에 초점이 맞춰져 있음
+Q03,s40_6e58f8b80c338761eae5,Throwing Frisbee,persistent_error,person,"FE는 몸통·벌린 팔, PFT·FT는 바구니 쪽으로 뻗은 팔 부근(뒤 나무와 겹쳐 구분 어려움). 실제 클래스 CAM은 오른쪽 아래(하체 부근)"
+Q04,s40_07438de0d50b0254f484,Throwing Frisbee,stable_correct,person_and_tool,"사람과 도구 모두에 집중, 도구는 오른쪽에 있음"
+Q05,s40_b44a82f7664c7de7fd3c,Running,unstable,person,FE·FT는 몸통·다리. PFT(Frisbee 오분류)만 다리 좌우의 도로·결승선 테이프까지 넓게 퍼짐(background). PFT의 Run CAM은 다리·발
+Q06,s40_835fb4340fd1f1fa3934,Riding Bike,unstable,person_and_tool,"FE 자전거, PFT 사람+자전거, FT 상체·헬멧"
+Q07,s40_f15ed94d85c5aecd8d69,Throwing Frisbee,persistent_error,person,PFT·FT(Jump)는 앞으로 내디딘 다리. FE(Arrow)는 오른쪽 여성(other_person). Frisbee CAM은 프리스비·뻗은 팔
+Q08,s40_d1d1175e26edf4a368a2,Throwing Frisbee,unstable,person,들어 올린 팔과 반대쪽으로 뻗은 팔. PFT·FT는 프리스비를 든 손 부근 포함
+Q09,s40_095e4ae395f5b0a66a65,Running,persistent_error,background,"FE 위쪽 철교 구조물, PFT·FT 왼쪽 낙서 벽. Run CAM은 작은 인물(PFT·FT)"
+Q10,s40_c7af4ac36a1f3b34686d,Running,stable_correct,person,"다리 중심, 발밑 바닥 일부"
+Q11,s40_cfdb888b73fe325d459f,Running,unstable,person,"FE·FT(Jump 오분류)는 기울어진 몸통·상체. PFT(Run 정분류)는 오른쪽 아래 도로·보행자(background). FE·FT의 Run CAM도 같은 도로·보행자 영역 → 인물 자세는 Jump, 배경은 Run의 근거"
+Q12,s40_ebbb3d861216757f54fb,Rowing Boat,stable_correct,tool,세 모델 모두 좌우 노 두 개에 대칭으로 반응(뒤 물과 일부 겹침). 인물 몸에는 반응 약함
+Q13,s40_3b77ca8207bd1f31e6aa,Riding Horse,stable_correct,tool,말의 몸통 중심
+Q14,s40_f19bbfc4498a1929c0a3,Running,unstable,diffuse,PFT·FT(정분류)는 하늘·상단 패딩까지 넓게 퍼짐. FE(Horse)는 부두 구조물
+Q15,s40_4e023fc0d819110e9944,Jumping,unstable,person,PFT·FT는 인물 하체. FE(Climb)는 진열대(background)
+Q16,s40_04058d1f29ea3929d31c,Jumping,unstable,person,FE·PFT는 점프하는 인물. FT(Arrow)는 박수 치는 주변 군중(other_person)
+Q17,s40_7c7994ed193a3535ddc3,Running,persistent_error,background,인물 왼쪽 잔디밭에 세로로 모임(팔과 일부 겹침). Run CAM은 인물
+Q18,s40_029af1e3d7b9729f517c,Throwing Frisbee,persistent_error,person,"하체·다리 중심, 타일 바닥까지 퍼짐. Frisbee CAM은 프리스비·상체"
+Q19,s40_2bed7f28812f4c7a35c0,Running,unstable,background,세 모델 모두 오른쪽 벽돌 난간. Run CAM은 인물
+Q20,s40_22d21ba5dca59ebea834,Running,stable_correct,person,PFT·FT는 몸통·다리에 집중. FE는 중심은 인물이나 좌우 수평선·모래사장까지 약하게 퍼짐
+Q21,s40_6a57733cf098a8d69fa7,Running,persistent_error,background,세 모델 모두 러닝머신·운동 기구. Run CAM은 인물 상체
+Q22,s40_da63ddec4b0b083436a3,Throwing Frisbee,stable_correct,background,"인물 주변 잔디·수풀로 넓게 퍼짐, 날아가는 프리스비 부근 포함"
+Q23,s40_1d13218e9f7091f78bab,Jumping,stable_correct,person,
+Q24,s40_762c544fe130664503fe,Jumping,unstable,person,FE·FT는 인물. PFT(Run)는 왼쪽 아래 선물 상자·아이들
+Q25,s40_d28d67efec96fd12abe0,Throwing Frisbee,stable_correct,background,인물 좌우 잔디밭
+Q26,s40_186d2fde4f04ceef73eb,Jumping,stable_correct,person,두 사람 중 오른쪽 점프하는 인물 중심
+Q27,s40_344e62dcdb420d2cfed3,Running,stable_correct,person,몸통·다리
+Q28,s40_3727d11bf7fd75c4c550,Rowing Boat,stable_correct,person_and_tool,"보트 왼쪽 앞부분(짐)과 앉은 사람들에 걸쳐 반응, PFT·FT는 보트 몸체로 넓게 퍼짐. 뻗은 노에는 반응 거의 없음"

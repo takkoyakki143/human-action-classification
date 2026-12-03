@@ -1,0 +1,58 @@
+﻿blind_id,item,human,vlm,review_decision,review_note
+Q19,person_count,one,two_to_three,vlm,VLM이 더 정확하게 관찰함. 사람 관찰자는 배경과 혼동.
+Q25,person_count,one,four_plus,both_plausible,VLM과 사람 모두 근거가 있음. 불일치 항목은 'both_plausible'로 기록.
+Q07,main_actor_clear,no,yes,vlm,"VLM이 더 정확하게 판단한 항목과, 사람 관찰자가 더 정확하게 판단한 항목이 섞여 있음. 일부 항목은 양쪽 모두 타당함."
+Q14,main_actor_clear,no,yes,vlm,
+Q16,main_actor_clear,no,yes,vlm,VLM이 배경을 더 정확히 판단함. 배경에 사람 있음.
+Q26,main_actor_clear,yes,no,both_plausible,"VLM은 인물의 얼굴이 흐릿하다고 판단했으나, 관찰자는 배경과 구분되는 인물의 윤곽을 확인함."
+Q28,main_actor_clear,yes,no,both_plausible,보트 위 다인 탑승. occlusion은 정도 기준이 정의되지 않아 판정
+Q07,person_size,medium,large,vlm,"VLM이 더 정확하게 판단한 항목과, 사람 관찰자가 더 정확하게 판단한 항목이 섞여 있음. 일부 항목은 양쪽 모두 타당함."
+Q09,person_size,small,medium,vlm,
+Q13,person_size,large,medium,human,VLM이 사람 크기를 과대평가함. Ground contact는 사람 판단이 맞음.
+Q15,person_size,medium,large,vlm,
+Q03,camera_view,other,front,vlm,VLM이 더 정확하게 관찰함. 사람은 도구가 잘 안 보이는 점을 놓침.
+Q07,camera_view,other,side,vlm,"VLM이 더 정확하게 판단한 항목과, 사람 관찰자가 더 정확하게 판단한 항목이 섞여 있음. 일부 항목은 양쪽 모두 타당함."
+Q08,camera_view,above_or_below,side,both_plausible,VLM이 더 정확하게 관찰함. 카메라 뷰는 양쪽 모두 가능.
+Q14,camera_view,other,side,vlm,
+Q17,camera_view,side,front,both_plausible,"VLM이 배경을 더 잘 봄, 카메라 뷰는 둘 다 가능"
+Q28,camera_view,other,side,vlm,보트 위 다인 탑승. occlusion은 정도 기준이 정의되지 않아 판정
+Q01,body_truncation,partial,none,vlm,
+Q11,body_truncation,partial,none,vlm,"VLM이 몸통 일부가 잘린 것으로 판단했으나, 실제로는 잘리지 않았음. 자세 명확성은 사람이 더 정확하게 판단."
+Q13,body_truncation,partial,none,human,VLM이 사람 크기를 과대평가함. Ground contact는 사람 판단이 맞음.
+Q20,body_truncation,none,partial,human,VLM이 배경을 더 정확히 판단함.
+Q01,body_occlusion,none,partial,vlm,
+Q05,body_occlusion,none,partial,vlm,VLM 설명이 더 구체적임. Ground contact는 사람이 더 명확하게 판단 가능.
+Q07,body_occlusion,none,partial,human,"VLM이 더 정확하게 판단한 항목과, 사람 관찰자가 더 정확하게 판단한 항목이 섞여 있음. 일부 항목은 양쪽 모두 타당함."
+Q28,body_occlusion,severe,partial,both_plausible,보트 위 다인 탑승. occlusion은 정도 기준이 정의되지 않아 판정
+Q01,ground_contact,grounded,airborne,vlm,
+Q03,ground_contact,unclear,grounded,vlm,VLM이 더 정확하게 관찰함. 사람은 도구가 잘 안 보이는 점을 놓침.
+Q05,ground_contact,airborne,grounded,human,VLM 설명이 더 구체적임. Ground contact는 사람이 더 명확하게 판단 가능.
+Q13,ground_contact,grounded,airborne,human,VLM이 사람 크기를 과대평가함. Ground contact는 사람 판단이 맞음.
+Q27,ground_contact,airborne,grounded,vlm,
+Q28,ground_contact,grounded,unclear,human,보트 위 다인 탑승. occlusion은 정도 기준이 정의되지 않아 판정
+Q03,pose_clarity,ambiguous,clear,vlm,VLM이 더 정확하게 관찰함. 사람은 도구가 잘 안 보이는 점을 놓침.
+Q05,pose_clarity,ambiguous,clear,vlm,VLM 설명이 더 구체적임. Ground contact는 사람이 더 명확하게 판단 가능.
+Q08,pose_clarity,ambiguous,clear,vlm,VLM이 더 정확하게 관찰함. 카메라 뷰는 양쪽 모두 가능.
+Q11,pose_clarity,ambiguous,clear,human,"VLM이 몸통 일부가 잘린 것으로 판단했으나, 실제로는 잘리지 않았음. 자세 명확성은 사람이 더 정확하게 판단."
+Q17,pose_clarity,ambiguous,clear,vlm,"VLM이 배경을 더 잘 봄, 카메라 뷰는 둘 다 가능"
+Q18,pose_clarity,ambiguous,clear,vlm,VLM이 더 정확히 판단함.
+Q28,pose_clarity,clear,ambiguous,both_plausible,보트 위 다인 탑승. occlusion은 정도 기준이 정의되지 않아 판정
+Q03,tool_visibility,partial,clear_small,vlm,VLM이 더 정확하게 관찰함. 사람은 도구가 잘 안 보이는 점을 놓침.
+Q04,tool_visibility,clear_small,clear_large,vlm,VLM이 도구를 더 잘 확인했음. 배경은 사람이 더 정확히 판단.
+Q07,tool_visibility,clear_small,clear_large,both_plausible,"VLM이 더 정확하게 판단한 항목과, 사람 관찰자가 더 정확하게 판단한 항목이 섞여 있음. 일부 항목은 양쪽 모두 타당함."
+Q18,tool_visibility,clear_small,clear_large,vlm,VLM이 더 정확히 판단함.
+Q22,tool_visibility,clear_small,clear_large,vlm,VLM이 도구를 더 잘 확인했음. 배경은 사람이 더 정확히 판단.
+Q04,background_type,natural_terrain,sports_field,human,VLM이 도구를 더 잘 확인했음. 배경은 사람이 더 정확히 판단.
+Q14,background_type,other,sports_field,human,
+Q16,background_type,urban,indoor,vlm,VLM이 배경을 더 정확히 판단함. 배경에 사람 있음.
+Q17,background_type,natural_terrain,sports_field,both_plausible,"VLM이 배경을 더 잘 봄, 카메라 뷰는 둘 다 가능"
+Q20,background_type,other,natural_terrain,vlm,VLM이 배경을 더 정확히 판단함.
+Q22,background_type,natural_terrain,sports_field,human,VLM이 도구를 더 잘 확인했음. 배경은 사람이 더 정확히 판단.
+Q23,background_type,other,natural_terrain,vlm,
+Q25,background_type,natural_terrain,sports_field,both_plausible,VLM과 사람 모두 근거가 있음. 불일치 항목은 'both_plausible'로 기록.
+Q16,background_distractor,yes,no,human,VLM이 배경을 더 정확히 판단함. 배경에 사람 있음.
+Q17,background_distractor,no,yes,human,"VLM이 배경을 더 잘 봄, 카메라 뷰는 둘 다 가능"
+Q24,background_distractor,no,yes,vlm,
+Q11,static_ambiguity,ambiguous,clear,human,"VLM이 몸통 일부가 잘린 것으로 판단했으나, 실제로는 잘리지 않았음. 자세 명확성은 사람이 더 정확하게 판단."
+Q19,static_ambiguity,clear,ambiguous,vlm,VLM이 더 정확하게 관찰함. 사람 관찰자는 배경과 혼동.
+Q28,static_ambiguity,clear,ambiguous,human,보트 위 다인 탑승. occlusion은 정도 기준이 정의되지 않아 판정

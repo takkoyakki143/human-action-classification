@@ -1,0 +1,37 @@
+{
+  "blind_id": "Q01",
+  "stage": "B",
+  "repeat": 1,
+  "prompt_version": "c5da9a7cbc",
+  "prompt_text": "이 이미지의 실제 라벨은 \"Riding Horse\"입니다.\nResNet18 분류 모델은 9회 예측 모두 정분류했습니다. 정답 다음으로 확률이 높았던 경쟁 클래스는 \"Rowing Boat\"입니다.\n\n1. 관찰 항목을 정의에 따라 기록하세요.\n2. 실제 라벨을 뒷받침하는 시각적 근거와 \"Rowing Boat\"로 보일 수 있는 시각적 근거를 각각 기록하세요.\n3. 두 클래스를 구분하는 데 중요한 특징을 설명하세요.\n4. 분류 모델이 혼동했을 가능성이 있는 이미지 요인을 고르고 설명하세요. 확인할 수 없는 요인은 고르지 마세요.\n5. 라벨이 이미지 내용과 일치하는지, 추가로 확인할 사항, 판단하기 어려운 점을 기록하세요.",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0961046cfaf9c18c006b10c7c021d887d09c959f5ae2667fbf",
+  "called_at": "2026-12-03T10:37:15",
+  "input_tokens": 1456,
+  "output_tokens": 1640,
+  "output": {
+    "person_count": "four_plus",
+    "main_actor_clear": "yes",
+    "person_size": "medium",
+    "camera_view": "side",
+    "body_truncation": "none",
+    "body_occlusion": "partial",
+    "ground_contact": "airborne",
+    "pose_clarity": "clear",
+    "tool_visibility": "clear_large",
+    "background_type": "sports_field",
+    "background_distractor": "no",
+    "static_ambiguity": "clear",
+    "true_class_evidence": "기수가 말에 올라타고 있으며, 말이 장애물을 뛰어넘는 모습이 뚜렷하다.",
+    "compare_class_evidence": "기수가 앞으로 숙이고 팔을 뻗은 자세와 가로로 길게 뻗은 형태가 노 젓는 사람과 보트의 실루엣을 약하게 연상시킬 수 있다. 다만 노와 물은 보이지 않는다.",
+    "distinguishing_features": "말의 머리와 네 다리, 안장에 탄 기수, 장애물을 넘는 동작이 보트·노·수면의 부재와 함께 승마를 구별한다.",
+    "possible_error_factors": [
+      "pose_similarity"
+    ],
+    "factor_explanation": "기수가 앞으로 기울고 팔을 뻗은 자세가 노 젓는 동작과 일부 비슷해 보일 수 있다. 그러나 말의 형상이 크고 선명해 혼동 가능성은 제한적이다.",
+    "label_consistency": "consistent",
+    "things_to_verify": "장애물을 뛰어넘는 장면도 Riding Horse 클래스에 포함되는지 확인할 수 있다.",
+    "hard_to_judge": "정지 이미지라 이동 방향이나 속도는 알 수 없지만, 말이 도약 중인 모습은 분명하다."
+  }
+}

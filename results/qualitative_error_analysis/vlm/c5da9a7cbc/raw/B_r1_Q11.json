@@ -1,0 +1,40 @@
+{
+  "blind_id": "Q11",
+  "stage": "B",
+  "repeat": 1,
+  "prompt_version": "c5da9a7cbc",
+  "prompt_text": "이 이미지의 실제 라벨은 \"Running\"입니다.\nResNet18 분류 모델은 9회 예측 중 8회 오분류했으며, 가장 많이 예측한 오답은 \"Jumping\"(8회)입니다.\n\n1. 관찰 항목을 정의에 따라 기록하세요.\n2. 실제 라벨을 뒷받침하는 시각적 근거와 \"Jumping\"로 보일 수 있는 시각적 근거를 각각 기록하세요.\n3. 두 클래스를 구분하는 데 중요한 특징을 설명하세요.\n4. 분류 모델이 혼동했을 가능성이 있는 이미지 요인을 고르고 설명하세요. 확인할 수 없는 요인은 고르지 마세요.\n5. 라벨이 이미지 내용과 일치하는지, 추가로 확인할 사항, 판단하기 어려운 점을 기록하세요.",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0236887137acf407006b10c815593887d09ad4573003d90865",
+  "called_at": "2026-12-03T10:38:38",
+  "input_tokens": 1739,
+  "output_tokens": 1243,
+  "output": {
+    "person_count": "four_plus",
+    "main_actor_clear": "yes",
+    "person_size": "large",
+    "camera_view": "front",
+    "body_truncation": "none",
+    "body_occlusion": "none",
+    "ground_contact": "unclear",
+    "pose_clarity": "clear",
+    "tool_visibility": "not_visible",
+    "background_type": "urban",
+    "background_distractor": "yes",
+    "static_ambiguity": "ambiguous",
+    "true_class_evidence": "전경 인물이 몸을 앞으로 기울이고 팔을 굽혀 흔들며, 두 다리를 서로 다른 방향으로 뻗은 달리기 보폭을 취하고 있습니다.",
+    "compare_class_evidence": "다리가 지면에서 떨어져 보이는 순간 포착과 역동적인 자세는 도약 중인 모습으로도 해석될 수 있습니다.",
+    "distinguishing_features": "달리기는 번갈아 디디는 보폭과 팔 흔들기가 특징이며, 점프는 위쪽으로 도약하고 두 발이 함께 지면에서 떨어지는 동작이 더 두드러집니다. 한 장의 정지 이미지에서는 발의 지면 접촉과 움직임의 연속성을 확인하기 어렵습니다.",
+    "possible_error_factors": [
+      "pose_similarity",
+      "multiple_people",
+      "background_context",
+      "unusual_viewpoint"
+    ],
+    "factor_explanation": "달리기와 점프는 순간적으로 다리가 지면에서 떨어지는 자세가 비슷할 수 있습니다. 배경에 여러 보행자가 있고 도심 거리의 사물도 보여 시선이 분산될 수 있으며, 기울어진 저각도 구도가 보폭을 도약처럼 보이게 할 수 있습니다.",
+    "label_consistency": "consistent",
+    "things_to_verify": "연속 프레임이나 더 선명한 발 주변 이미지를 확인해 실제 달리기 보폭과 지면 접촉이 있는지 살펴보면 좋습니다.",
+    "hard_to_judge": "정지 이미지이므로 촬영 순간에 발이 지면에 닿았는지, 인물이 위로 도약 중이었는지는 확정하기 어렵습니다."
+  }
+}

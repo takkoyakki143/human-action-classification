@@ -1,0 +1,29 @@
+﻿blind_id,image_id,true_class,case_group,tl_correct_n,fe_s42_pred,pft_s42_pred,ft_s42_pred,human_guess,vlm_guess,vlm_confidence,label_consistency,human_ok,vlm_ok
+Q16,s40_04058d1f29ea3929d31c,Jumping,unstable,7,Jumping,Jumping,Shooting Arrow,Jumping,Jumping,high,consistent,True,True
+Q26,s40_186d2fde4f04ceef73eb,Jumping,stable_correct,9,Jumping,Jumping,Jumping,Jumping,Jumping,high,consistent,True,True
+Q23,s40_1d13218e9f7091f78bab,Jumping,stable_correct,9,Jumping,Jumping,Jumping,Jumping,Jumping,high,consistent,True,True
+Q15,s40_4e023fc0d819110e9944,Jumping,unstable,5,Climbing,Jumping,Jumping,Jumping,Jumping,high,consistent,True,True
+Q24,s40_762c544fe130664503fe,Jumping,unstable,6,Jumping,Running,Jumping,Jumping,Jumping,high,consistent,True,True
+Q06,s40_835fb4340fd1f1fa3934,Riding Bike,unstable,6,Riding Bike,Riding Bike,Climbing,Riding Bike,Riding Bike,high,consistent,True,True
+Q13,s40_3b77ca8207bd1f31e6aa,Riding Horse,stable_correct,9,Riding Horse,Riding Horse,Riding Horse,Riding Horse,Riding Horse,high,consistent,True,True
+Q01,s40_c8b963fa206c2294b784,Riding Horse,stable_correct,9,Riding Horse,Riding Horse,Riding Horse,Riding Horse,Riding Horse,high,consistent,True,True
+Q28,s40_3727d11bf7fd75c4c550,Rowing Boat,stable_correct,9,Rowing Boat,Rowing Boat,Rowing Boat,Rowing Boat,Rowing Boat,medium,consistent,True,True
+Q12,s40_ebbb3d861216757f54fb,Rowing Boat,stable_correct,9,Rowing Boat,Rowing Boat,Rowing Boat,Rowing Boat,Rowing Boat,high,consistent,True,True
+Q09,s40_095e4ae395f5b0a66a65,Running,persistent_error,0,Jumping,Jumping,Jumping,Running,Running,low,consistent,True,True
+Q20,s40_22d21ba5dca59ebea834,Running,stable_correct,9,Running,Running,Running,Running,Running,high,consistent,True,True
+Q19,s40_2bed7f28812f4c7a35c0,Running,unstable,4,Riding Horse,Riding Horse,Riding Horse,Running,uncertain,low,questionable,True,False
+Q27,s40_344e62dcdb420d2cfed3,Running,stable_correct,9,Running,Running,Running,Running,Running,high,consistent,True,True
+Q21,s40_6a57733cf098a8d69fa7,Running,persistent_error,0,Riding Bike,Riding Bike,Riding Bike,Running,Running,high,consistent,True,True
+Q17,s40_7c7994ed193a3535ddc3,Running,persistent_error,0,Throwing Frisbee,Throwing Frisbee,Throwing Frisbee,Running,Running,high,consistent,True,True
+Q02,s40_7efa6b8e74daf839cf70,Running,stable_correct,9,Running,Running,Running,Running,Running,high,consistent,True,True
+Q05,s40_b44a82f7664c7de7fd3c,Running,unstable,6,Running,Throwing Frisbee,Running,Running,Running,high,consistent,True,True
+Q10,s40_c7af4ac36a1f3b34686d,Running,stable_correct,9,Running,Running,Running,Running,Running,high,consistent,True,True
+Q11,s40_cfdb888b73fe325d459f,Running,unstable,1,Jumping,Running,Jumping,uncertain,Running,high,consistent,False,True
+Q14,s40_f19bbfc4498a1929c0a3,Running,unstable,4,Riding Horse,Running,Running,Running,Running,medium,consistent,True,True
+Q18,s40_029af1e3d7b9729f517c,Throwing Frisbee,persistent_error,0,Running,Running,Running,Throwing Frisbee,Throwing Frisbee,high,consistent,True,True
+Q04,s40_07438de0d50b0254f484,Throwing Frisbee,stable_correct,9,Throwing Frisbee,Throwing Frisbee,Throwing Frisbee,Throwing Frisbee,Throwing Frisbee,high,consistent,True,True
+Q03,s40_6e58f8b80c338761eae5,Throwing Frisbee,persistent_error,0,Shooting Arrow,Jumping,Jumping,Throwing Frisbee,Throwing Frisbee,high,consistent,True,True
+Q08,s40_d1d1175e26edf4a368a2,Throwing Frisbee,unstable,1,Shooting Arrow,Jumping,Jumping,Throwing Frisbee,Throwing Frisbee,high,consistent,True,True
+Q25,s40_d28d67efec96fd12abe0,Throwing Frisbee,stable_correct,9,Throwing Frisbee,Throwing Frisbee,Throwing Frisbee,Throwing Frisbee,Throwing Frisbee,high,consistent,True,True
+Q22,s40_da63ddec4b0b083436a3,Throwing Frisbee,stable_correct,9,Throwing Frisbee,Throwing Frisbee,Throwing Frisbee,Throwing Frisbee,Throwing Frisbee,high,consistent,True,True
+Q07,s40_f15ed94d85c5aecd8d69,Throwing Frisbee,persistent_error,0,Shooting Arrow,Jumping,Jumping,Throwing Frisbee,Throwing Frisbee,high,consistent,True,True

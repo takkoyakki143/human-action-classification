@@ -1,0 +1,31 @@
+{
+  "blind_id": "Q05",
+  "stage": "A",
+  "repeat": 1,
+  "prompt_version": "c5da9a7cbc",
+  "prompt_text": "이 이미지의 관찰 항목을 정의에 따라 기록하세요.\n그다음 8개 행동 클래스 중 가장 그럴듯한 행동을 고르고(action_guess),\n확신 정도와 판단이 어려운 점이 있다면 함께 기록하세요.",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_05317a6aab7e0bdc006b10c6cf53b487d0849764f4fff11ad4",
+  "called_at": "2026-12-03T10:33:07",
+  "input_tokens": 1488,
+  "output_tokens": 439,
+  "output": {
+    "person_count": "four_plus",
+    "main_actor_clear": "yes",
+    "person_size": "large",
+    "camera_view": "front",
+    "body_truncation": "none",
+    "body_occlusion": "partial",
+    "ground_contact": "grounded",
+    "pose_clarity": "clear",
+    "tool_visibility": "not_visible",
+    "background_type": "track_or_road",
+    "background_distractor": "no",
+    "static_ambiguity": "clear",
+    "action_guess": "Running",
+    "guess_confidence": "high",
+    "visible_description": "주황색 상의를 입은 주자가 결승선을 통과하며 두 팔을 들어 올리고 있다. 도로 위 결승 테이프가 허리 부위를 일부 가리고, 양옆에는 관중이 보인다.",
+    "uncertainty_notes": "한쪽 발은 지면에 닿아 있는 것으로 보인다."
+  }
+}

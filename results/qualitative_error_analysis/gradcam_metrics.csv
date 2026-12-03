@@ -1,0 +1,117 @@
+﻿image_id,blind_id,training_strategy,cam_target,cam_class,padding_cam_share,padding_area_share
+s40_04058d1f29ea3929d31c,Q16,feature_extraction,pred,Jumping,0.07834139466285706,0.25
+s40_186d2fde4f04ceef73eb,Q26,feature_extraction,pred,Jumping,0.052336156368255615,0.25
+s40_1d13218e9f7091f78bab,Q23,feature_extraction,pred,Jumping,0.05621121823787689,0.253125
+s40_4e023fc0d819110e9944,Q15,feature_extraction,pred,Climbing,0.1724870353937149,0.334375
+s40_4e023fc0d819110e9944,Q15,feature_extraction,true,Jumping,0.7082568407058716,0.334375
+s40_762c544fe130664503fe,Q24,feature_extraction,pred,Jumping,0.028975164517760277,0.084375
+s40_835fb4340fd1f1fa3934,Q06,feature_extraction,pred,Riding Bike,6.259997462620959e-05,0.30625
+s40_3b77ca8207bd1f31e6aa,Q13,feature_extraction,pred,Riding Horse,0.021631551906466484,0.334375
+s40_c8b963fa206c2294b784,Q01,feature_extraction,pred,Riding Horse,0.05364641547203064,0.275
+s40_3727d11bf7fd75c4c550,Q28,feature_extraction,pred,Rowing Boat,0.01186882983893156,0.321875
+s40_ebbb3d861216757f54fb,Q12,feature_extraction,pred,Rowing Boat,0.020693499594926834,0.334375
+s40_095e4ae395f5b0a66a65,Q09,feature_extraction,pred,Jumping,0.11481275409460068,0.278125
+s40_095e4ae395f5b0a66a65,Q09,feature_extraction,true,Running,0.9949206709861755,0.278125
+s40_22d21ba5dca59ebea834,Q20,feature_extraction,pred,Running,0.1560644805431366,0.33125
+s40_2bed7f28812f4c7a35c0,Q19,feature_extraction,pred,Riding Horse,0.0002648447116371244,0.1125
+s40_2bed7f28812f4c7a35c0,Q19,feature_extraction,true,Running,0.06088896468281746,0.1125
+s40_344e62dcdb420d2cfed3,Q27,feature_extraction,pred,Running,0.040969617664813995,0.165625
+s40_6a57733cf098a8d69fa7,Q21,feature_extraction,pred,Riding Bike,0.020599519833922386,0.265625
+s40_6a57733cf098a8d69fa7,Q21,feature_extraction,true,Running,0.34093189239501953,0.265625
+s40_7c7994ed193a3535ddc3,Q17,feature_extraction,pred,Throwing Frisbee,0.06615346670150757,0.346875
+s40_7c7994ed193a3535ddc3,Q17,feature_extraction,true,Running,0.31415891647338867,0.346875
+s40_7efa6b8e74daf839cf70,Q02,feature_extraction,pred,Running,0.13900278508663177,0.446875
+s40_b44a82f7664c7de7fd3c,Q05,feature_extraction,pred,Running,0.02453000470995903,0.209375
+s40_c7af4ac36a1f3b34686d,Q10,feature_extraction,pred,Running,0.07752905040979385,0.334375
+s40_cfdb888b73fe325d459f,Q11,feature_extraction,pred,Jumping,0.2108507752418518,0.3125
+s40_cfdb888b73fe325d459f,Q11,feature_extraction,true,Running,0.2611679136753082,0.3125
+s40_f19bbfc4498a1929c0a3,Q14,feature_extraction,pred,Riding Horse,0.10282581299543381,0.3125
+s40_f19bbfc4498a1929c0a3,Q14,feature_extraction,true,Running,0.4217755198478699,0.3125
+s40_029af1e3d7b9729f517c,Q18,feature_extraction,pred,Running,0.07014109939336777,0.334375
+s40_029af1e3d7b9729f517c,Q18,feature_extraction,true,Throwing Frisbee,0.0047991336323320866,0.334375
+s40_07438de0d50b0254f484,Q04,feature_extraction,pred,Throwing Frisbee,0.07414975017309189,0.3
+s40_6e58f8b80c338761eae5,Q03,feature_extraction,pred,Shooting Arrow,0.10533814132213593,0.509375
+s40_6e58f8b80c338761eae5,Q03,feature_extraction,true,Throwing Frisbee,0.1464456170797348,0.509375
+s40_d1d1175e26edf4a368a2,Q08,feature_extraction,pred,Shooting Arrow,0.03437831252813339,0.25
+s40_d1d1175e26edf4a368a2,Q08,feature_extraction,true,Throwing Frisbee,0.03142298385500908,0.25
+s40_d28d67efec96fd12abe0,Q25,feature_extraction,pred,Throwing Frisbee,0.006523427553474903,0.334375
+s40_da63ddec4b0b083436a3,Q22,feature_extraction,pred,Throwing Frisbee,0.05500442534685135,0.36875
+s40_f15ed94d85c5aecd8d69,Q07,feature_extraction,pred,Shooting Arrow,0.06186017021536827,0.25
+s40_f15ed94d85c5aecd8d69,Q07,feature_extraction,true,Throwing Frisbee,0.0,0.25
+s40_04058d1f29ea3929d31c,Q16,fine_tuning,pred,Shooting Arrow,0.018837405368685722,0.25
+s40_04058d1f29ea3929d31c,Q16,fine_tuning,true,Jumping,0.03786054998636246,0.25
+s40_186d2fde4f04ceef73eb,Q26,fine_tuning,pred,Jumping,0.043039802461862564,0.25
+s40_1d13218e9f7091f78bab,Q23,fine_tuning,pred,Jumping,0.03724997118115425,0.253125
+s40_4e023fc0d819110e9944,Q15,fine_tuning,pred,Jumping,0.010735249146819115,0.334375
+s40_762c544fe130664503fe,Q24,fine_tuning,pred,Jumping,0.022069180384278297,0.084375
+s40_835fb4340fd1f1fa3934,Q06,fine_tuning,pred,Climbing,0.05587611719965935,0.30625
+s40_835fb4340fd1f1fa3934,Q06,fine_tuning,true,Riding Bike,0.005405069794505835,0.30625
+s40_3b77ca8207bd1f31e6aa,Q13,fine_tuning,pred,Riding Horse,0.013738253153860569,0.334375
+s40_c8b963fa206c2294b784,Q01,fine_tuning,pred,Riding Horse,0.05696627125144005,0.275
+s40_3727d11bf7fd75c4c550,Q28,fine_tuning,pred,Rowing Boat,0.11107173562049866,0.321875
+s40_ebbb3d861216757f54fb,Q12,fine_tuning,pred,Rowing Boat,0.1476159542798996,0.334375
+s40_095e4ae395f5b0a66a65,Q09,fine_tuning,pred,Jumping,0.008872202597558498,0.278125
+s40_095e4ae395f5b0a66a65,Q09,fine_tuning,true,Running,0.7458107471466064,0.278125
+s40_22d21ba5dca59ebea834,Q20,fine_tuning,pred,Running,0.1648334413766861,0.33125
+s40_2bed7f28812f4c7a35c0,Q19,fine_tuning,pred,Riding Horse,0.018254531547427177,0.1125
+s40_2bed7f28812f4c7a35c0,Q19,fine_tuning,true,Running,0.053724486380815506,0.1125
+s40_344e62dcdb420d2cfed3,Q27,fine_tuning,pred,Running,0.053094152361154556,0.165625
+s40_6a57733cf098a8d69fa7,Q21,fine_tuning,pred,Riding Bike,0.0708966851234436,0.265625
+s40_6a57733cf098a8d69fa7,Q21,fine_tuning,true,Running,0.30581724643707275,0.265625
+s40_7c7994ed193a3535ddc3,Q17,fine_tuning,pred,Throwing Frisbee,0.11231475323438644,0.346875
+s40_7c7994ed193a3535ddc3,Q17,fine_tuning,true,Running,0.24367853999137878,0.346875
+s40_7efa6b8e74daf839cf70,Q02,fine_tuning,pred,Running,0.2620873749256134,0.446875
+s40_b44a82f7664c7de7fd3c,Q05,fine_tuning,pred,Running,0.08348246663808823,0.209375
+s40_c7af4ac36a1f3b34686d,Q10,fine_tuning,pred,Running,0.12183401733636856,0.334375
+s40_cfdb888b73fe325d459f,Q11,fine_tuning,pred,Jumping,0.12995971739292145,0.3125
+s40_cfdb888b73fe325d459f,Q11,fine_tuning,true,Running,0.3011450469493866,0.3125
+s40_f19bbfc4498a1929c0a3,Q14,fine_tuning,pred,Running,0.4383423626422882,0.3125
+s40_029af1e3d7b9729f517c,Q18,fine_tuning,pred,Running,0.14255291223526,0.334375
+s40_029af1e3d7b9729f517c,Q18,fine_tuning,true,Throwing Frisbee,0.0011402026284486055,0.334375
+s40_07438de0d50b0254f484,Q04,fine_tuning,pred,Throwing Frisbee,0.042843788862228394,0.3
+s40_6e58f8b80c338761eae5,Q03,fine_tuning,pred,Jumping,0.035970866680145264,0.509375
+s40_6e58f8b80c338761eae5,Q03,fine_tuning,true,Throwing Frisbee,0.3301028609275818,0.509375
+s40_d1d1175e26edf4a368a2,Q08,fine_tuning,pred,Jumping,0.07772201299667358,0.25
+s40_d1d1175e26edf4a368a2,Q08,fine_tuning,true,Throwing Frisbee,0.05992872267961502,0.25
+s40_d28d67efec96fd12abe0,Q25,fine_tuning,pred,Throwing Frisbee,0.08253706246614456,0.334375
+s40_da63ddec4b0b083436a3,Q22,fine_tuning,pred,Throwing Frisbee,0.1258658468723297,0.36875
+s40_f15ed94d85c5aecd8d69,Q07,fine_tuning,pred,Jumping,0.06641088426113129,0.25
+s40_f15ed94d85c5aecd8d69,Q07,fine_tuning,true,Throwing Frisbee,0.05849434435367584,0.25
+s40_04058d1f29ea3929d31c,Q16,partial_fine_tuning,pred,Jumping,0.04923367127776146,0.25
+s40_186d2fde4f04ceef73eb,Q26,partial_fine_tuning,pred,Jumping,0.0458628349006176,0.25
+s40_1d13218e9f7091f78bab,Q23,partial_fine_tuning,pred,Jumping,0.03681691735982895,0.253125
+s40_4e023fc0d819110e9944,Q15,partial_fine_tuning,pred,Jumping,0.011245008558034897,0.334375
+s40_762c544fe130664503fe,Q24,partial_fine_tuning,pred,Running,0.028921695426106453,0.084375
+s40_762c544fe130664503fe,Q24,partial_fine_tuning,true,Jumping,0.010762068443000317,0.084375
+s40_835fb4340fd1f1fa3934,Q06,partial_fine_tuning,pred,Riding Bike,0.013968881219625473,0.30625
+s40_3b77ca8207bd1f31e6aa,Q13,partial_fine_tuning,pred,Riding Horse,0.031123721972107887,0.334375
+s40_c8b963fa206c2294b784,Q01,partial_fine_tuning,pred,Riding Horse,0.04788364842534065,0.275
+s40_3727d11bf7fd75c4c550,Q28,partial_fine_tuning,pred,Rowing Boat,0.13262110948562622,0.321875
+s40_ebbb3d861216757f54fb,Q12,partial_fine_tuning,pred,Rowing Boat,0.139561727643013,0.334375
+s40_095e4ae395f5b0a66a65,Q09,partial_fine_tuning,pred,Jumping,0.013849551789462566,0.278125
+s40_095e4ae395f5b0a66a65,Q09,partial_fine_tuning,true,Running,0.13858811557292938,0.278125
+s40_22d21ba5dca59ebea834,Q20,partial_fine_tuning,pred,Running,0.12283795326948166,0.33125
+s40_2bed7f28812f4c7a35c0,Q19,partial_fine_tuning,pred,Riding Horse,0.0288445632904768,0.1125
+s40_2bed7f28812f4c7a35c0,Q19,partial_fine_tuning,true,Running,0.025054531171917915,0.1125
+s40_344e62dcdb420d2cfed3,Q27,partial_fine_tuning,pred,Running,0.032194849103689194,0.165625
+s40_6a57733cf098a8d69fa7,Q21,partial_fine_tuning,pred,Riding Bike,0.06365009397268295,0.265625
+s40_6a57733cf098a8d69fa7,Q21,partial_fine_tuning,true,Running,0.38930410146713257,0.265625
+s40_7c7994ed193a3535ddc3,Q17,partial_fine_tuning,pred,Throwing Frisbee,0.12359360605478287,0.346875
+s40_7c7994ed193a3535ddc3,Q17,partial_fine_tuning,true,Running,0.11475074291229248,0.346875
+s40_7efa6b8e74daf839cf70,Q02,partial_fine_tuning,pred,Running,0.14549867808818817,0.446875
+s40_b44a82f7664c7de7fd3c,Q05,partial_fine_tuning,pred,Throwing Frisbee,0.029516082257032394,0.209375
+s40_b44a82f7664c7de7fd3c,Q05,partial_fine_tuning,true,Running,0.04343019798398018,0.209375
+s40_c7af4ac36a1f3b34686d,Q10,partial_fine_tuning,pred,Running,0.09875798225402832,0.334375
+s40_cfdb888b73fe325d459f,Q11,partial_fine_tuning,pred,Running,0.2073904126882553,0.3125
+s40_f19bbfc4498a1929c0a3,Q14,partial_fine_tuning,pred,Running,0.31945937871932983,0.3125
+s40_029af1e3d7b9729f517c,Q18,partial_fine_tuning,pred,Running,0.10833004862070084,0.334375
+s40_029af1e3d7b9729f517c,Q18,partial_fine_tuning,true,Throwing Frisbee,0.0024869462940841913,0.334375
+s40_07438de0d50b0254f484,Q04,partial_fine_tuning,pred,Throwing Frisbee,0.037908319383859634,0.3
+s40_6e58f8b80c338761eae5,Q03,partial_fine_tuning,pred,Jumping,0.05373448505997658,0.509375
+s40_6e58f8b80c338761eae5,Q03,partial_fine_tuning,true,Throwing Frisbee,0.24516068398952484,0.509375
+s40_d1d1175e26edf4a368a2,Q08,partial_fine_tuning,pred,Jumping,0.07802501320838928,0.25
+s40_d1d1175e26edf4a368a2,Q08,partial_fine_tuning,true,Throwing Frisbee,0.09084782004356384,0.25
+s40_d28d67efec96fd12abe0,Q25,partial_fine_tuning,pred,Throwing Frisbee,0.10044440627098083,0.334375
+s40_da63ddec4b0b083436a3,Q22,partial_fine_tuning,pred,Throwing Frisbee,0.13182321190834045,0.36875
+s40_f15ed94d85c5aecd8d69,Q07,partial_fine_tuning,pred,Jumping,0.08652117848396301,0.25
+s40_f15ed94d85c5aecd8d69,Q07,partial_fine_tuning,true,Throwing Frisbee,0.0,0.25

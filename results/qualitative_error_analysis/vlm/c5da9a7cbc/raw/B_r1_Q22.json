@@ -1,0 +1,38 @@
+{
+  "blind_id": "Q22",
+  "stage": "B",
+  "repeat": 1,
+  "prompt_version": "c5da9a7cbc",
+  "prompt_text": "이 이미지의 실제 라벨은 \"Throwing Frisbee\"입니다.\nResNet18 분류 모델은 9회 예측 모두 정분류했습니다. 정답 다음으로 확률이 높았던 경쟁 클래스는 \"Running\"입니다.\n\n1. 관찰 항목을 정의에 따라 기록하세요.\n2. 실제 라벨을 뒷받침하는 시각적 근거와 \"Running\"로 보일 수 있는 시각적 근거를 각각 기록하세요.\n3. 두 클래스를 구분하는 데 중요한 특징을 설명하세요.\n4. 분류 모델이 혼동했을 가능성이 있는 이미지 요인을 고르고 설명하세요. 확인할 수 없는 요인은 고르지 마세요.\n5. 라벨이 이미지 내용과 일치하는지, 추가로 확인할 사항, 판단하기 어려운 점을 기록하세요.",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0835f4288aab134a006b10c8775ff087d0963450b24fe79b56",
+  "called_at": "2026-12-03T10:40:14",
+  "input_tokens": 1477,
+  "output_tokens": 1003,
+  "output": {
+    "person_count": "one",
+    "main_actor_clear": "yes",
+    "person_size": "large",
+    "camera_view": "side",
+    "body_truncation": "partial",
+    "body_occlusion": "none",
+    "ground_contact": "unclear",
+    "pose_clarity": "clear",
+    "tool_visibility": "clear_large",
+    "background_type": "sports_field",
+    "background_distractor": "no",
+    "static_ambiguity": "clear",
+    "true_class_evidence": "인물이 팔을 뻗어 던지는 동작을 하고 있으며, 오른쪽에 프리스비가 날아가는 모습이 보인다.",
+    "compare_class_evidence": "몸이 기울어 있고 다리가 움직이는 자세라 달리기 동작처럼 보일 수 있다.",
+    "distinguishing_features": "프리스비가 보이고 팔 동작이 던지기 동작과 이어지는 점이 중요하다. 달리기는 달리는 보폭과 팔의 반복적인 흔들림이 중심이다.",
+    "possible_error_factors": [
+      "pose_similarity",
+      "body_truncated"
+    ],
+    "factor_explanation": "기울어진 몸과 움직이는 다리가 달리기와 비슷한 인상을 줄 수 있다. 발 일부가 이미지 아래 경계에서 잘려 전체 자세를 확인하기 어렵다.",
+    "label_consistency": "consistent",
+    "things_to_verify": "프리스비가 인물의 던지기 동작으로 날아가는 순간인지 확인할 수 있다.",
+    "hard_to_judge": "발이 잘려 있어 지면 접촉 여부와 정확한 다리 자세를 판단하기 어렵다."
+  }
+}

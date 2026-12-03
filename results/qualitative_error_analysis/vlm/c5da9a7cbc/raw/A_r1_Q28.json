@@ -1,0 +1,31 @@
+{
+  "blind_id": "Q28",
+  "stage": "A",
+  "repeat": 1,
+  "prompt_version": "c5da9a7cbc",
+  "prompt_text": "이 이미지의 관찰 항목을 정의에 따라 기록하세요.\n그다음 8개 행동 클래스 중 가장 그럴듯한 행동을 고르고(action_guess),\n확신 정도와 판단이 어려운 점이 있다면 함께 기록하세요.",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0abbd7045a3cdd61006b10c73bc42487d08402c098dc547fef",
+  "called_at": "2026-12-03T10:34:56",
+  "input_tokens": 1272,
+  "output_tokens": 547,
+  "output": {
+    "person_count": "two_to_three",
+    "main_actor_clear": "no",
+    "person_size": "medium",
+    "camera_view": "side",
+    "body_truncation": "none",
+    "body_occlusion": "partial",
+    "ground_contact": "unclear",
+    "pose_clarity": "ambiguous",
+    "tool_visibility": "clear_large",
+    "background_type": "water",
+    "background_distractor": "no",
+    "static_ambiguity": "ambiguous",
+    "action_guess": "Rowing Boat",
+    "guess_confidence": "medium",
+    "visible_description": "물 위의 고무보트에 세 사람이 타고 있다. 보트 안에 노가 보이며, 주변은 바위와 식물이 있는 강가다.",
+    "uncertainty_notes": "노는 보이지만 실제로 젓는 동작은 뚜렷하지 않아 정지한 상태만으로 행동을 확정하기 어렵다."
+  }
+}

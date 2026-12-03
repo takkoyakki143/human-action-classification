@@ -1,0 +1,31 @@
+{
+  "blind_id": "Q12",
+  "stage": "A",
+  "repeat": 2,
+  "prompt_version": "c5da9a7cbc",
+  "prompt_text": "이 이미지의 관찰 항목을 정의에 따라 기록하세요.\n그다음 8개 행동 클래스 중 가장 그럴듯한 행동을 고르고(action_guess),\n확신 정도와 판단이 어려운 점이 있다면 함께 기록하세요.",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0af6e1b8f91ff314006b10c77360a487d0898bdf7959fbefc7",
+  "called_at": "2026-12-03T10:35:51",
+  "input_tokens": 1284,
+  "output_tokens": 412,
+  "output": {
+    "person_count": "one",
+    "main_actor_clear": "yes",
+    "person_size": "large",
+    "camera_view": "front",
+    "body_truncation": "partial",
+    "body_occlusion": "partial",
+    "ground_contact": "grounded",
+    "pose_clarity": "clear",
+    "tool_visibility": "clear_large",
+    "background_type": "water",
+    "background_distractor": "no",
+    "static_ambiguity": "clear",
+    "action_guess": "Rowing Boat",
+    "guess_confidence": "high",
+    "visible_description": "물 위의 좁은 보트에 앉은 한 사람이 양손으로 노를 잡고 젓는 자세를 취하고 있다.",
+    "uncertainty_notes": "인물의 하체 일부가 화면 아래에서 잘려 있고 노가 팔 일부와 겹쳐 보인다."
+  }
+}

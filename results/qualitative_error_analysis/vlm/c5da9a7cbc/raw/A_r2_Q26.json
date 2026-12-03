@@ -1,0 +1,31 @@
+{
+  "blind_id": "Q26",
+  "stage": "A",
+  "repeat": 2,
+  "prompt_version": "c5da9a7cbc",
+  "prompt_text": "이 이미지의 관찰 항목을 정의에 따라 기록하세요.\n그다음 8개 행동 클래스 중 가장 그럴듯한 행동을 고르고(action_guess),\n확신 정도와 판단이 어려운 점이 있다면 함께 기록하세요.",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_062b04f8f2e24f8d006b10c7b3aaac87d0a9922bd956f870a0",
+  "called_at": "2026-12-03T10:36:54",
+  "input_tokens": 1260,
+  "output_tokens": 304,
+  "output": {
+    "person_count": "two_to_three",
+    "main_actor_clear": "no",
+    "person_size": "large",
+    "camera_view": "front",
+    "body_truncation": "none",
+    "body_occlusion": "none",
+    "ground_contact": "airborne",
+    "pose_clarity": "clear",
+    "tool_visibility": "not_visible",
+    "background_type": "water",
+    "background_distractor": "no",
+    "static_ambiguity": "clear",
+    "action_guess": "Jumping",
+    "guess_confidence": "high",
+    "visible_description": "바닷가 얕은 물에서 두 사람이 팔과 다리를 들어 올린 채 뛰어오르고 있다. 뒤로 파도가 보인다.",
+    "uncertainty_notes": "두 사람 모두 점프하는 모습이 뚜렷해 행동 주체를 한 명으로 특정하기 어렵다."
+  }
+}

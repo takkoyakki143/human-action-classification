@@ -1,0 +1,31 @@
+{
+  "blind_id": "Q22",
+  "stage": "A",
+  "repeat": 1,
+  "prompt_version": "c5da9a7cbc",
+  "prompt_text": "이 이미지의 관찰 항목을 정의에 따라 기록하세요.\n그다음 8개 행동 클래스 중 가장 그럴듯한 행동을 고르고(action_guess),\n확신 정도와 판단이 어려운 점이 있다면 함께 기록하세요.",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_00a3a86911a3fdbe006b10c7204a0087d0a09054bd0e9b557d",
+  "called_at": "2026-12-03T10:34:29",
+  "input_tokens": 1284,
+  "output_tokens": 488,
+  "output": {
+    "person_count": "one",
+    "main_actor_clear": "yes",
+    "person_size": "large",
+    "camera_view": "side",
+    "body_truncation": "partial",
+    "body_occlusion": "none",
+    "ground_contact": "grounded",
+    "pose_clarity": "clear",
+    "tool_visibility": "clear_large",
+    "background_type": "sports_field",
+    "background_distractor": "no",
+    "static_ambiguity": "clear",
+    "action_guess": "Throwing Frisbee",
+    "guess_confidence": "high",
+    "visible_description": "잔디밭에 선 인물이 오른쪽을 향해 팔을 뻗고 있으며, 오른쪽 공중에 원반이 보입니다. 배경에는 나무와 풀이 있습니다.",
+    "uncertainty_notes": "발 일부가 이미지 아래 경계에서 잘려 있습니다."
+  }
+}

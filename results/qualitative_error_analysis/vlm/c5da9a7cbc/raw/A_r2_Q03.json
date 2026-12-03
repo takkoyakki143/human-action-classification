@@ -1,0 +1,31 @@
+{
+  "blind_id": "Q03",
+  "stage": "A",
+  "repeat": 2,
+  "prompt_version": "c5da9a7cbc",
+  "prompt_text": "이 이미지의 관찰 항목을 정의에 따라 기록하세요.\n그다음 8개 행동 클래스 중 가장 그럴듯한 행동을 고르고(action_guess),\n확신 정도와 판단이 어려운 점이 있다면 함께 기록하세요.",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0c7a6e2040f32b3e006b10c74b983087d0887eb818583089f2",
+  "called_at": "2026-12-03T10:35:12",
+  "input_tokens": 1509,
+  "output_tokens": 441,
+  "output": {
+    "person_count": "one",
+    "main_actor_clear": "yes",
+    "person_size": "large",
+    "camera_view": "side",
+    "body_truncation": "partial",
+    "body_occlusion": "none",
+    "ground_contact": "grounded",
+    "pose_clarity": "clear",
+    "tool_visibility": "clear_small",
+    "background_type": "natural_terrain",
+    "background_distractor": "no",
+    "static_ambiguity": "clear",
+    "action_guess": "Throwing Frisbee",
+    "guess_confidence": "high",
+    "visible_description": "모자를 쓴 한 사람이 팔을 뻗어 던지는 자세를 취하고 있으며, 왼쪽에는 쇠사슬이 달린 원반 골대가 보입니다. 골대 근처 공중에 작은 원반이 보이고, 인물의 다리는 화면 아래쪽 경계에서 일부 잘려 있습니다.",
+    "uncertainty_notes": "원반이 작지만 던지는 자세와 골대가 함께 보여 프리스비 던지기로 판단했습니다."
+  }
+}

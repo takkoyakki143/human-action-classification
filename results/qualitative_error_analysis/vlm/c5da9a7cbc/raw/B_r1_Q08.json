@@ -1,0 +1,39 @@
+{
+  "blind_id": "Q08",
+  "stage": "B",
+  "repeat": 1,
+  "prompt_version": "c5da9a7cbc",
+  "prompt_text": "이 이미지의 실제 라벨은 \"Throwing Frisbee\"입니다.\nResNet18 분류 모델은 9회 예측 중 8회 오분류했으며, 가장 많이 예측한 오답은 \"Jumping\"(5회)입니다.\n\n1. 관찰 항목을 정의에 따라 기록하세요.\n2. 실제 라벨을 뒷받침하는 시각적 근거와 \"Jumping\"로 보일 수 있는 시각적 근거를 각각 기록하세요.\n3. 두 클래스를 구분하는 데 중요한 특징을 설명하세요.\n4. 분류 모델이 혼동했을 가능성이 있는 이미지 요인을 고르고 설명하세요. 확인할 수 없는 요인은 고르지 마세요.\n5. 라벨이 이미지 내용과 일치하는지, 추가로 확인할 사항, 판단하기 어려운 점을 기록하세요.",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_04a4ab2d1ec28291006b10c801be0887d0899174d39ee18ab1",
+  "called_at": "2026-12-03T10:38:15",
+  "input_tokens": 1457,
+  "output_tokens": 770,
+  "output": {
+    "person_count": "one",
+    "main_actor_clear": "yes",
+    "person_size": "large",
+    "camera_view": "above_or_below",
+    "body_truncation": "severe",
+    "body_occlusion": "none",
+    "ground_contact": "unclear",
+    "pose_clarity": "clear",
+    "tool_visibility": "clear_large",
+    "background_type": "other",
+    "background_distractor": "no",
+    "static_ambiguity": "clear",
+    "true_class_evidence": "인물이 한 손에 프리스비를 들고 팔을 머리 뒤로 젖힌 채 던지려는 자세를 취하고 있습니다.",
+    "compare_class_evidence": "팔을 높이 들고 상체를 기울인 자세가 도약 동작처럼 보일 수 있습니다. 다만 다리가 보이지 않아 실제로 공중에 떠 있는지는 확인할 수 없습니다.",
+    "distinguishing_features": "프리스비를 쥔 손과 던지기 위해 팔을 젖힌 자세가 Throwing Frisbee의 핵심 단서입니다. Jumping이라면 지면에서 발이 떨어진 모습이나 도약 자세가 중요하지만 이 이미지에서는 확인되지 않습니다.",
+    "possible_error_factors": [
+      "pose_similarity",
+      "body_truncated",
+      "unusual_viewpoint"
+    ],
+    "factor_explanation": "팔을 높이 들고 몸을 기울인 동작이 도약 자세와 비슷하게 보일 수 있습니다. 하반신이 프레임 밖에 있어 발의 지면 접촉 여부를 판단할 수 없고, 아래쪽에서 올려다본 구도가 자세를 더 극적으로 보이게 합니다.",
+    "label_consistency": "consistent",
+    "things_to_verify": "연속 영상이나 다른 프레임에서 프리스비를 실제로 던지는 동작과 발의 지면 접촉 여부를 확인하면 좋습니다.",
+    "hard_to_judge": "하반신이 보이지 않아 인물이 점프 중인지 여부는 판단하기 어렵습니다."
+  }
+}

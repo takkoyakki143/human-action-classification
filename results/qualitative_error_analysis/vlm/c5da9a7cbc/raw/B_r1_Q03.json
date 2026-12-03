@@ -1,0 +1,40 @@
+{
+  "blind_id": "Q03",
+  "stage": "B",
+  "repeat": 1,
+  "prompt_version": "c5da9a7cbc",
+  "prompt_text": "이 이미지의 실제 라벨은 \"Throwing Frisbee\"입니다.\nResNet18 분류 모델은 9회 예측 중 9회 오분류했으며, 가장 많이 예측한 오답은 \"Shooting Arrow\"(5회)입니다.\n\n1. 관찰 항목을 정의에 따라 기록하세요.\n2. 실제 라벨을 뒷받침하는 시각적 근거와 \"Shooting Arrow\"로 보일 수 있는 시각적 근거를 각각 기록하세요.\n3. 두 클래스를 구분하는 데 중요한 특징을 설명하세요.\n4. 분류 모델이 혼동했을 가능성이 있는 이미지 요인을 고르고 설명하세요. 확인할 수 없는 요인은 고르지 마세요.\n5. 라벨이 이미지 내용과 일치하는지, 추가로 확인할 사항, 판단하기 어려운 점을 기록하세요.",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0a6b5f1cf68fdc0d006b10c7d42af887d0b02ee79558e5f28e",
+  "called_at": "2026-12-03T10:37:34",
+  "input_tokens": 1708,
+  "output_tokens": 1435,
+  "output": {
+    "person_count": "one",
+    "main_actor_clear": "yes",
+    "person_size": "large",
+    "camera_view": "front",
+    "body_truncation": "partial",
+    "body_occlusion": "none",
+    "ground_contact": "grounded",
+    "pose_clarity": "clear",
+    "tool_visibility": "clear_large",
+    "background_type": "natural_terrain",
+    "background_distractor": "no",
+    "static_ambiguity": "clear",
+    "true_class_evidence": "인물이 한쪽 팔을 뻗어 던지는 동작을 하고 있고, 왼쪽에 날아가는 붉은 원반이 보입니다. 옆에는 디스크 골프 바스켓이 있습니다.",
+    "compare_class_evidence": "팔을 뻗은 자세가 조준하거나 쏘는 동작처럼 보일 여지는 있지만, 활이나 화살은 보이지 않습니다.",
+    "distinguishing_features": "원반을 던질 때는 손에서 떨어진 원반이 보일 수 있고, 이 이미지에도 날아가는 원반과 디스크 골프 바스켓이 있습니다. 활과 화살을 쏘는 동작에 필요한 활이나 화살은 확인되지 않습니다.",
+    "possible_error_factors": [
+      "pose_similarity",
+      "tool_small",
+      "body_truncated",
+      "background_context"
+    ],
+    "factor_explanation": "팔을 뻗은 투척 자세가 조준 동작과 일부 비슷할 수 있습니다. 원반은 보이지만 인물보다 작고, 인물의 발 일부가 화면 아래에서 잘렸습니다. 바스켓이 표적처럼 보여 배경 맥락을 혼동했을 가능성도 있습니다.",
+    "label_consistency": "consistent",
+    "things_to_verify": "붉은 물체가 프리스비인지, 그리고 인물이 디스크 골프 바스켓을 향해 던지는 장면인지 확인할 수 있습니다.",
+    "hard_to_judge": "원반이 작고 비스듬히 보여 정확한 형태는 다소 불분명하지만, 활이나 화살은 보이지 않습니다."
+  }
+}

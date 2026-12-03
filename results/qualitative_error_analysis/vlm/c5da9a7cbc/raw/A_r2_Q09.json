@@ -1,0 +1,31 @@
+{
+  "blind_id": "Q09",
+  "stage": "A",
+  "repeat": 2,
+  "prompt_version": "c5da9a7cbc",
+  "prompt_text": "이 이미지의 관찰 항목을 정의에 따라 기록하세요.\n그다음 8개 행동 클래스 중 가장 그럴듯한 행동을 고르고(action_guess),\n확신 정도와 판단이 어려운 점이 있다면 함께 기록하세요.",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0d67bed0d3646403006b10c766778887d09ded0349e800d8e2",
+  "called_at": "2026-12-03T10:35:38",
+  "input_tokens": 1260,
+  "output_tokens": 375,
+  "output": {
+    "person_count": "one",
+    "main_actor_clear": "yes",
+    "person_size": "medium",
+    "camera_view": "back",
+    "body_truncation": "none",
+    "body_occlusion": "none",
+    "ground_contact": "grounded",
+    "pose_clarity": "ambiguous",
+    "tool_visibility": "not_visible",
+    "background_type": "urban",
+    "background_distractor": "no",
+    "static_ambiguity": "ambiguous",
+    "action_guess": "Running",
+    "guess_confidence": "low",
+    "visible_description": "철제 다리 위에서 등을 보인 사람이 한 명 걸어가거나 달리는 듯한 모습이다. 다리 양옆과 위쪽에 철골 구조물이 보인다.",
+    "uncertainty_notes": "다리가 앞뒤로 벌어져 있지만 한 장의 정지 이미지로는 달리기인지 걷기인지 확실히 구분하기 어렵다."
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "blind_id": "Q16",
+  "stage": "B",
+  "repeat": 1,
+  "prompt_version": "c5da9a7cbc",
+  "prompt_text": "이 이미지의 실제 라벨은 \"Jumping\"입니다.\nResNet18 분류 모델은 9회 예측 중 2회 오분류했으며, 가장 많이 예측한 오답은 \"Shooting Arrow\"(2회)입니다.\n\n1. 관찰 항목을 정의에 따라 기록하세요.\n2. 실제 라벨을 뒷받침하는 시각적 근거와 \"Shooting Arrow\"로 보일 수 있는 시각적 근거를 각각 기록하세요.\n3. 두 클래스를 구분하는 데 중요한 특징을 설명하세요.\n4. 분류 모델이 혼동했을 가능성이 있는 이미지 요인을 고르고 설명하세요. 확인할 수 없는 요인은 고르지 마세요.\n5. 라벨이 이미지 내용과 일치하는지, 추가로 확인할 사항, 판단하기 어려운 점을 기록하세요.",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_03472ef7eb5c2118006b10c83ef6f887d0a19ca4e47e6dfbba",
+  "called_at": "2026-12-03T10:39:19",
+  "input_tokens": 1566,
+  "output_tokens": 1138,
+  "output": {
+    "person_count": "four_plus",
+    "main_actor_clear": "yes",
+    "person_size": "large",
+    "camera_view": "front",
+    "body_truncation": "none",
+    "body_occlusion": "none",
+    "ground_contact": "airborne",
+    "pose_clarity": "clear",
+    "tool_visibility": "not_visible",
+    "background_type": "indoor",
+    "background_distractor": "no",
+    "static_ambiguity": "clear",
+    "true_class_evidence": "중앙 인물이 양발을 지면에서 떼고 무릎을 굽힌 채 공중에 떠 있으며, 양팔을 위로 들어 올리고 있다. 도약 중인 모습으로 보인다.",
+    "compare_class_evidence": "양팔을 높이 든 모습만 보면 팔을 사용하는 동작으로 연상될 여지는 있지만, 활이나 화살은 보이지 않고 사격 자세를 뒷받침하는 뚜렷한 단서는 없다.",
+    "distinguishing_features": "점프는 발이 지면에서 떨어진 전신 자세가 핵심이다. 활쏘기는 보통 활·화살과 조준 또는 당기는 자세가 식별 단서인데, 이 이미지에는 그런 도구가 보이지 않는다.",
+    "possible_error_factors": [
+      "pose_similarity",
+      "tool_occluded_or_absent",
+      "multiple_people",
+      "background_context"
+    ],
+    "factor_explanation": "양팔을 든 자세가 다른 팔 동작으로 느슨하게 연상될 수 있고, 활·화살은 보이지 않는다. 주변에 여러 사람이 있으며 실내 유리 공간과 관중이 배경에 있어 주된 동작에 대한 단서가 분산될 수 있다.",
+    "label_consistency": "consistent",
+    "things_to_verify": "추가 확인이 필요한 사항은 특별히 보이지 않는다. 중앙 인물이 실제로 공중에 떠 있는 모습은 이미지에서 확인된다.",
+    "hard_to_judge": "정지 이미지라 도약의 전후 동작은 알 수 없지만, 촬영 순간의 공중 자세는 비교적 분명하다."
+  }
+}

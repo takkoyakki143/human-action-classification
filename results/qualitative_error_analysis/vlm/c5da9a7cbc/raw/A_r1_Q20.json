@@ -1,0 +1,31 @@
+{
+  "blind_id": "Q20",
+  "stage": "A",
+  "repeat": 1,
+  "prompt_version": "c5da9a7cbc",
+  "prompt_text": "이 이미지의 관찰 항목을 정의에 따라 기록하세요.\n그다음 8개 행동 클래스 중 가장 그럴듯한 행동을 고르고(action_guess),\n확신 정도와 판단이 어려운 점이 있다면 함께 기록하세요.",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_08ae0bd509b95bda006b10c716faf887d0a5c0322fddc7aab1",
+  "called_at": "2026-12-03T10:34:19",
+  "input_tokens": 1272,
+  "output_tokens": 443,
+  "output": {
+    "person_count": "one",
+    "main_actor_clear": "yes",
+    "person_size": "large",
+    "camera_view": "front",
+    "body_truncation": "partial",
+    "body_occlusion": "none",
+    "ground_contact": "grounded",
+    "pose_clarity": "clear",
+    "tool_visibility": "not_visible",
+    "background_type": "natural_terrain",
+    "background_distractor": "no",
+    "static_ambiguity": "clear",
+    "action_guess": "Running",
+    "guess_confidence": "high",
+    "visible_description": "해변 모래사장에서 어린이가 카메라를 향해 달리고 있다. 인물의 발 일부는 이미지 아래쪽 경계에 걸쳐 있다.",
+    "uncertainty_notes": "발이 화면 아래쪽에서 일부 잘려 지면 접촉은 완전히 확인하기 어렵지만, 달리는 자세가 뚜렷하다."
+  }
+}

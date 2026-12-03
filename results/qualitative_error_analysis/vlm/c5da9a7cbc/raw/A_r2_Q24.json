@@ -1,0 +1,31 @@
+{
+  "blind_id": "Q24",
+  "stage": "A",
+  "repeat": 2,
+  "prompt_version": "c5da9a7cbc",
+  "prompt_text": "이 이미지의 관찰 항목을 정의에 따라 기록하세요.\n그다음 8개 행동 클래스 중 가장 그럴듯한 행동을 고르고(action_guess),\n확신 정도와 판단이 어려운 점이 있다면 함께 기록하세요.",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_03b09c6e46038857006b10c7a97d2c87d0ba5b08376e020707",
+  "called_at": "2026-12-03T10:36:45",
+  "input_tokens": 1322,
+  "output_tokens": 352,
+  "output": {
+    "person_count": "two_to_three",
+    "main_actor_clear": "yes",
+    "person_size": "large",
+    "camera_view": "front",
+    "body_truncation": "none",
+    "body_occlusion": "none",
+    "ground_contact": "airborne",
+    "pose_clarity": "clear",
+    "tool_visibility": "not_visible",
+    "background_type": "indoor",
+    "background_distractor": "no",
+    "static_ambiguity": "clear",
+    "action_guess": "Jumping",
+    "guess_confidence": "high",
+    "visible_description": "실내에서 흰 셔츠와 갈색 바지를 입은 인물이 두 발을 바닥에서 띄운 채 앞으로 도약하고 있다. 뒤쪽에는 서 있는 아이 두 명과 크리스마스트리가 보인다.",
+    "uncertainty_notes": "주요 인물의 몸이 공중에 떠 있어 점프 동작으로 판단하기 명확하다."
+  }
+}

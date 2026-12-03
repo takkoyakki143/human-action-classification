@@ -1,0 +1,31 @@
+{
+  "blind_id": "Q17",
+  "stage": "A",
+  "repeat": 2,
+  "prompt_version": "c5da9a7cbc",
+  "prompt_text": "이 이미지의 관찰 항목을 정의에 따라 기록하세요.\n그다음 8개 행동 클래스 중 가장 그럴듯한 행동을 고르고(action_guess),\n확신 정도와 판단이 어려운 점이 있다면 함께 기록하세요.",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_096868c82f3d6d31006b10c78b011487d092217adcb56531e5",
+  "called_at": "2026-12-03T10:36:16",
+  "input_tokens": 1284,
+  "output_tokens": 580,
+  "output": {
+    "person_count": "two_to_three",
+    "main_actor_clear": "yes",
+    "person_size": "large",
+    "camera_view": "front",
+    "body_truncation": "severe",
+    "body_occlusion": "none",
+    "ground_contact": "unclear",
+    "pose_clarity": "clear",
+    "tool_visibility": "not_visible",
+    "background_type": "sports_field",
+    "background_distractor": "no",
+    "static_ambiguity": "ambiguous",
+    "action_guess": "Running",
+    "guess_confidence": "medium",
+    "visible_description": "빨간 상의와 번호표를 착용한 여성이 팔을 굽힌 채 달리는 듯한 자세로 보인다. 아래쪽 신체는 화면 밖으로 잘려 있고, 뒤에는 잔디와 앉아 있는 사람, 차량이 보인다.",
+    "uncertainty_notes": "발과 다리가 충분히 보이지 않아 지면 접촉이나 실제 움직임은 확인하기 어렵다."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "blind_id": "Q02",
+  "stage": "A",
+  "repeat": 2,
+  "prompt_version": "c5da9a7cbc",
+  "prompt_text": "이 이미지의 관찰 항목을 정의에 따라 기록하세요.\n그다음 8개 행동 클래스 중 가장 그럴듯한 행동을 고르고(action_guess),\n확신 정도와 판단이 어려운 점이 있다면 함께 기록하세요.",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0a4321dc865271f9006b10c74607ec87d0a70cc037f53183d5",
+  "called_at": "2026-12-03T10:35:07",
+  "input_tokens": 1204,
+  "output_tokens": 495,
+  "output": {
+    "person_count": "four_plus",
+    "main_actor_clear": "yes",
+    "person_size": "large",
+    "camera_view": "side",
+    "body_truncation": "none",
+    "body_occlusion": "none",
+    "ground_contact": "grounded",
+    "pose_clarity": "clear",
+    "tool_visibility": "not_visible",
+    "background_type": "water",
+    "background_distractor": "no",
+    "static_ambiguity": "clear",
+    "action_guess": "Running",
+    "guess_confidence": "high",
+    "visible_description": "해변가 포장된 길에서 한 여성이 옆모습으로 달리고 있다. 뒤쪽에는 사람들, 파라솔과 바다가 보인다.",
+    "uncertainty_notes": "달리는 자세가 분명해 보이며, 순간적으로 한 발이 지면에서 떨어져 있지만 다른 발은 지면에 닿아 있는 것으로 보인다."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "blind_id": "Q04",
+  "stage": "B",
+  "repeat": 1,
+  "prompt_version": "c5da9a7cbc",
+  "prompt_text": "이 이미지의 실제 라벨은 \"Throwing Frisbee\"입니다.\nResNet18 분류 모델은 9회 예측 모두 정분류했습니다. 정답 다음으로 확률이 높았던 경쟁 클래스는 \"Running\"입니다.\n\n1. 관찰 항목을 정의에 따라 기록하세요.\n2. 실제 라벨을 뒷받침하는 시각적 근거와 \"Running\"로 보일 수 있는 시각적 근거를 각각 기록하세요.\n3. 두 클래스를 구분하는 데 중요한 특징을 설명하세요.\n4. 분류 모델이 혼동했을 가능성이 있는 이미지 요인을 고르고 설명하세요. 확인할 수 없는 요인은 고르지 마세요.\n5. 라벨이 이미지 내용과 일치하는지, 추가로 확인할 사항, 판단하기 어려운 점을 기록하세요.",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_07262543e7dfdc22006b10c7de7a5487d0b7b04646d2f73e8d",
+  "called_at": "2026-12-03T10:37:43",
+  "input_tokens": 1465,
+  "output_tokens": 1184,
+  "output": {
+    "person_count": "one",
+    "main_actor_clear": "yes",
+    "person_size": "large",
+    "camera_view": "front",
+    "body_truncation": "none",
+    "body_occlusion": "none",
+    "ground_contact": "grounded",
+    "pose_clarity": "clear",
+    "tool_visibility": "clear_small",
+    "background_type": "sports_field",
+    "background_distractor": "no",
+    "static_ambiguity": "ambiguous",
+    "true_class_evidence": "잔디밭에 선 인물이 한쪽 팔을 뻗고 있으며, 팔 근처에 파란색 프리스비가 보입니다. 던지기 동작으로 보이는 자세입니다.",
+    "compare_class_evidence": "몸을 앞으로 기울이고 무릎을 굽힌 모습과 운동복 차림은 달리기 동작처럼 보일 수 있습니다.",
+    "distinguishing_features": "프리스비가 보이고 팔을 뻗은 동작이 던지기를 뒷받침합니다. 달리기라면 도구 없이 달리는 보폭과 팔 흔들기가 주된 단서가 됩니다.",
+    "possible_error_factors": [
+      "pose_similarity",
+      "tool_small"
+    ],
+    "factor_explanation": "앞으로 기울고 무릎을 굽힌 자세가 달리는 모습과 일부 비슷합니다. 프리스비는 인물에 비해 작아 세부 형태가 덜 두드러질 수 있습니다.",
+    "label_consistency": "consistent",
+    "things_to_verify": "프리스비가 실제로 인물의 손에 들려 던지는 동작 중인지 확인하면 좋습니다.",
+    "hard_to_judge": "한 장의 정지 이미지라 프리스비를 놓기 전인지 직후인지, 실제 이동 동작이 있는지는 판단하기 어렵습니다."
+  }
+}

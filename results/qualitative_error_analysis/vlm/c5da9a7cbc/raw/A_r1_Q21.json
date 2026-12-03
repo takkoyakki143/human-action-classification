@@ -1,0 +1,31 @@
+{
+  "blind_id": "Q21",
+  "stage": "A",
+  "repeat": 1,
+  "prompt_version": "c5da9a7cbc",
+  "prompt_text": "이 이미지의 관찰 항목을 정의에 따라 기록하세요.\n그다음 8개 행동 클래스 중 가장 그럴듯한 행동을 고르고(action_guess),\n확신 정도와 판단이 어려운 점이 있다면 함께 기록하세요.",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_09115cd2723b0067006b10c71b788487d08b0866912dbaa96f",
+  "called_at": "2026-12-03T10:34:23",
+  "input_tokens": 1260,
+  "output_tokens": 412,
+  "output": {
+    "person_count": "one",
+    "main_actor_clear": "yes",
+    "person_size": "large",
+    "camera_view": "side",
+    "body_truncation": "none",
+    "body_occlusion": "partial",
+    "ground_contact": "grounded",
+    "pose_clarity": "clear",
+    "tool_visibility": "not_visible",
+    "background_type": "indoor",
+    "background_distractor": "no",
+    "static_ambiguity": "clear",
+    "action_guess": "Running",
+    "guess_confidence": "high",
+    "visible_description": "실내 운동 공간에서 빨간 셔츠와 흰색 반바지를 입은 사람이 러닝머신 위에서 달리고 있다. 운동기구 프레임이 다리 일부를 가린다.",
+    "uncertainty_notes": "러닝머신 위에서 달리는 모습이 뚜렷하다."
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "blind_id": "Q02",
+  "stage": "B",
+  "repeat": 1,
+  "prompt_version": "c5da9a7cbc",
+  "prompt_text": "이 이미지의 실제 라벨은 \"Running\"입니다.\nResNet18 분류 모델은 9회 예측 모두 정분류했습니다. 정답 다음으로 확률이 높았던 경쟁 클래스는 \"Throwing Frisbee\"입니다.\n\n1. 관찰 항목을 정의에 따라 기록하세요.\n2. 실제 라벨을 뒷받침하는 시각적 근거와 \"Throwing Frisbee\"로 보일 수 있는 시각적 근거를 각각 기록하세요.\n3. 두 클래스를 구분하는 데 중요한 특징을 설명하세요.\n4. 분류 모델이 혼동했을 가능성이 있는 이미지 요인을 고르고 설명하세요. 확인할 수 없는 요인은 고르지 마세요.\n5. 라벨이 이미지 내용과 일치하는지, 추가로 확인할 사항, 판단하기 어려운 점을 기록하세요.",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0c09f1f2b30d265b006b10c7cc182c87d0a9ba24c1947c9221",
+  "called_at": "2026-12-03T10:37:23",
+  "input_tokens": 1400,
+  "output_tokens": 992,
+  "output": {
+    "person_count": "four_plus",
+    "main_actor_clear": "yes",
+    "person_size": "large",
+    "camera_view": "side",
+    "body_truncation": "none",
+    "body_occlusion": "none",
+    "ground_contact": "grounded",
+    "pose_clarity": "clear",
+    "tool_visibility": "not_visible",
+    "background_type": "water",
+    "background_distractor": "no",
+    "static_ambiguity": "clear",
+    "true_class_evidence": "전경의 인물이 팔을 굽힌 채 다리를 앞뒤로 뻗고 달리는 자세이며, 운동복과 신발을 착용하고 있다.",
+    "compare_class_evidence": "팔이 굽혀져 있고 해변에 여러 사람이 있어 프리스비 활동을 연상할 여지는 있으나, 프리스비나 던지는 동작은 보이지 않는다.",
+    "distinguishing_features": "달리기는 다리가 앞뒤로 뻗은 이동 자세가 핵심이다. 프리스비 던지기는 원반을 들고 팔을 뻗거나 휘두르는 동작이 중요한데, 이 이미지에서는 원반과 던지는 동작이 확인되지 않는다.",
+    "possible_error_factors": [
+      "pose_similarity",
+      "background_context",
+      "multiple_people"
+    ],
+    "factor_explanation": "두 행동 모두 역동적인 야외 운동 자세로 보일 수 있고, 해변이라는 배경과 여러 명의 배경 인물이 프리스비 활동을 연상시킬 수 있다. 다만 주요 인물은 크고 선명하며, 던지는 도구는 보이지 않는다.",
+    "label_consistency": "consistent",
+    "things_to_verify": "배경의 작은 인물들이 프리스비를 들거나 던지고 있는지는 이 이미지에서 명확히 확인되지 않는다.",
+    "hard_to_judge": "주요 인물의 달리기 동작은 분명하다. 지면 접촉은 한쪽 발이 지면에 가까워 보이지만 순간 자세만으로는 완전히 확정하기 어렵다."
+  }
+}

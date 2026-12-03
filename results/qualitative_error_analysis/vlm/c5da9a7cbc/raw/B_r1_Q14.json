@@ -1,0 +1,41 @@
+{
+  "blind_id": "Q14",
+  "stage": "B",
+  "repeat": 1,
+  "prompt_version": "c5da9a7cbc",
+  "prompt_text": "이 이미지의 실제 라벨은 \"Running\"입니다.\nResNet18 분류 모델은 9회 예측 중 5회 오분류했으며, 가장 많이 예측한 오답은 \"Riding Horse\"(3회)입니다.\n\n1. 관찰 항목을 정의에 따라 기록하세요.\n2. 실제 라벨을 뒷받침하는 시각적 근거와 \"Riding Horse\"로 보일 수 있는 시각적 근거를 각각 기록하세요.\n3. 두 클래스를 구분하는 데 중요한 특징을 설명하세요.\n4. 분류 모델이 혼동했을 가능성이 있는 이미지 요인을 고르고 설명하세요. 확인할 수 없는 요인은 고르지 마세요.\n5. 라벨이 이미지 내용과 일치하는지, 추가로 확인할 사항, 판단하기 어려운 점을 기록하세요.",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_04412a2bd4214ecc006b10c830c85087d08e8dc0e0fcdc7d3f",
+  "called_at": "2026-12-03T10:39:04",
+  "input_tokens": 1468,
+  "output_tokens": 993,
+  "output": {
+    "person_count": "four_plus",
+    "main_actor_clear": "yes",
+    "person_size": "medium",
+    "camera_view": "side",
+    "body_truncation": "none",
+    "body_occlusion": "none",
+    "ground_contact": "grounded",
+    "pose_clarity": "clear",
+    "tool_visibility": "not_visible",
+    "background_type": "water",
+    "background_distractor": "yes",
+    "static_ambiguity": "clear",
+    "true_class_evidence": "전경 인물이 몸을 약간 기울이고 팔을 굽힌 채 다리를 앞뒤로 뻗어 달리는 자세를 취하고 있다.",
+    "compare_class_evidence": "인물의 팔다리가 굽혀진 역동적인 자세는 말을 타는 모습과 일부 겹쳐 보일 수 있다. 다만 말이나 안장, 고삐는 보이지 않는다.",
+    "distinguishing_features": "Running은 인물이 자기 발로 지면을 딛고 달리는 동작이다. Riding Horse라면 인물이 말 위에 앉아 있고 말의 몸체와 다리가 보여야 하지만, 이 이미지에는 말이 보이지 않는다.",
+    "possible_error_factors": [
+      "pose_similarity",
+      "multiple_people",
+      "background_context",
+      "image_quality",
+      "tool_occluded_or_absent"
+    ],
+    "factor_explanation": "달리는 인물의 팔다리 자세가 역동적이라 다른 이동 행동의 자세와 혼동될 수 있다. 인물이 화면에서 아주 크지 않고 주변에 여러 사람과 배구 네트가 있어 배경이 복잡하다. 이미지의 세부 묘사가 제한적이며, Riding Horse를 판단할 말은 보이지 않는다.",
+    "label_consistency": "consistent",
+    "things_to_verify": "전경 인물의 발이 지면에 닿는 순간인지, 연속 영상에서 달리기가 확인되는지 살펴볼 수 있다.",
+    "hard_to_judge": "정지 이미지라 발의 접촉 순간이나 실제 이동 방향은 확정하기 어렵다. 그러나 보이는 자세는 달리기에 부합한다."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "blind_id": "Q26",
+  "stage": "B",
+  "repeat": 1,
+  "prompt_version": "c5da9a7cbc",
+  "prompt_text": "이 이미지의 실제 라벨은 \"Jumping\"입니다.\nResNet18 분류 모델은 9회 예측 모두 정분류했습니다. 정답 다음으로 확률이 높았던 경쟁 클래스는 \"Running\"입니다.\n\n1. 관찰 항목을 정의에 따라 기록하세요.\n2. 실제 라벨을 뒷받침하는 시각적 근거와 \"Running\"로 보일 수 있는 시각적 근거를 각각 기록하세요.\n3. 두 클래스를 구분하는 데 중요한 특징을 설명하세요.\n4. 분류 모델이 혼동했을 가능성이 있는 이미지 요인을 고르고 설명하세요. 확인할 수 없는 요인은 고르지 마세요.\n5. 라벨이 이미지 내용과 일치하는지, 추가로 확인할 사항, 판단하기 어려운 점을 기록하세요.",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_029c479221de7fff006b10c89a5c9087d088f4028343b808fa",
+  "called_at": "2026-12-03T10:40:48",
+  "input_tokens": 1451,
+  "output_tokens": 844,
+  "output": {
+    "person_count": "two_to_three",
+    "main_actor_clear": "no",
+    "person_size": "large",
+    "camera_view": "front",
+    "body_truncation": "none",
+    "body_occlusion": "none",
+    "ground_contact": "unclear",
+    "pose_clarity": "clear",
+    "tool_visibility": "not_visible",
+    "background_type": "water",
+    "background_distractor": "no",
+    "static_ambiguity": "clear",
+    "true_class_evidence": "두 사람이 팔과 다리를 든 채 공중에 떠 있는 모습이며, 특히 오른쪽 인물은 무릎을 굽힌 채 물 위로 뛰어오르고 있다.",
+    "compare_class_evidence": "다리를 앞뒤로 벌린 자세와 몸의 움직임은 달리는 동작처럼 보일 수 있다.",
+    "distinguishing_features": "점프는 발이 지면에서 떨어진 도약 순간이 핵심이다. 달리기는 보통 한 발이 지면을 딛거나 지면을 밀어내는 보폭이 보인다. 오른쪽 인물은 두 발이 물에서 떨어져 있어 점프 쪽 근거가 뚜렷하다.",
+    "possible_error_factors": [
+      "pose_similarity",
+      "multiple_people"
+    ],
+    "factor_explanation": "공중에서 다리를 벌린 자세가 달리기의 보폭과 비슷해 보일 수 있고, 두 사람이 동시에 움직여 주요 동작을 한 명에게만 귀속하기 어렵다.",
+    "label_consistency": "consistent",
+    "things_to_verify": "왼쪽 인물의 발이 물에 닿았는지 확인하면 두 사람의 지면 접촉 여부를 더 분명히 판단할 수 있다.",
+    "hard_to_judge": "왼쪽 인물은 한쪽 발이 물 가까이에 있어 실제로 완전히 공중에 떠 있는지는 확실하지 않다."
+  }
+}

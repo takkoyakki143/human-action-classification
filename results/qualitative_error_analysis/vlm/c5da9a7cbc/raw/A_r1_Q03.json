@@ -1,0 +1,31 @@
+{
+  "blind_id": "Q03",
+  "stage": "A",
+  "repeat": 1,
+  "prompt_version": "c5da9a7cbc",
+  "prompt_text": "이 이미지의 관찰 항목을 정의에 따라 기록하세요.\n그다음 8개 행동 클래스 중 가장 그럴듯한 행동을 고르고(action_guess),\n확신 정도와 판단이 어려운 점이 있다면 함께 기록하세요.",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_052beed1fd3a8c8e006b10c6c568d487d09f5ea5d12e484c51",
+  "called_at": "2026-12-03T10:32:58",
+  "input_tokens": 1509,
+  "output_tokens": 544,
+  "output": {
+    "person_count": "one",
+    "main_actor_clear": "yes",
+    "person_size": "large",
+    "camera_view": "front",
+    "body_truncation": "partial",
+    "body_occlusion": "none",
+    "ground_contact": "grounded",
+    "pose_clarity": "clear",
+    "tool_visibility": "clear_small",
+    "background_type": "natural_terrain",
+    "background_distractor": "no",
+    "static_ambiguity": "clear",
+    "action_guess": "Throwing Frisbee",
+    "guess_confidence": "high",
+    "visible_description": "모자를 쓴 사람이 야외에서 한쪽 팔을 뻗고 있으며, 왼쪽에는 체인과 주황색 바구니가 있는 디스크 골프 타깃이 보입니다. 타깃 근처에 작은 붉은 원반이 보입니다.",
+    "uncertainty_notes": "인물의 발과 오른팔 일부가 이미지 경계에서 잘려 있습니다. 붉은 원반은 작지만 던지는 동작 및 타깃과 함께 보여 프리스비를 던지는 장면으로 판단했습니다."
+  }
+}

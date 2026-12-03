@@ -1,0 +1,15 @@
+﻿item,values,definition
+person_count,one / two_to_three / four_plus,화면에 보이는 사람 수 (일부만 보이는 사람 포함)
+main_actor_clear,yes / no,행동의 주체로 보이는 인물이 한 명으로 명확한가
+person_size,large / medium / small,"주요 인물의 세로 길이가 이미지 높이의 1/2 이상(large), 1/4~1/2(medium), 1/4 미만(small)"
+camera_view,front / side / back / above_or_below / other,주요 인물을 바라보는 촬영 방향
+body_truncation,none / partial / severe,"주요 인물의 신체가 이미지 경계에서 잘린 정도. partial: 손·발 등 일부, severe: 상체 또는 하체의 절반 이상"
+body_occlusion,none / partial / severe,다른 사람이나 물체에 주요 인물의 신체가 가려진 정도
+ground_contact,grounded / airborne / unclear,주요 인물의 발(탈것을 탄 경우 탈것)이 지면이나 지지면에 닿아 있는가
+pose_clarity,clear / ambiguous,자세만 보고 행동을 특정할 수 있는가
+tool_visibility,clear_large / clear_small / partial / not_visible,"행동을 규정하는 도구(자전거, 말, 보트·노, 활·화살, 프리스비, 등반 장비)의 가시성. 도구 크기가 이미지 높이의 1/10 미만이면 clear_small, 도구가 없거나 보이지 않으면 not_visible"
+background_type,sports_field / track_or_road / natural_terrain / water / indoor / urban / other,주된 배경 유형
+background_distractor,yes / no,"주요 행동과 다른 행동을 연상시키는 사물이나 사람이 배경에 있는가 (예: 주차된 자전거, 다른 운동을 하는 사람)"
+static_ambiguity,clear / ambiguous,정지 이미지 한 장만으로 행동을 판단하기 모호한가
+action_guess,Climbing / Jumping / Riding Bike / Riding Horse / Rowing Boat / Running / Shooting Arrow / Throwing Frisbee / uncertain,이미지에서 가장 그럴듯한 행동. 판단할 수 없으면 uncertain
+guess_confidence,high / medium / low,행동 판단의 확신 정도

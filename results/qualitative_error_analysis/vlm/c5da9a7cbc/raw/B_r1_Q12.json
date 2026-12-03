@@ -1,0 +1,38 @@
+{
+  "blind_id": "Q12",
+  "stage": "B",
+  "repeat": 1,
+  "prompt_version": "c5da9a7cbc",
+  "prompt_text": "이 이미지의 실제 라벨은 \"Rowing Boat\"입니다.\nResNet18 분류 모델은 9회 예측 모두 정분류했습니다. 정답 다음으로 확률이 높았던 경쟁 클래스는 \"Running\"입니다.\n\n1. 관찰 항목을 정의에 따라 기록하세요.\n2. 실제 라벨을 뒷받침하는 시각적 근거와 \"Running\"로 보일 수 있는 시각적 근거를 각각 기록하세요.\n3. 두 클래스를 구분하는 데 중요한 특징을 설명하세요.\n4. 분류 모델이 혼동했을 가능성이 있는 이미지 요인을 고르고 설명하세요. 확인할 수 없는 요인은 고르지 마세요.\n5. 라벨이 이미지 내용과 일치하는지, 추가로 확인할 사항, 판단하기 어려운 점을 기록하세요.",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0a8849d88c00c206006b10c81e6ac487d0bdb4cf235f7017f3",
+  "called_at": "2026-12-03T10:38:46",
+  "input_tokens": 1476,
+  "output_tokens": 1077,
+  "output": {
+    "person_count": "one",
+    "main_actor_clear": "yes",
+    "person_size": "large",
+    "camera_view": "front",
+    "body_truncation": "partial",
+    "body_occlusion": "partial",
+    "ground_contact": "grounded",
+    "pose_clarity": "clear",
+    "tool_visibility": "clear_large",
+    "background_type": "water",
+    "background_distractor": "no",
+    "static_ambiguity": "clear",
+    "true_class_evidence": "한 사람이 물 위의 좁은 보트에 앉아 있고, 양손으로 노를 잡고 있다. 양쪽으로 뻗은 노와 보트가 보인다.",
+    "compare_class_evidence": "운동복을 입은 인물이 팔을 굽힌 자세라 운동 중인 모습으로 보일 수 있지만, 달리기의 전형적인 자세나 보폭은 보이지 않는다.",
+    "distinguishing_features": "보트에 앉아 노를 잡고 물 위에 있는 점이 조정의 핵심 근거다. 달리기라면 지면을 달리는 자세와 교대로 움직이는 다리가 보여야 한다.",
+    "possible_error_factors": [
+      "body_truncated",
+      "pose_similarity"
+    ],
+    "factor_explanation": "이미지 아래쪽에서 다리 일부가 잘려 앉은 자세가 온전히 드러나지 않는다. 팔을 굽힌 운동 자세가 달리기와 약하게 혼동될 수 있지만, 보트와 큰 노는 명확히 보인다.",
+    "label_consistency": "consistent",
+    "things_to_verify": "추가 확인이 필요한 사항은 없다.",
+    "hard_to_judge": "다리와 발의 자세는 화면 아래쪽에서 잘려 자세히 판단하기 어렵다."
+  }
+}

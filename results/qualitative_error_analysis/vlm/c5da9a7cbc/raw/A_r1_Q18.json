@@ -1,0 +1,31 @@
+{
+  "blind_id": "Q18",
+  "stage": "A",
+  "repeat": 1,
+  "prompt_version": "c5da9a7cbc",
+  "prompt_text": "이 이미지의 관찰 항목을 정의에 따라 기록하세요.\n그다음 8개 행동 클래스 중 가장 그럴듯한 행동을 고르고(action_guess),\n확신 정도와 판단이 어려운 점이 있다면 함께 기록하세요.",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_077e3da4b0eb5cf2006b10c70dfbe887d0bd90a2063797cf38",
+  "called_at": "2026-12-03T10:34:10",
+  "input_tokens": 1188,
+  "output_tokens": 368,
+  "output": {
+    "person_count": "one",
+    "main_actor_clear": "yes",
+    "person_size": "large",
+    "camera_view": "front",
+    "body_truncation": "none",
+    "body_occlusion": "none",
+    "ground_contact": "grounded",
+    "pose_clarity": "clear",
+    "tool_visibility": "clear_large",
+    "background_type": "urban",
+    "background_distractor": "no",
+    "static_ambiguity": "clear",
+    "action_guess": "Throwing Frisbee",
+    "guess_confidence": "high",
+    "visible_description": "한 사람이 야외 포장된 공간에서 몸을 앞으로 기울이고 한쪽 팔을 뻗어 초록색 원반을 들고 있다.",
+    "uncertainty_notes": "원반을 던지는 동작으로 보이지만, 정지 이미지라 실제로 놓는 순간인지는 확인할 수 없다."
+  }
+}

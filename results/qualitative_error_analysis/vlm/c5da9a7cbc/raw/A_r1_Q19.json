@@ -1,0 +1,31 @@
+{
+  "blind_id": "Q19",
+  "stage": "A",
+  "repeat": 1,
+  "prompt_version": "c5da9a7cbc",
+  "prompt_text": "이 이미지의 관찰 항목을 정의에 따라 기록하세요.\n그다음 8개 행동 클래스 중 가장 그럴듯한 행동을 고르고(action_guess),\n확신 정도와 판단이 어려운 점이 있다면 함께 기록하세요.",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_03287fa6334b30b1006b10c71253f087d09db5b76dc3d018e5",
+  "called_at": "2026-12-03T10:34:14",
+  "input_tokens": 1338,
+  "output_tokens": 447,
+  "output": {
+    "person_count": "two_to_three",
+    "main_actor_clear": "yes",
+    "person_size": "large",
+    "camera_view": "back",
+    "body_truncation": "none",
+    "body_occlusion": "none",
+    "ground_contact": "grounded",
+    "pose_clarity": "ambiguous",
+    "tool_visibility": "not_visible",
+    "background_type": "urban",
+    "background_distractor": "no",
+    "static_ambiguity": "ambiguous",
+    "action_guess": "uncertain",
+    "guess_confidence": "low",
+    "visible_description": "계단을 올라가는 듯한 인물이 뒷모습으로 보이며, 멀리 다른 사람들도 작게 보입니다. 주변에는 건물과 계단이 있습니다.",
+    "uncertainty_notes": "인물은 걷거나 계단을 오르는 모습으로 보이지만, 정의된 행동 클래스 중 하나로 특정할 만한 단서는 뚜렷하지 않습니다."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "blind_id": "Q18",
+  "stage": "B",
+  "repeat": 1,
+  "prompt_version": "c5da9a7cbc",
+  "prompt_text": "이 이미지의 실제 라벨은 \"Throwing Frisbee\"입니다.\nResNet18 분류 모델은 9회 예측 중 9회 오분류했으며, 가장 많이 예측한 오답은 \"Running\"(9회)입니다.\n\n1. 관찰 항목을 정의에 따라 기록하세요.\n2. 실제 라벨을 뒷받침하는 시각적 근거와 \"Running\"로 보일 수 있는 시각적 근거를 각각 기록하세요.\n3. 두 클래스를 구분하는 데 중요한 특징을 설명하세요.\n4. 분류 모델이 혼동했을 가능성이 있는 이미지 요인을 고르고 설명하세요. 확인할 수 없는 요인은 고르지 마세요.\n5. 라벨이 이미지 내용과 일치하는지, 추가로 확인할 사항, 판단하기 어려운 점을 기록하세요.",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_080c03d4d8f8ad4d006b10c85090bc87d09910315af6370b78",
+  "called_at": "2026-12-03T10:39:38",
+  "input_tokens": 1383,
+  "output_tokens": 964,
+  "output": {
+    "person_count": "one",
+    "main_actor_clear": "yes",
+    "person_size": "large",
+    "camera_view": "front",
+    "body_truncation": "none",
+    "body_occlusion": "none",
+    "ground_contact": "grounded",
+    "pose_clarity": "ambiguous",
+    "tool_visibility": "clear_large",
+    "background_type": "urban",
+    "background_distractor": "no",
+    "static_ambiguity": "ambiguous",
+    "true_class_evidence": "인물이 한 손을 앞으로 뻗어 초록색 프리스비를 들고 있으며, 던지기 전 동작처럼 보입니다.",
+    "compare_class_evidence": "상체를 앞으로 기울이고 다리를 앞뒤로 둔 자세가 달리기 동작처럼 보일 수 있습니다.",
+    "distinguishing_features": "프리스비가 손에 보이는 점과 팔을 뻗은 동작은 던지기를 뒷받침합니다. 달리기는 프리스비 없이 달리는 다리 동작과 반복적인 이동 자세가 핵심입니다.",
+    "possible_error_factors": [
+      "pose_similarity",
+      "static_ambiguity"
+    ],
+    "factor_explanation": "앞으로 기울인 자세와 다리 배치가 달리기와 비슷합니다. 정지 이미지라 프리스비를 던지는 순간인지 달리는 동작인지 움직임만으로 확인하기 어렵습니다.",
+    "label_consistency": "consistent",
+    "things_to_verify": "프리스비를 놓는 순간이나 팔의 후속 동작을 연속 영상에서 확인하면 좋습니다.",
+    "hard_to_judge": "한 장의 이미지로는 던지기 동작의 진행 단계와 실제 이동 여부를 확정하기 어렵습니다."
+  }
+}
