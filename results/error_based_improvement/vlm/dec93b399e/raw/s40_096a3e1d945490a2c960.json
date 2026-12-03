@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_096a3e1d945490a2c960",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_02639afebaf8c106006b11007f695487d09b121349b67e01f8",
+  "called_at": "2026-12-03T14:39:13",
+  "input_tokens": 504,
+  "output_tokens": 144,
+  "output": {
+    "ground_surface": "grass",
+    "openness": "open",
+    "background_description": "사람들 아래에는 풀이 듬성듬성 난 흙길이 있고, 뒤쪽에는 울창한 관목과 풀이 보입니다."
+  }
+}

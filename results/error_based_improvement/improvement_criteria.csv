@@ -1,0 +1,3 @@
+﻿condition,mean_f1_diff,sd_threshold,c1_mean_diff_gt_sd,c1_all_seeds_improved,running_recall_diff,frisbee_recall_diff,c2_target_recall_up,climbing_recall_diff,arrow_recall_diff,c3_guard_drop_le_0.05,all_passed
+IMP-BLUR01,-0.0020778641718662096,0.008367910378965601,False,False,0.0,-0.016666666666666607,False,0.0,0.04999999999999993,True,False
+IMP-BLUR02,-0.0024759959323917466,0.009536376904581539,False,False,0.06666666666666676,-0.03333333333333344,False,0.0,0.016666666666666607,True,False

@@ -1,0 +1,301 @@
+﻿image_id,image_path,split,true_class,response_model,called_at,input_tokens,output_tokens,ground_surface,openness,background_description
+s40_00edcd1154d71a439462,images/train/s40_00edcd1154d71a439462.jpg,train,Running,gpt-6-luna,2026-12-03T14:38:49,526,115,snow_or_ice,open,"눈이 덮인 보도와 도로 주변에 가로수, 주차된 차량, 건물들이 보이는 야외 공간입니다."
+s40_0216b979b86639cf5693,images/val/s40_0216b979b86639cf5693.jpg,val,Running,gpt-6-luna,2026-12-03T14:39:08,985,101,dirt_or_sand,open,모래사장이 바다와 맞닿아 있고 주변으로 탁 트인 바다가 펼쳐져 있습니다.
+s40_023383db40aa90ae37bf,images/train/s40_023383db40aa90ae37bf.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:39:08,480,166,track_or_road,partially_enclosed,"벽돌로 포장된 바닥이 건물 벽 사이로 이어지고, 주변에 관목과 가로등이 있으며 위쪽은 하늘로 트여 있다."
+s40_029af1e3d7b9729f517c,images/val/s40_029af1e3d7b9729f517c.jpg,val,Throwing Frisbee,gpt-6-luna,2026-12-03T14:39:08,408,170,track_or_road,open,넓은 야외 포장 바닥이 펼쳐져 있고 한쪽에 건물 외벽과 창문이 보입니다.
+s40_034d566034fbaf285052,images/train/s40_034d566034fbaf285052.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:39:08,573,102,grass,open,넓은 잔디밭이 펼쳐져 있고 멀리 나무와 사람들이 보입니다.
+s40_04058d1f29ea3929d31c,images/val/s40_04058d1f29ea3929d31c.jpg,val,Jumping,gpt-6-luna,2026-12-03T14:39:12,589,131,indoor_floor,partially_enclosed,광택 있는 회색 타일 바닥과 유리벽으로 둘러싸인 넓은 실내 공간이 보입니다.
+s40_047dfb110023e0fc20b3,images/train/s40_047dfb110023e0fc20b3.jpg,train,Running,gpt-6-luna,2026-12-03T14:39:10,408,130,dirt_or_sand,open,흙길 양옆으로 나무와 덤불이 우거진 숲이 펼쳐져 있다.
+s40_04bd81742894fb6827a2,images/train/s40_04bd81742894fb6827a2.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:39:11,784,128,grass,open,"잔디 지면이 펼쳐져 있고 주변에는 철망 울타리와 나무, 멀리 건물이 보입니다."
+s40_07438de0d50b0254f484,images/val/s40_07438de0d50b0254f484.jpg,val,Throwing Frisbee,gpt-6-luna,2026-12-03T14:39:10,492,85,grass,open,"인물 아래와 주변은 풀이 자란 넓은 야외 공간이며, 뒤편에 나무들이 보입니다."
+s40_094dfa77ae28c9f8acbe,images/train/s40_094dfa77ae28c9f8acbe.jpg,train,Running,gpt-6-luna,2026-12-03T14:39:13,480,183,dirt_or_sand,open,"다져진 흙빛 지면이 펼쳐져 있고, 한쪽에 철제 울타리와 경계석이 있으며 주변에 나무와 가로등이 보이는 야외 공간이다."
+s40_095e4ae395f5b0a66a65,images/val/s40_095e4ae395f5b0a66a65.jpg,val,Running,gpt-6-luna,2026-12-03T14:39:12,480,138,track_or_road,partially_enclosed,"금속 구조물과 철망 난간이 이어진 야외 다리의 포장 보행로이며, 양옆은 트여 있고 위쪽으로 하늘이 보입니다."
+s40_096a3e1d945490a2c960,images/train/s40_096a3e1d945490a2c960.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:39:13,504,144,grass,open,"사람들 아래에는 풀이 듬성듬성 난 흙길이 있고, 뒤쪽에는 울창한 관목과 풀이 보입니다."
+s40_0c9126ce12fa19044151,images/train/s40_0c9126ce12fa19044151.jpg,train,Running,gpt-6-luna,2026-12-03T14:39:14,504,101,track_or_road,open,"인물 아래에는 포장된 길이 있고, 그 뒤로 넓은 잔디밭과 낮은 나무들이 펼쳐져 있다."
+s40_0dbd51a1bc734e8cf5de,images/train/s40_0dbd51a1bc734e8cf5de.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:39:16,492,325,track_or_road,partially_enclosed,"벽돌 벽 앞에 콘크리트 바닥과 낮은 단차가 보이며, 주변 공간은 벽으로 일부 막혀 있습니다."
+s40_0e986b9e11a3f199caef,images/train/s40_0e986b9e11a3f199caef.jpg,train,Running,gpt-6-luna,2026-12-03T14:39:15,492,117,track_or_road,open,"회색 포장도로와 붉은색 차로가 펼쳐져 있고, 가장자리에 나무와 차량이 보입니다."
+s40_0f000f913a213b3dd291,images/train/s40_0f000f913a213b3dd291.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:39:16,480,109,dirt_or_sand,open,"모래가 깔린 해변이 물가와 이어지고, 멀리 낮은 산과 나무가 보이며 하늘은 흐리다."
+s40_0f4696577a9147c46510,images/train/s40_0f4696577a9147c46510.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:39:17,480,190,not_visible,open,"지면은 나무와 주변 물체에 가려 보이지 않으며, 야외에 침엽수와 낙엽수, 일부 건물과 차량이 보인다."
+s40_10608162d90ba6bb8c18,images/train/s40_10608162d90ba6bb8c18.jpg,train,Running,gpt-6-luna,2026-12-03T14:39:18,985,97,grass,open,잔디 지면 주변으로 나무와 낮은 관목이 무성하게 자라 있다.
+s40_10cf825ec96bc7c6b82c,images/train/s40_10cf825ec96bc7c6b82c.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:39:18,399,104,dirt_or_sand,open,"모래사장이 넓게 펼쳐져 있고 뒤로 바다와 수평선, 구름 낀 노을 하늘이 보입니다."
+s40_10f71c360297ea248a0c,images/train/s40_10f71c360297ea248a0c.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:39:18,480,116,dirt_or_sand,open,넓은 모래사장이 펼쳐져 있고 한쪽에는 바위 절벽이 있으며 멀리 바다와 맑은 하늘이 보입니다.
+s40_12f5521a60f55ceb7607,images/train/s40_12f5521a60f55ceb7607.jpg,train,Running,gpt-6-luna,2026-12-03T14:39:19,480,107,dirt_or_sand,open,넓은 모래 해변과 파도가 밀려오는 바다가 보이며 주변이 탁 트여 있다.
+s40_14475802d419af9e7519,images/train/s40_14475802d419af9e7519.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:39:20,504,96,dirt_or_sand,open,"넓은 모래사장이 바다와 맞닿아 있고, 주변으로 탁 트인 수평선과 하늘이 보입니다."
+s40_14ef196cbb9cfc6fdc93,images/train/s40_14ef196cbb9cfc6fdc93.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:39:20,480,144,grass,open,풀과 흙이 섞인 지면 뒤로 갈색 벽과 환기구가 있는 건물 일부가 보입니다.
+s40_1568508d132833db172b,images/train/s40_1568508d132833db172b.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:39:20,620,91,grass,open,"넓은 잔디밭이 펼쳐져 있고, 멀리 나무와 사람들이 있는 야외 공간이 보입니다."
+s40_15a872d83a8cb8fd9129,images/train/s40_15a872d83a8cb8fd9129.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:39:21,526,118,dirt_or_sand,open,흙과 낙엽이 깔린 지면 주변에 나무가 드문드문 서 있는 야외 공간입니다.
+s40_186d2fde4f04ceef73eb,images/val/s40_186d2fde4f04ceef73eb.jpg,val,Jumping,gpt-6-luna,2026-12-03T14:39:23,480,112,water,open,"발밑에는 파도가 이는 바닷물이 있고, 주변은 넓은 바다와 탁 트인 하늘로 이어져 있습니다."
+s40_1916f9e7104aee08565c,images/train/s40_1916f9e7104aee08565c.jpg,train,Running,gpt-6-luna,2026-12-03T14:39:22,480,107,dirt_or_sand,open,모래사장이 넓게 펼쳐져 있고 파도가 치는 바다와 안개 낀 먼 해안선이 보인다.
+s40_19b389ad24291c5c25e6,images/train/s40_19b389ad24291c5c25e6.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:39:23,504,163,snow_or_ice,open,"눈이 덮인 바닥 주변에 주택과 울타리, 잎이 없는 나무와 관목이 보이는 야외 공간입니다."
+s40_19ce03e123d5e52fdaa1,images/val/s40_19ce03e123d5e52fdaa1.jpg,val,Throwing Frisbee,gpt-6-luna,2026-12-03T14:39:24,620,86,grass,open,잔디밭이 펼쳐져 있고 주변에 낮은 관목과 나무가 우거져 있다.
+s40_19e917f895e8657e70c2,images/train/s40_19e917f895e8657e70c2.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:39:25,573,116,dirt_or_sand,open,"모래언덕에 풀이 듬성듬성 자라 있고 주변은 탁 트여 있으며, 뒤로 푸른 하늘이 보입니다."
+s40_1ad66a39cf8f531f389e,images/train/s40_1ad66a39cf8f531f389e.jpg,train,Running,gpt-6-luna,2026-12-03T14:39:25,589,108,track_or_road,open,회색 포장 도로가 보이고 주변에는 차량이 있다.
+s40_1ae8779ddc46f09fc83e,images/train/s40_1ae8779ddc46f09fc83e.jpg,train,Running,gpt-6-luna,2026-12-03T14:39:25,573,105,track_or_road,open,"포장된 도로 주변에 관중과 울타리, 나무가 있고 위로는 탁 트인 하늘이 보입니다."
+s40_1b16b3da126628768e47,images/train/s40_1b16b3da126628768e47.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:39:27,399,254,track_or_road,open,"회색 포장 바닥과 붉은 벽돌 보도가 깔린 야외 공간이며, 벽돌 건물과 낮은 화단이 주변에 있다."
+s40_1bd61a2d02e7a09630d5,images/train/s40_1bd61a2d02e7a09630d5.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:39:27,504,93,grass,open,"잔디밭이 넓게 펼쳐져 있고 주변에 축구 골대와 나무, 멀리 눈 덮인 산이 보입니다."
+s40_1c167f24be9d8ebc7e40,images/train/s40_1c167f24be9d8ebc7e40.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:39:28,504,180,track_or_road,open,회색 포장 지면 주변에 다채로운 놀이기구와 건물이 보이는 야외 공간이다.
+s40_1d0c69419e289d356c18,images/train/s40_1d0c69419e289d356c18.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:39:27,526,94,grass,open,풀밭이 넓게 펼쳐져 있고 뒤편에는 낮은 난간과 나무가 보입니다.
+s40_1d13218e9f7091f78bab,images/val/s40_1d13218e9f7091f78bab.jpg,val,Jumping,gpt-6-luna,2026-12-03T14:39:29,399,106,dirt_or_sand,open,"모래사장이 넓게 펼쳐져 있고, 멀리 야자수와 건물들이 보이며 위로 하늘이 트여 있다."
+s40_1dd6e2aa997f109e746a,images/train/s40_1dd6e2aa997f109e746a.jpg,train,Running,gpt-6-luna,2026-12-03T14:39:31,504,141,track_or_road,open,"회색 포장도로에 노란 차선이 이어지고, 양옆으로 나무와 사람들이 보이는 야외 공간이다."
+s40_1e2cc92f0623b8e8b6dd,images/train/s40_1e2cc92f0623b8e8b6dd.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:39:30,504,82,grass,open,넓은 잔디밭이 펼쳐져 있고 뒤쪽에는 나무들이 보인다.
+s40_1e4039f6abbd0271b51c,images/train/s40_1e4039f6abbd0271b51c.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:39:30,480,143,dirt_or_sand,open,"흙과 작은 돌이 섞인 산길 주변에 큰 바위와 나무, 관목이 보입니다."
+s40_20af507eb28c84b6e7c1,images/train/s40_20af507eb28c84b6e7c1.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:39:31,504,139,dirt_or_sand,open,"넓은 모래 해변 뒤로 물가와 해안가 건물, 낮은 언덕이 보이고 하늘은 흐리다."
+s40_21877486cdfdb66de099,images/train/s40_21877486cdfdb66de099.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:39:33,492,150,not_visible,open,"지면은 보이지 않으며, 주변에는 나무와 관목이 있고 하늘이 넓게 드러난 야외 공간이다."
+s40_21b8df1d9d9c4dded03f,images/val/s40_21b8df1d9d9c4dded03f.jpg,val,Running,gpt-6-luna,2026-12-03T14:39:33,620,116,track_or_road,open,붉은색 육상 트랙 뒤로 넓은 잔디 운동장이 펼쳐져 있다.
+s40_21cfadf55d3f06bba836,images/train/s40_21cfadf55d3f06bba836.jpg,train,Running,gpt-6-luna,2026-12-03T14:39:33,468,99,track_or_road,open,"넓은 아스팔트 도로와 흰색 차선이 보이고, 양옆으로 나무와 건물들이 늘어서 있다."
+s40_21ec0bb082a5458ff528,images/train/s40_21ec0bb082a5458ff528.jpg,train,Running,gpt-6-luna,2026-12-03T14:39:33,480,103,track_or_road,open,포장된 길 옆으로 잔디 둔덕이 이어지고 주변에 사람들이 앉아 있는 야외 공간이다.
+s40_21f8e16ed156456ba927,images/train/s40_21f8e16ed156456ba927.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:39:35,480,82,grass,open,넓은 잔디밭이 펼쳐져 있고 가장자리에 나무들이 줄지어 있다.
+s40_22d21ba5dca59ebea834,images/val/s40_22d21ba5dca59ebea834.jpg,val,Running,gpt-6-luna,2026-12-03T14:39:36,492,123,dirt_or_sand,open,"넓은 모래사장과 물기가 있는 해변이 펼쳐져 있고, 멀리 바다와 탁 트인 하늘이 보입니다."
+s40_22ed234cffaa0879d3c8,images/train/s40_22ed234cffaa0879d3c8.jpg,train,Running,gpt-6-luna,2026-12-03T14:39:36,939,124,track_or_road,partially_enclosed,낙엽이 흩어진 포장 보행로 옆으로 콘크리트 턱과 세로 막대 울타리가 이어지고 한쪽에 나뭇가지가 보입니다.
+s40_2423d0a1ae49292aa7b8,images/train/s40_2423d0a1ae49292aa7b8.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:39:37,504,161,track_or_road,open,붉은색 트랙이 보이며 주변은 흐릿하고 탁 트여 있다.
+s40_25b58880d43e5bde4b55,images/train/s40_25b58880d43e5bde4b55.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:39:37,480,96,grass,open,넓은 잔디밭이 펼쳐져 있고 뒤쪽 가장자리에 낮은 관목과 풀이 보입니다.
+s40_26f754be31d8dca69e47,images/train/s40_26f754be31d8dca69e47.jpg,train,Running,gpt-6-luna,2026-12-03T14:39:38,516,150,track_or_road,open,포장된 도로 주변에 관중과 안전 펜스가 있고 뒤편에 건물 구조물이 보입니다.
+s40_2705d0de5f1464ecbabb,images/train/s40_2705d0de5f1464ecbabb.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:39:40,542,138,grass,open,"인물 아래에는 잔디밭이 있고 주변에 관목과 나무, 건물 및 주차된 자동차가 보입니다."
+s40_2a11b12e66c704a9adb8,images/train/s40_2a11b12e66c704a9adb8.jpg,train,Running,gpt-6-luna,2026-12-03T14:39:39,631,116,track_or_road,open,"자갈이 깔린 철로가 이어지고, 주변에는 화물열차와 전신주, 나무가 있는 야외 철도 야적장이 보입니다."
+s40_2a433d944481b2830e93,images/train/s40_2a433d944481b2830e93.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:39:40,504,116,grass,open,"마른 풀과 갈대가 우거진 지면이 펼쳐져 있고, 주변에는 잎이 없는 나무들과 트인 들판이 보입니다."
+s40_2ae7c40d1f40dc909296,images/train/s40_2ae7c40d1f40dc909296.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:39:41,480,196,not_visible,partially_enclosed,"지면은 보이지 않고, 인물 뒤로 붉은색 패널형 문이 화면을 채우고 있습니다."
+s40_2b59be66997174448a93,images/train/s40_2b59be66997174448a93.jpg,train,Running,gpt-6-luna,2026-12-03T14:39:41,985,111,dirt_or_sand,open,"밝은 모래사장에 해초가 흩어져 있고, 옆으로 바다와 탁 트인 하늘이 펼쳐져 있다."
+s40_2bed7f28812f4c7a35c0,images/val/s40_2bed7f28812f4c7a35c0.jpg,val,Running,gpt-6-luna,2026-12-03T14:39:42,558,165,other,partially_enclosed,"돌계단과 옆의 난간이 보이며, 주변에는 높은 건물들이 늘어선 도심 공간이 있다."
+s40_2c9f5b7a0a45cd9a2f95,images/train/s40_2c9f5b7a0a45cd9a2f95.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:39:42,480,195,track_or_road,open,"인물 아래에는 분홍색 띠가 놓인 회색 포장 지면이 보이고, 주변은 짙은 녹색 관목과 나무로 둘러싸인 야외 공간입니다."
+s40_2d44eda40ef279c7908b,images/train/s40_2d44eda40ef279c7908b.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:39:43,480,115,grass,partially_enclosed,"잔디밭이 지면을 이루며, 한쪽에는 나무 울타리와 식물이 있고 다른 쪽에는 주택이 있어 주변이 부분적으로 둘러싸여 있습니다."
+s40_2d83a16fe138ea30fe45,images/train/s40_2d83a16fe138ea30fe45.jpg,train,Running,gpt-6-luna,2026-12-03T14:39:44,504,121,track_or_road,open,"회색 포장도로가 펼쳐져 있고 주변에 건물과 나무, 사람들이 보인다."
+s40_2ef9d7026ec2cfaf5d9c,images/train/s40_2ef9d7026ec2cfaf5d9c.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:39:45,542,143,grass,open,"잔디가 깔린 야외 지면이 보이고, 주변에는 마른 풀과 나무가 있으며 낮은 줄이 가로질러 있다."
+s40_2f0f8bf8e7ef2eae2876,images/train/s40_2f0f8bf8e7ef2eae2876.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:39:44,573,82,grass,open,넓은 잔디밭이 펼쳐져 있고 멀리 나무와 수풀이 보인다.
+s40_3082fa74973dd074caaa,images/train/s40_3082fa74973dd074caaa.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:39:46,558,323,other,open,"인물 아래쪽에 회색의 단단한 바닥이 일부 보이고, 뒤로는 장비가 놓인 붉은 벽돌 벽이 펼쳐져 있습니다."
+s40_31246c74114d97ca7356,images/train/s40_31246c74114d97ca7356.jpg,train,Running,gpt-6-luna,2026-12-03T14:39:46,604,111,dirt_or_sand,open,갈색 흙길이 이어지고 주변에는 나무와 풀이 보입니다.
+s40_31ec1a4003ab87a143a3,images/train/s40_31ec1a4003ab87a143a3.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:39:47,480,146,indoor_floor,enclosed,"실내의 카펫 바닥 주변에 텔레비전과 탁자, 가구가 놓여 있고 벽으로 둘러싸여 있습니다."
+s40_3217bf1fb070dfb51a00,images/train/s40_3217bf1fb070dfb51a00.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:39:47,456,167,track_or_road,open,"인물 아래에는 포장된 지면이 보이고, 뒤편에는 잔디와 나무가 있는 야외 공간이 펼쳐져 있습니다."
+s40_344e62dcdb420d2cfed3,images/val/s40_344e62dcdb420d2cfed3.jpg,val,Running,gpt-6-luna,2026-12-03T14:39:48,468,100,track_or_road,open,"포장된 산책로 주변에 잔디와 나무, 관목이 펼쳐진 야외 공원이다."
+s40_34a578f52821c72102b2,images/train/s40_34a578f52821c72102b2.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:39:48,504,84,grass,open,넓은 잔디밭이 펼쳐져 있고 주변에 나무와 멀리 건물들이 보입니다.
+s40_35325a50eafe802924fa,images/train/s40_35325a50eafe802924fa.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:39:49,504,106,grass,open,"잔디밭이 넓게 펼쳐져 있고, 뒤쪽으로 야자수와 낮은 건물들이 보이며 위로 하늘이 트여 있다."
+s40_35622387893900d1c544,images/train/s40_35622387893900d1c544.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:39:50,558,110,grass,open,"잔디밭이 넓게 펼쳐져 있고, 뒤쪽에 낮은 울타리와 나무가 보입니다."
+s40_35c12e0b94c5df937718,images/train/s40_35c12e0b94c5df937718.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:39:50,894,97,grass,open,"넓은 잔디 경사면이 펼쳐져 있고, 뒤편에 낮은 건물과 돌담, 그물 구조물이 보입니다."
+s40_376cb9d1e5667b21b93b,images/val/s40_376cb9d1e5667b21b93b.jpg,val,Jumping,gpt-6-luna,2026-12-03T14:39:51,399,147,indoor_floor,partially_enclosed,"회색 타일 바닥 주변에 분홍색 난간과 꽃이 핀 관목이 있으며, 뒤로 건물 외벽이 보입니다."
+s40_38f7f7ca4e5fa77e166a,images/train/s40_38f7f7ca4e5fa77e166a.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:39:52,573,224,dirt_or_sand,open,"모래 해변이 잔잔한 호숫물과 맞닿아 있고, 멀리 산과 흐린 하늘이 펼쳐져 있다."
+s40_3b2bc4dd04188c4230ff,images/train/s40_3b2bc4dd04188c4230ff.jpg,train,Running,gpt-6-luna,2026-12-03T14:39:52,780,86,track_or_road,open,"회색 도로 위에 노란 선이 보이고, 양옆에는 주차된 차량과 뒤편의 나무들이 있다."
+s40_3c68df38c903a5152b27,images/train/s40_3c68df38c903a5152b27.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:39:53,894,146,dirt_or_sand,open,"밝은 모래 지면이 펼쳐져 있고, 뒤쪽에는 철망 울타리와 울창한 초목이 보이는 야외 공간이다."
+s40_3dc75de340fcee38b62c,images/train/s40_3dc75de340fcee38b62c.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:39:53,480,96,grass,open,"넓은 잔디밭이 펼쳐져 있고, 주변에 나무와 울타리 너머 차량 및 건물이 보입니다."
+s40_3f3c8453e8d0d7809d1f,images/train/s40_3f3c8453e8d0d7809d1f.jpg,train,Running,gpt-6-luna,2026-12-03T14:39:54,504,122,track_or_road,partially_enclosed,"회색 포장도로 양옆에 금속 펜스와 관중들이 있으며, 뒤쪽으로 건물 외벽이 보입니다."
+s40_3f84dcb692b601191fbb,images/train/s40_3f84dcb692b601191fbb.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:39:55,631,166,track_or_road,open,"회색 포장도로가 넓게 펼쳐져 있고, 뒤쪽에는 낮은 벽과 나무 그늘이 보이는 야외 공간이다."
+s40_3fc8490cc640063c9dfe,images/train/s40_3fc8490cc640063c9dfe.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:39:57,504,128,grass,open,넓은 잔디밭이 펼쳐져 있고 주변에 나무와 덤불이 우거져 있으며 한쪽에 통나무가 놓여 있다.
+s40_40d415fe924246408016,images/train/s40_40d415fe924246408016.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:39:56,504,118,grass,open,"넓은 잔디밭 주변에 야자수와 여러 나무가 있고, 뒤편으로 도로와 주차된 차량이 보이며 하늘이 트여 있습니다."
+s40_421c28dc1ef1c42331e2,images/train/s40_421c28dc1ef1c42331e2.jpg,train,Running,gpt-6-luna,2026-12-03T14:39:57,504,133,grass,open,"인물 주변에는 풀이 난 지면이 있고, 철제 울타리 너머로 물과 나무, 도시 건물들이 보입니다."
+s40_422573983aa488feeb1c,images/train/s40_422573983aa488feeb1c.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:39:58,516,197,rock_or_wall,open,"인물 아래에는 물가를 따라 거친 콘크리트나 돌로 된 경사면이 있고, 앞쪽에는 모래와 자갈이 있으며 주변은 바다에 트여 있다."
+s40_423f8ee4fd51db70da9e,images/train/s40_423f8ee4fd51db70da9e.jpg,train,Running,gpt-6-luna,2026-12-03T14:39:58,784,84,dirt_or_sand,open,"젖은 모래 해변이 펼쳐져 있고, 뒤쪽으로 파도가 이는 바다가 보입니다."
+s40_4264a99ae9873181d06c,images/train/s40_4264a99ae9873181d06c.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:39:59,480,126,grass,open,"지면은 잔디이며, 주변에 낮은 울타리와 나무가 있고 빨간 차량이 서 있습니다."
+s40_45224420b5f43e607c9c,images/train/s40_45224420b5f43e607c9c.jpg,train,Running,gpt-6-luna,2026-12-03T14:39:59,504,117,dirt_or_sand,open,흙길이 풀로 덮인 비탈을 지나며 주변에는 잔디와 나무가 보인다.
+s40_4924fcea73c021fe79d4,images/train/s40_4924fcea73c021fe79d4.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:40:00,480,136,track_or_road,open,"포장된 도로 양옆으로 풀과 관목, 나무가 우거져 있고 야외 공간이 트여 있다."
+s40_4c1250403eb71799d08d,images/train/s40_4c1250403eb71799d08d.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:40:00,480,91,grass,open,푸른 잔디밭 주변에 나무와 멀리 있는 사람들이 보입니다.
+s40_4cbb13280646ac3fed99,images/train/s40_4cbb13280646ac3fed99.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:40:01,504,103,grass,open,"노란 야생화와 풀이 무성한 초원이 펼쳐져 있고, 뒤로 낮은 산과 탁 트인 푸른 하늘이 보입니다."
+s40_4d5f617c3b20a70c4ee7,images/train/s40_4d5f617c3b20a70c4ee7.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:40:01,589,123,dirt_or_sand,partially_enclosed,"흙과 듬성듬성 난 풀이 섞인 마당이며, 주변에 낮은 벽과 나무·식물이 보입니다."
+s40_4def4f5903fbe262b36d,images/train/s40_4def4f5903fbe262b36d.jpg,train,Running,gpt-6-luna,2026-12-03T14:40:02,504,103,grass,open,"인물 아래에는 풀이 난 지면이 있고, 뒤로는 큰 바위와 멀리 건물들이 보이는 탁 트인 야외 공간이다."
+s40_4e023fc0d819110e9944,images/val/s40_4e023fc0d819110e9944.jpg,val,Jumping,gpt-6-luna,2026-12-03T14:40:03,504,146,indoor_floor,enclosed,밝은 실내 매장의 매끈한 바닥 양쪽에 상품 진열대가 늘어서 있고 천장 조명이 보인다.
+s40_4ea3587e5b08395d28cc,images/train/s40_4ea3587e5b08395d28cc.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:40:03,504,99,grass,open,"넓은 잔디밭 주변에 나무와 낮은 건물들이 있고, 위쪽으로 하늘이 트여 있다."
+s40_4ef67b5c9a2fc0a3bce8,images/train/s40_4ef67b5c9a2fc0a3bce8.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:40:03,480,132,indoor_floor,enclosed,"검은색과 흰색 타일 바닥이 깔린 실내이며, 진열장과 카운터, 조명과 메뉴판이 있는 카페 공간이 보입니다."
+s40_4f16616ae5e74d4dfb4f,images/train/s40_4f16616ae5e74d4dfb4f.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:40:05,408,113,indoor_floor,partially_enclosed,"나무색 마루가 깔린 실내이며, 벽과 가구가 있고 한쪽에 옷걸이가 놓여 있습니다."
+s40_4fa745891ca910b68b2c,images/val/s40_4fa745891ca910b68b2c.jpg,val,Jumping,gpt-6-luna,2026-12-03T14:40:06,573,92,water,open,"파도와 얕은 물이 있는 바닷가이며, 주변에 탁 트인 바다와 수평선이 보입니다."
+s40_50aa0913a452c7b53045,images/val/s40_50aa0913a452c7b53045.jpg,val,Throwing Frisbee,gpt-6-luna,2026-12-03T14:40:06,391,98,grass,open,잔디밭이 넓게 펼쳐져 있고 주변에 나무와 멀리 건물이 보이는 야외 공간입니다.
+s40_51a8721d9a9099e89573,images/train/s40_51a8721d9a9099e89573.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:40:06,480,147,track_or_road,open,"포장된 도로가 있고, 뒤로 식물과 나무가 놓인 정원 및 목조 주택이 보입니다."
+s40_531fef7b89bf2df324d7,images/train/s40_531fef7b89bf2df324d7.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:40:08,468,173,grass,open,"잔디가 덮인 경사면과 낮은 돌담이 있고, 옆으로 포장된 길이 이어지는 탁 트인 야외 공간입니다."
+s40_53f2fa0cd02e93367a18,images/train/s40_53f2fa0cd02e93367a18.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:40:08,620,120,grass,open,넓은 잔디밭이 펼쳐져 있고 주변에 큰 나무와 몇 개의 기둥이 보인다.
+s40_545add2b4944612733ec,images/train/s40_545add2b4944612733ec.jpg,train,Running,gpt-6-luna,2026-12-03T14:40:08,480,149,track_or_road,open,"넓은 콘크리트 포장길 옆으로 야자수와 낮은 돌담이 이어지고, 주변에 건물과 녹지가 보입니다."
+s40_56028dc927d56cbbfb0f,images/train/s40_56028dc927d56cbbfb0f.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:40:09,492,135,grass,partially_enclosed,잔디밭 주변에 관목과 나무가 있고 뒤편으로 지붕과 울타리가 보이는 야외 공간입니다.
+s40_56e9fad12c3103ba5dd5,images/train/s40_56e9fad12c3103ba5dd5.jpg,train,Running,gpt-6-luna,2026-12-03T14:40:11,441,183,other,open,"콘크리트 계단과 경사면이 이어지고 한쪽에 낮은 벽이 있으며, 주변은 하늘이 트인 야외 공간이다."
+s40_57fbff74bea160911ee4,images/val/s40_57fbff74bea160911ee4.jpg,val,Jumping,gpt-6-luna,2026-12-03T14:40:11,480,185,track_or_road,open,"붉은색 포장 지면과 잔디·관목이 있는 야외 정원이며, 야자수와 맑은 하늘이 보입니다."
+s40_58104c0deac415a346c0,images/val/s40_58104c0deac415a346c0.jpg,val,Running,gpt-6-luna,2026-12-03T14:40:11,894,89,track_or_road,open,인물 아래에는 흰색 선과 결승선 표시가 있는 어두운 포장 도로가 펼쳐져 있고 주변이 트여 있다.
+s40_5845b65f99f93335198a,images/train/s40_5845b65f99f93335198a.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:40:11,480,121,grass,open,잔디밭 뒤로 철망 울타리와 마른 관목이 보이는 야외 공간입니다.
+s40_5a70a924d26aadf2fdaf,images/val/s40_5a70a924d26aadf2fdaf.jpg,val,Jumping,gpt-6-luna,2026-12-03T14:40:13,504,137,other,partially_enclosed,"벽돌로 포장된 계단식 바닥이 있고, 덩굴로 덮인 기둥과 벽이 주변을 둘러싼 반개방 공간입니다."
+s40_5ba9bd5f2a71607d68c6,images/train/s40_5ba9bd5f2a71607d68c6.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:40:13,480,126,grass,open,"넓은 잔디밭이 펼쳐져 있고 주변에 나무와 차량, 사람들이 보이는 야외 공간입니다."
+s40_5bc3dac43a1ab06d3bb5,images/train/s40_5bc3dac43a1ab06d3bb5.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:40:13,504,132,grass,open,푸른 잔디밭이 펼쳐져 있고 뒤쪽으로 짙은 나무와 수풀이 보이는 야외 공간이다.
+s40_5d0e5d3230eb179cb379,images/train/s40_5d0e5d3230eb179cb379.jpg,train,Running,gpt-6-luna,2026-12-03T14:40:14,871,164,dirt_or_sand,open,"인물 아래에는 마른 풀과 관목이 드문드문 난 흙·모래 지면이 있고, 주변은 탁 트여 있으며 멀리 수면과 하늘이 보입니다."
+s40_5d41c530d36738849280,images/train/s40_5d41c530d36738849280.jpg,train,Running,gpt-6-luna,2026-12-03T14:40:15,504,97,track_or_road,open,넓고 평평한 포장 지면이 펼쳐져 있으며 가장자리에 나무와 풀이 우거져 있다.
+s40_5dca36d568bd9389b4ea,images/train/s40_5dca36d568bd9389b4ea.jpg,train,Running,gpt-6-luna,2026-12-03T14:40:15,468,92,dirt_or_sand,open,모래사장과 얕은 물가가 보이며 주변은 탁 트여 있다.
+s40_5f3272368636a6608ac1,images/train/s40_5f3272368636a6608ac1.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:40:15,504,125,grass,open,잔디가 넓게 깔린 야외 공간이며 주변에 나무와 멀리 구조물이 보인다.
+s40_5fa8fd3e8e95aa28335e,images/train/s40_5fa8fd3e8e95aa28335e.jpg,train,Running,gpt-6-luna,2026-12-03T14:40:16,504,136,other,open,나무 판재가 깔린 산책로가 물가의 난간을 따라 이어져 있으며 주변은 탁 트여 있다.
+s40_600188ca858cf2c71fe7,images/train/s40_600188ca858cf2c71fe7.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:40:17,504,124,track_or_road,partially_enclosed,밝은색의 포장된 길이 이어지고 양옆에는 높은 울타리와 빽빽한 나무가 있으며 위쪽은 하늘로 트여 있다.
+s40_6164bace2d4f8cd8ab1a,images/train/s40_6164bace2d4f8cd8ab1a.jpg,train,Running,gpt-6-luna,2026-12-03T14:40:17,558,104,track_or_road,open,"아스팔트 도로와 인도가 보이며, 주변에 주차된 차량과 나무가 있는 야외 거리입니다."
+s40_61e78d903d4e22db91a8,images/train/s40_61e78d903d4e22db91a8.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:40:18,620,187,dirt_or_sand,open,"흙과 낙엽이 깔린 숲 바닥이 보이고, 주변에는 나무들이 서 있으며 나뭇가지 사이로 하늘이 드러나 있다."
+s40_63734a4aaddc557ed7d8,images/val/s40_63734a4aaddc557ed7d8.jpg,val,Jumping,gpt-6-luna,2026-12-03T14:40:18,504,103,grass,open,푸른 잔디밭이 펼쳐져 있고 뒤쪽에는 울창한 나무들이 보입니다.
+s40_658182ced6f0d1a2cfeb,images/train/s40_658182ced6f0d1a2cfeb.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:40:19,589,114,grass,open,"잔디가 깔린 넓은 야외 공간이며, 뒤쪽에 철망 울타리와 큰 회색 건물이 보입니다."
+s40_65cc43e103a23fe243d3,images/train/s40_65cc43e103a23fe243d3.jpg,train,Running,gpt-6-luna,2026-12-03T14:40:19,504,119,dirt_or_sand,open,"넓은 모래 해변과 물에 젖은 해안가가 펼쳐져 있고, 한쪽으로 바다와 탁 트인 하늘이 보입니다."
+s40_67686499c24bdb4d69dc,images/train/s40_67686499c24bdb4d69dc.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:40:20,504,98,grass,open,"넓은 잔디밭이 펼쳐져 있고, 가장자리에는 산책로와 관목 및 나무가 보입니다."
+s40_6889bbb7cecad7b3385b,images/val/s40_6889bbb7cecad7b3385b.jpg,val,Running,gpt-6-luna,2026-12-03T14:40:20,526,125,track_or_road,open,"콘크리트 보도가 보이며, 철제 울타리 너머로 식물과 도심 건물들이 보인다."
+s40_6946b92ec53ed7939014,images/train/s40_6946b92ec53ed7939014.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:40:21,573,133,grass,open,"잔디밭이 넓게 펼쳐져 있고, 뒤편에 건물과 나무가 보이는 야외 공간이다."
+s40_6a3a9942c2cb6a5c9a55,images/train/s40_6a3a9942c2cb6a5c9a55.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:40:22,573,146,dirt_or_sand,open,앞쪽은 흙이 드러난 잔디밭이고 뒤로 넓은 초지와 흐릿한 경계 시설이 보입니다.
+s40_6a57733cf098a8d69fa7,images/val/s40_6a57733cf098a8d69fa7.jpg,val,Running,gpt-6-luna,2026-12-03T14:40:22,480,108,indoor_floor,enclosed,"실내 운동 공간의 바닥은 실내 바닥재이며, 운동기구와 큰 창문이 주변에 보입니다."
+s40_6a6842df3262031417a1,images/train/s40_6a6842df3262031417a1.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:40:23,480,98,not_visible,open,"지면은 보이지 않고, 탁 트인 하늘 아래 나무 꼭대기들이 보입니다."
+s40_6af513a6fa7ce9ddfbfe,images/train/s40_6af513a6fa7ce9ddfbfe.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:40:24,939,143,track_or_road,open,"콘크리트 계단과 포장된 보도가 있고, 주변에는 잔디와 나무 및 낮은 석축이 보입니다."
+s40_6b0699366b38581a0d1e,images/train/s40_6b0699366b38581a0d1e.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:40:24,382,94,grass,open,"넓은 잔디밭이 펼쳐져 있고, 뒤편에 나무와 흐릿한 야외 풍경이 보입니다."
+s40_6d1a0b259ffdf25b542e,images/train/s40_6d1a0b259ffdf25b542e.jpg,train,Running,gpt-6-luna,2026-12-03T14:40:25,589,157,track_or_road,open,"포장된 도로가 낮은 초지와 관목이 펼쳐진 넓은 지대를 가로지르며, 주변은 탁 트여 있고 하늘에는 구름이 보인다."
+s40_6e58f8b80c338761eae5,images/val/s40_6e58f8b80c338761eae5.jpg,val,Throwing Frisbee,gpt-6-luna,2026-12-03T14:40:25,729,115,grass,open,"풀과 흙이 섞인 야외 지면에 나무와 풀이 드문드문 있고, 주변으로 탁 트인 풍경이 보입니다."
+s40_6e79e942f479762f005e,images/train/s40_6e79e942f479762f005e.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:40:26,480,120,rock_or_wall,open,"밝은 바위 지면이 넓게 펼쳐져 있고, 주변에는 깊은 협곡과 탁 트인 하늘이 보입니다."
+s40_6eda7b109dd6f530b5c8,images/train/s40_6eda7b109dd6f530b5c8.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:40:26,939,88,track_or_road,open,회색 포장도로가 펼쳐져 있고 주변에는 풀이 듬성한 낮은 언덕이 보인다.
+s40_6fb7207247b405bbc10a,images/train/s40_6fb7207247b405bbc10a.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:40:27,542,97,grass,open,잔디가 깔린 야외 공간이며 뒤쪽에 철제 울타리가 보입니다.
+s40_7042d44bb4d5dd157a21,images/train/s40_7042d44bb4d5dd157a21.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:40:28,573,170,track_or_road,open,"인물 아래에는 야외의 포장된 지면이 보이고, 주변에는 나무와 사람들이 있으며 멀리 바위 지형과 탁 트인 하늘이 펼쳐져 있습니다."
+s40_72109ff1bfc4da5ddc4e,images/train/s40_72109ff1bfc4da5ddc4e.jpg,train,Running,gpt-6-luna,2026-12-03T14:40:28,558,110,track_or_road,open,"회색 아스팔트 도로와 노란 차선이 보이며, 가장자리에는 보도와 보행자, 나무와 관목이 있다."
+s40_721f973051f1055aaa67,images/train/s40_721f973051f1055aaa67.jpg,train,Running,gpt-6-luna,2026-12-03T14:40:29,604,153,track_or_road,open,"회색 포장도로가 이어지고 주변에 행사 천막과 관중, 안전 펜스가 보이는 야외 공간이다."
+s40_72dc9b81e75ba2e8623f,images/train/s40_72dc9b81e75ba2e8623f.jpg,train,Running,gpt-6-luna,2026-12-03T14:40:29,480,145,track_or_road,open,"회색 포장도로 주변에 임시 가판대와 울타리, 나무가 있고 뒤로 고층 빌딩들이 보입니다."
+s40_741ac853fb9e661bafc4,images/train/s40_741ac853fb9e661bafc4.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:40:30,504,154,grass,open,"풀과 바위가 섞인 언덕 지면이 보이고, 주변은 나무와 하늘이 드러난 탁 트인 야외입니다."
+s40_762c544fe130664503fe,images/val/s40_762c544fe130664503fe.jpg,val,Jumping,gpt-6-luna,2026-12-03T14:40:31,542,126,indoor_floor,enclosed,"베이지색 카펫이 깔린 실내 거실이며, 크리스마스트리와 선물 상자, 창문과 커튼, 가구가 보입니다."
+s40_762db609e8b8058c8e3e,images/val/s40_762db609e8b8058c8e3e.jpg,val,Running,gpt-6-luna,2026-12-03T14:40:31,894,118,track_or_road,open,"주변에는 표지판과 차량, 드문드문한 나무가 있는 야외의 포장도로이며 가장자리에 보도와 연석이 보입니다."
+s40_79b3eced1cd435df9b2e,images/train/s40_79b3eced1cd435df9b2e.jpg,train,Running,gpt-6-luna,2026-12-03T14:40:32,745,142,track_or_road,partially_enclosed,"아스팔트 도로 옆에 낮은 관목과 관중이 있고, 뒤편으로 나무와 울타리 및 건물이 보입니다."
+s40_7b560cec60dffe8701c5,images/train/s40_7b560cec60dffe8701c5.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:40:33,391,147,grass,open,"잔디가 깔린 야외 공간이며 주변에 나무와 울타리, 건물이 보입니다."
+s40_7b789dbe82c80ece49c5,images/train/s40_7b789dbe82c80ece49c5.jpg,train,Running,gpt-6-luna,2026-12-03T14:40:32,765,92,track_or_road,open,넓은 포장 보행로가 이어지고 가장자리에 잔디와 나무가 있는 야외 공간입니다.
+s40_7be9b75baae4fe01ffc5,images/train/s40_7be9b75baae4fe01ffc5.jpg,train,Running,gpt-6-luna,2026-12-03T14:40:35,408,143,track_or_road,open,"잔디밭 옆으로 포장된 길이 나 있고, 주변에는 푸른 풀과 나무가 우거져 있습니다."
+s40_7c6efd9ef4d1312143ee,images/train/s40_7c6efd9ef4d1312143ee.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:40:34,480,109,track_or_road,open,"인물 아래에는 포장된 길이 있고 주변에는 잔디밭과 호수, 울창한 숲이 펼쳐져 있습니다."
+s40_7c7994ed193a3535ddc3,images/val/s40_7c7994ed193a3535ddc3.jpg,val,Running,gpt-6-luna,2026-12-03T14:40:35,504,128,grass,open,"주변은 넓은 잔디밭이며, 나무와 주차된 차량, 의자와 사람들이 보입니다."
+s40_7ceb993b5a222502b13e,images/train/s40_7ceb993b5a222502b13e.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:40:35,480,122,dirt_or_sand,open,"인물 아래에는 모래빛 흙길이 있고, 주변으로 연못과 나무가 있는 탁 트인 야외 공간이 펼쳐져 있다."
+s40_7d86e38dedf2410e2847,images/val/s40_7d86e38dedf2410e2847.jpg,val,Running,gpt-6-luna,2026-12-03T14:40:36,480,116,track_or_road,open,"아스팔트 도로 옆에 금속 가드레일이 있고, 뒤편으로 풀이 듬성한 흙비탈과 주변 식물이 보입니다."
+s40_7dc469b18c9a48181ab1,images/train/s40_7dc469b18c9a48181ab1.jpg,train,Running,gpt-6-luna,2026-12-03T14:40:37,492,97,dirt_or_sand,open,밝은 모래 해변이 펼쳐져 있고 뒤쪽으로 바닷물이 보입니다.
+s40_7e41c5a6dcbf69749757,images/train/s40_7e41c5a6dcbf69749757.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:40:37,424,138,track_or_road,partially_enclosed,"콘크리트 포장 바닥 주변에 낮은 담장과 흰색 울타리, 관목과 나무가 보입니다."
+s40_7ec1b912dd51dd0717c6,images/val/s40_7ec1b912dd51dd0717c6.jpg,val,Jumping,gpt-6-luna,2026-12-03T14:40:38,416,123,grass,open,"인물 아래에는 잔디밭이 펼쳐져 있고, 뒤쪽에는 철제 울타리와 나무가 있는 탁 트인 야외 공간이다."
+s40_7efa6b8e74daf839cf70,images/val/s40_7efa6b8e74daf839cf70.jpg,val,Running,gpt-6-luna,2026-12-03T14:40:39,424,141,track_or_road,open,"전경에는 포장된 산책로가 있고, 뒤로 모래사장과 바다 및 탁 트인 하늘이 보입니다."
+s40_7f2839326fb712bfeb18,images/train/s40_7f2839326fb712bfeb18.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:40:39,480,106,dirt_or_sand,open,"넓고 평평한 모래사장이 펼쳐져 있고, 멀리 바다와 탁 트인 하늘이 보입니다."
+s40_7fe02d51e206f3f2ed41,images/train/s40_7fe02d51e206f3f2ed41.jpg,train,Running,gpt-6-luna,2026-12-03T14:40:39,408,109,grass,open,"잔디와 풀이 덮인 넓은 지면 주변에 나무들이 있고, 위로 하늘이 트여 있다."
+s40_802401a3112409858eec,images/train/s40_802401a3112409858eec.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:40:40,382,97,grass,open,인물 주변에는 넓은 잔디밭이 펼쳐져 있습니다.
+s40_818a8f4b0fc1baad1cbb,images/train/s40_818a8f4b0fc1baad1cbb.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:40:41,504,147,grass,open,"잔디밭이 펼쳐져 있고 뒤쪽에는 보도와 금속 울타리, 건물이 보인다."
+s40_826121b2dcffa7720b24,images/val/s40_826121b2dcffa7720b24.jpg,val,Throwing Frisbee,gpt-6-luna,2026-12-03T14:40:41,669,94,grass,open,"마른 잔디밭이 넓게 펼쳐져 있고, 주변에 사람들과 가방 및 장비가 놓여 있다."
+s40_82778c69480db6aeea8c,images/val/s40_82778c69480db6aeea8c.jpg,val,Throwing Frisbee,gpt-6-luna,2026-12-03T14:40:41,444,111,grass,open,잔디밭이 펼쳐져 있고 주변에 나무와 낮은 초목이 있는 야외 공간입니다.
+s40_82db053447d8079a5277,images/train/s40_82db053447d8079a5277.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:40:41,391,121,grass,open,잔디가 깔린 야외 공간이며 뒤쪽에 나무와 낮은 관목이 보인다.
+s40_8343780e88cfc385326c,images/val/s40_8343780e88cfc385326c.jpg,val,Jumping,gpt-6-luna,2026-12-03T14:40:44,504,125,dirt_or_sand,open,흙과 모래가 섞인 넓은 길이 이어지고 양옆으로 나무와 관목이 우거져 있다.
+s40_84ace49d03b54d55609b,images/val/s40_84ace49d03b54d55609b.jpg,val,Jumping,gpt-6-luna,2026-12-03T14:40:43,620,92,dirt_or_sand,open,인물 아래에는 모래사장이 펼쳐져 있고 뒤로 바다와 수평선이 보인다.
+s40_854d3c43f89e5cd9aa0b,images/train/s40_854d3c43f89e5cd9aa0b.jpg,train,Running,gpt-6-luna,2026-12-03T14:40:43,589,66,track_or_road,open,"회색의 거친 포장 지면이 펼쳐져 있고, 뒤쪽에는 차량과 낮은 건물이 보이며 위로는 탁 트인 하늘이 보인다."
+s40_868bb51fad2a9f06b1a7,images/train/s40_868bb51fad2a9f06b1a7.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:40:44,620,111,dirt_or_sand,open,"넓은 흙과 모래가 드러난 지면이 펼쳐져 있고, 뒤쪽에는 바위가 있는 지형이 보입니다."
+s40_87069388ed07e93533f8,images/train/s40_87069388ed07e93533f8.jpg,train,Running,gpt-6-luna,2026-12-03T14:40:47,504,173,track_or_road,open,"회색 포장도로에 노란 차선이 있고, 뒤쪽으로 나무 울타리와 나뭇가지가 보이는 야외 공간이다."
+s40_89902a1cfc8e7d2a166e,images/val/s40_89902a1cfc8e7d2a166e.jpg,val,Throwing Frisbee,gpt-6-luna,2026-12-03T14:40:46,504,146,grass,open,"잔디가 깔린 넓은 야외 공간이며, 뒤쪽에도 사람들이 있고 개방된 운동장이 이어져 있다."
+s40_8abf409af64f26e99e15,images/train/s40_8abf409af64f26e99e15.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:40:46,504,107,grass,open,인물 아래에는 풀이 난 가장자리가 있고 뒤로 포장된 도로와 나무가 보입니다.
+s40_8b0863ae5e11e213a607,images/train/s40_8b0863ae5e11e213a607.jpg,train,Running,gpt-6-luna,2026-12-03T14:40:46,504,102,track_or_road,open,"아스팔트 도로 위에 물기가 있고, 주변에는 관중과 나무가 보이는 야외 공간입니다."
+s40_8c26e8045fca96bb252a,images/train/s40_8c26e8045fca96bb252a.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:40:48,504,113,rock_or_wall,open,"검은 바위와 자갈이 널린 지면이 펼쳐져 있고, 주변에는 산과 맑은 하늘이 보입니다."
+s40_8c5a58da603314aa4bab,images/train/s40_8c5a58da603314aa4bab.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:40:50,573,110,grass,open,잔디밭이 펼쳐져 있고 뒤편에 나무와 관목이 보이는 야외 공간이다.
+s40_8e6398658f9b37fc03c6,images/train/s40_8e6398658f9b37fc03c6.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:40:49,480,106,dirt_or_sand,open,"넓은 모래 지면이 펼쳐져 있고, 뒤편에는 나무와 주택, 주차된 차량이 보입니다."
+s40_8f760b0952305f0ad06d,images/train/s40_8f760b0952305f0ad06d.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:40:49,408,101,dirt_or_sand,open,"모래사장이 바다와 맞닿아 있고, 파도와 탁 트인 수평선이 보입니다."
+s40_918ab915a5d1e992bb56,images/train/s40_918ab915a5d1e992bb56.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:40:50,589,106,grass,open,인물 주변에는 넓은 잔디밭이 펼쳐져 있고 멀리 나무와 초록빛 야외 풍경이 흐릿하게 보입니다.
+s40_93251a786d9452feec2d,images/train/s40_93251a786d9452feec2d.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:40:51,589,112,water,open,얕은 물이 넓게 펼쳐져 있고 먼 가장자리에는 바위와 풀이 보입니다.
+s40_93d42d96a469ad1c53cb,images/val/s40_93d42d96a469ad1c53cb.jpg,val,Jumping,gpt-6-luna,2026-12-03T14:40:51,480,152,grass,open,"잔디밭이 펼쳐진 야외 공간이며, 주변에 나무와 벤치가 있고 멀리 숲과 물가가 보인다."
+s40_94c1832e2bf4ea5195fb,images/train/s40_94c1832e2bf4ea5195fb.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:40:52,650,136,grass,open,잔디가 깔린 넓은 야외 공간이며 뒤쪽에 흰색 경계선과 다른 인물이 보인다.
+s40_964dc192b94aa25afd5e,images/train/s40_964dc192b94aa25afd5e.jpg,train,Running,gpt-6-luna,2026-12-03T14:40:53,985,104,track_or_road,open,"포장된 길 주변에 잔디와 물가가 있고, 뒤로 나무와 탁 트인 하늘이 보입니다."
+s40_966d361c2aacbf36caf1,images/train/s40_966d361c2aacbf36caf1.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:40:53,504,110,rock_or_wall,open,인물 아래에는 붉은 바위 지형이 펼쳐져 있고 주변은 구름이 낀 푸른 하늘로 트여 있습니다.
+s40_96ea95477e203f748299,images/val/s40_96ea95477e203f748299.jpg,val,Jumping,gpt-6-luna,2026-12-03T14:40:55,480,120,grass,open,"잔디밭을 지면으로 하며, 주변에는 관목과 나무가 있고 뒤쪽에 벤치와 건물 일부가 보입니다."
+s40_97936e7f7b9cf4b862a7,images/train/s40_97936e7f7b9cf4b862a7.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:40:55,573,110,grass,open,"지면은 잔디이며, 주변에는 탁 트인 야외 공간과 흐릿한 녹지가 보입니다."
+s40_97dd203c44b46c6c5729,images/train/s40_97dd203c44b46c6c5729.jpg,train,Running,gpt-6-luna,2026-12-03T14:40:55,492,92,grass,open,인물 아래에는 잔디밭이 펼쳐져 있고 뒤편에 나무와 탁 트인 하늘이 보입니다.
+s40_9868d9d08bdb17e20c34,images/train/s40_9868d9d08bdb17e20c34.jpg,train,Running,gpt-6-luna,2026-12-03T14:40:55,504,120,track_or_road,open,"젖은 포장도로가 이어지고, 양옆에는 건물과 관중들이 늘어서 있다."
+s40_994d896657ba6d65b7fc,images/train/s40_994d896657ba6d65b7fc.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:40:57,504,146,water,open,"얕은 바닷물이 펼쳐진 해변으로, 뒤편에 파도와 바다 수평선이 보인다."
+s40_99ba3520415233ac04df,images/train/s40_99ba3520415233ac04df.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:40:57,504,130,other,partially_enclosed,회색 타일 포장 지면이 유리벽과 출입문이 있는 건물 입구 앞에 펼쳐져 있다.
+s40_9ae51fb4f262c459225e,images/train/s40_9ae51fb4f262c459225e.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:40:58,985,121,rock_or_wall,open,"넓은 바위 지면 주변으로 해안가 마을과 바다가 보이고, 위로 탁 트인 하늘이 펼쳐져 있다."
+s40_9beb737fdfa29919a623,images/val/s40_9beb737fdfa29919a623.jpg,val,Running,gpt-6-luna,2026-12-03T14:40:58,589,122,track_or_road,open,"눈이 쌓인 가장자리와 낙엽이 진 나무들, 건물이 보이는 야외 포장길입니다."
+s40_9bfdfaf8f6c318e97e31,images/val/s40_9bfdfaf8f6c318e97e31.jpg,val,Throwing Frisbee,gpt-6-luna,2026-12-03T14:40:59,480,134,grass,open,마른 풀이 듬성듬성 난 지면 주변에 관목과 나무가 있고 낮은 흰색 울타리가 보입니다.
+s40_a0a3c431b91f0196808c,images/train/s40_a0a3c431b91f0196808c.jpg,train,Running,gpt-6-luna,2026-12-03T14:40:59,727,99,track_or_road,open,"자갈과 흙이 섞인 길이 풀밭을 따라 이어지고, 주변에는 나무와 짙은 녹지가 펼쳐져 있다."
+s40_a0d384fc8c399bd14fee,images/train/s40_a0d384fc8c399bd14fee.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:41:00,504,151,grass,open,"인물 아래에는 풀이 자란 잔디 지면이 있고, 뒤쪽은 빽빽한 녹색 관목과 나무로 둘러싸여 있다."
+s40_a3077bdf1f6be69113a9,images/train/s40_a3077bdf1f6be69113a9.jpg,train,Running,gpt-6-luna,2026-12-03T14:41:00,480,107,dirt_or_sand,open,모래사장과 파도가 보이는 탁 트인 해변이다.
+s40_a40547ba05c2ec1c9883,images/val/s40_a40547ba05c2ec1c9883.jpg,val,Throwing Frisbee,gpt-6-luna,2026-12-03T14:41:01,504,116,grass,open,잔디가 깔린 야외 공간이며 주변에 나무와 무성한 녹음이 보입니다.
+s40_a43cc5d6f5d6bf8f4098,images/train/s40_a43cc5d6f5d6bf8f4098.jpg,train,Running,gpt-6-luna,2026-12-03T14:41:02,504,152,track_or_road,partially_enclosed,포장된 도로 주변에 석조 건물과 사람들이 보입니다.
+s40_a449df23c4dfab933fc1,images/train/s40_a449df23c4dfab933fc1.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:41:02,504,116,dirt_or_sand,partially_enclosed,"마른 흙과 낙엽이 깔린 숲 가장자리의 빈터이며, 주변은 나무와 관목으로 둘러싸여 있다."
+s40_a4a4d53e0cf8dc50174a,images/train/s40_a4a4d53e0cf8dc50174a.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:41:03,492,137,grass,open,"주변에 별다른 구조물 없이 넓은 초록 잔디밭이 펼쳐져 있고, 왼쪽에 흰 새 한 마리가 보입니다."
+s40_a565c52882cdcae722ab,images/train/s40_a565c52882cdcae722ab.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:41:03,504,120,track_or_road,open,포장된 보행자 다리 바닥 양쪽에 금속 난간이 있고 주변에는 나무와 탁 트인 하늘이 보입니다.
+s40_a6118297a7b5980f7324,images/val/s40_a6118297a7b5980f7324.jpg,val,Throwing Frisbee,gpt-6-luna,2026-12-03T14:41:04,480,92,grass,open,잔디밭 주변으로 나무와 놀이시설이 보입니다.
+s40_a65ba08b43ad831dd7df,images/train/s40_a65ba08b43ad831dd7df.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:41:04,480,170,other,open,"인물 아래에는 검은색 트램펄린 매트가 있고, 주변은 나무와 울타리, 작은 건물이 있는 야외 마당이다."
+s40_ab2813e0027d44229aae,images/train/s40_ab2813e0027d44229aae.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:41:10,480,133,grass,open,잔디밭이 펼쳐져 있고 주변 가장자리에는 울창한 나무와 관목이 둘러싸여 있다.
+s40_abffb3b674ee517a2441,images/val/s40_abffb3b674ee517a2441.jpg,val,Jumping,gpt-6-luna,2026-12-03T14:41:05,504,99,grass,open,"넓은 잔디밭 뒤로 역사적인 성곽 건물과 나무가 펼쳐져 있고, 위로는 맑은 하늘이 보입니다."
+s40_acbae5e424e189db0b85,images/train/s40_acbae5e424e189db0b85.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:41:06,542,99,grass,open,"잔디밭 곳곳에 흙이 드러난 부분이 있고, 멀리 나무가 있는 탁 트인 야외 공간이다."
+s40_ae40c531b1efbd378b10,images/val/s40_ae40c531b1efbd378b10.jpg,val,Throwing Frisbee,gpt-6-luna,2026-12-03T14:41:06,620,79,grass,partially_enclosed,"잔디밭 주변에 나무 울타리와 관목, 나무가 보인다."
+s40_ae49df9b534dcd0403f3,images/train/s40_ae49df9b534dcd0403f3.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:41:08,504,138,other,open,"인물 아래에는 검은색 트램펄린이 있고, 뒤로 풀밭과 나무가 늘어서 있으며 주변은 탁 트여 있다."
+s40_ae606d30f99b3205782a,images/train/s40_ae606d30f99b3205782a.jpg,train,Running,gpt-6-luna,2026-12-03T14:41:09,916,108,track_or_road,open,포장된 보행로가 이어지고 가장자리에 잔디와 나무가 있으며 주변에 차량과 도로 시설물이 보입니다.
+s40_ae88a94d90ce4441f54e,images/train/s40_ae88a94d90ce4441f54e.jpg,train,Running,gpt-6-luna,2026-12-03T14:41:09,985,145,track_or_road,partially_enclosed,"인물 아래에는 콘크리트 보도와 붉은색 연석이 있고, 주변은 건물의 흰 벽과 회색 기둥으로 둘러싸여 있습니다."
+s40_af3315ca8c3399ed803e,images/val/s40_af3315ca8c3399ed803e.jpg,val,Running,gpt-6-luna,2026-12-03T14:41:10,573,92,track_or_road,open,"아스팔트 도로와 흰색 차선이 보이며, 주변에는 차량과 바위로 된 옹벽이 있습니다."
+s40_b113a52559fe9b15feac,images/train/s40_b113a52559fe9b15feac.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:41:11,504,90,grass,open,잔디와 풀이 깔린 야외 공간이며 뒤쪽으로 나무와 녹지가 보인다.
+s40_b2799ff317591d4e299d,images/train/s40_b2799ff317591d4e299d.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:41:11,480,151,grass,open,"인물 아래에는 풀밭과 돌기둥이 있고, 뒤로 포장된 산책로와 물가, 탁 트인 하늘이 보입니다."
+s40_b2d5da30003f0c13ac8b,images/train/s40_b2d5da30003f0c13ac8b.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:41:12,504,94,grass,open,"풀로 덮인 비탈이 펼쳐져 있고, 멀리 산맥과 탁 트인 하늘이 보입니다."
+s40_b34f2bda9077c20574c4,images/train/s40_b34f2bda9077c20574c4.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:41:12,504,114,track_or_road,open,"넓은 포장 지면과 일부 잔디가 보이며, 주변에는 도시와 산, 탁 트인 하늘이 펼쳐져 있다."
+s40_b3b7d9b95e1ad5f5c9e4,images/train/s40_b3b7d9b95e1ad5f5c9e4.jpg,train,Running,gpt-6-luna,2026-12-03T14:41:13,880,97,track_or_road,open,밝은 포장 보행로가 이어지고 주변에 사람들과 건물 및 가로 구조물이 보이는 야외 공간입니다.
+s40_b44a82f7664c7de7fd3c,images/val/s40_b44a82f7664c7de7fd3c.jpg,val,Running,gpt-6-luna,2026-12-03T14:41:13,708,100,track_or_road,open,"넓은 도로가 지면으로 펼쳐져 있고, 양옆에는 관중과 안전 펜스가 있으며 주변에 도시 건물이 보입니다."
+s40_b48b674261d799c003d5,images/train/s40_b48b674261d799c003d5.jpg,train,Running,gpt-6-luna,2026-12-03T14:41:14,468,98,grass,open,"마른 누런 풀이 넓게 깔린 들판이며, 멀리 나무들이 줄지어 있고 하늘이 트여 있다."
+s40_b530ad8ab60305acd9c9,images/train/s40_b530ad8ab60305acd9c9.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:41:15,504,122,dirt_or_sand,open,"모래길 양옆으로 풀이 우거져 있고 나무 기둥과 밧줄이 이어져 있으며, 주변은 하늘이 트인 해안 모래언덕이다."
+s40_b5533e99d8d74eb60a7c,images/train/s40_b5533e99d8d74eb60a7c.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:41:15,504,119,dirt_or_sand,open,"풀과 관목이 드문드문 자란 흙길이 호숫가에 이어지고, 주변에는 넓은 호수와 산들이 펼쳐져 있다."
+s40_b653af7aa5a8db231263,images/train/s40_b653af7aa5a8db231263.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:41:16,823,117,grass,open,"지면은 잔디이며, 주변에 철망 울타리와 나무가 있는 야외 공간이다."
+s40_b67abb9ff1768dad3611,images/train/s40_b67abb9ff1768dad3611.jpg,train,Running,gpt-6-luna,2026-12-03T14:41:17,391,188,track_or_road,open,"인물 아래에는 포장된 산책로가 있고, 주변에는 물과 도시 건물, 탁 트인 하늘이 보입니다."
+s40_b72f2b2200f28bd39ed1,images/train/s40_b72f2b2200f28bd39ed1.jpg,train,Running,gpt-6-luna,2026-12-03T14:41:17,784,122,dirt_or_sand,open,"흙이나 자갈이 깔린 산책로가 잔디밭 사이로 이어지고, 주변에는 나무와 관목이 있으며 멀리 울타리가 보입니다."
+s40_b858a46f2b1f75e400f3,images/train/s40_b858a46f2b1f75e400f3.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:41:17,480,127,grass,open,잔디 지면이 펼쳐져 있고 뒤쪽에는 흐릿한 나무와 야외 공간이 보인다.
+s40_b9874adcdf376a55a61e,images/train/s40_b9874adcdf376a55a61e.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:41:17,573,48,grass,open,"넓은 잔디밭이 펼쳐져 있고, 멀리 나무와 사람들이 보입니다."
+s40_b99a63cfa40e6be02992,images/train/s40_b99a63cfa40e6be02992.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:41:19,573,97,grass,open,잔디밭이 펼쳐져 있고 주변에 나무와 낮은 철망이 있으며 위로 하늘이 트여 있다.
+s40_ba59c73ba0f1f54dd7ce,images/train/s40_ba59c73ba0f1f54dd7ce.jpg,train,Running,gpt-6-luna,2026-12-03T14:41:19,504,94,track_or_road,open,넓은 회색 포장길이 이어지고 가장자리에는 흙과 풀이 드문드문 보입니다.
+s40_bc125df52b87c67e0136,images/val/s40_bc125df52b87c67e0136.jpg,val,Jumping,gpt-6-luna,2026-12-03T14:41:20,573,193,track_or_road,partially_enclosed,"인물 아래에는 밝은 회색 콘크리트 포장면이 있고, 뒤쪽에는 넓은 붉은 벽돌 벽이 보입니다."
+s40_bc87165d9e1a07b6f45f,images/train/s40_bc87165d9e1a07b6f45f.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:41:19,939,86,grass,open,"넓은 잔디밭이 펼쳐져 있고, 뒤편에 나무와 사람들이 보입니다."
+s40_bce49a0753f004f1e497,images/train/s40_bce49a0753f004f1e497.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:41:21,492,99,grass,open,"노란 꽃이 드문드문 핀 넓은 초원이 지평선까지 펼쳐지고, 위로 탁 트인 하늘이 보입니다."
+s40_bee5ff10ec2a8c181ebc,images/train/s40_bee5ff10ec2a8c181ebc.jpg,train,Running,gpt-6-luna,2026-12-03T14:41:21,504,108,track_or_road,open,"넓은 포장도로가 펼쳐져 있고, 가장자리에는 펜스와 나무, 건물 및 행사 안내물이 보입니다."
+s40_bf75c5549474a6a63717,images/train/s40_bf75c5549474a6a63717.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:41:21,480,129,grass,partially_enclosed,"지면에는 풀이 무성하고, 주변에 벽돌 주택과 울타리가 있으며 위쪽으로 하늘이 보입니다."
+s40_c00fbf867f8a4803d5b3,images/train/s40_c00fbf867f8a4803d5b3.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:41:22,504,133,grass,partially_enclosed,잔디밭이 펼쳐져 있고 뒤로 벽돌 건물 벽과 나무가 보인다.
+s40_c102bd6d93e0fe114964,images/train/s40_c102bd6d93e0fe114964.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:41:23,492,112,grass,open,잔디밭 주변으로 철제 울타리와 나무가 보입니다.
+s40_c20a46651ad707aca8ef,images/train/s40_c20a46651ad707aca8ef.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:41:24,526,129,grass,open,"잔디 지면 주변에 나무와 낮은 관목이 있는 탁 트인 야외 공간이며, 오른쪽에 벤치가 보입니다."
+s40_c2ac55df9e50d07f87d6,images/train/s40_c2ac55df9e50d07f87d6.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:41:24,492,116,grass,open,잔디가 깔린 넓은 마당 주변에 나무와 낮은 건물이 보입니다.
+s40_c3eeba5607d4dfcaf5d2,images/train/s40_c3eeba5607d4dfcaf5d2.jpg,train,Running,gpt-6-luna,2026-12-03T14:41:24,408,134,track_or_road,open,"인물 아래에는 좁은 포장 보도가 있고, 그 뒤로 푸른 잔디밭과 탁 트인 하늘이 보입니다."
+s40_c439cbd12bfb725ba849,images/train/s40_c439cbd12bfb725ba849.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:41:25,573,89,grass,open,주변은 잔디밭으로 트여 있고 뒤쪽에 건물과 나무가 보입니다.
+s40_c4aad094513fac474e31,images/train/s40_c4aad094513fac474e31.jpg,train,Running,gpt-6-luna,2026-12-03T14:41:26,589,100,track_or_road,open,포장된 도로가 펼쳐져 있고 주변에는 마른 풀과 듬성듬성한 나무가 있으며 위로 탁 트인 하늘이 보입니다.
+s40_c7af4ac36a1f3b34686d,images/val/s40_c7af4ac36a1f3b34686d.jpg,val,Running,gpt-6-luna,2026-12-03T14:41:26,985,90,track_or_road,open,"인물 아래에는 콘크리트 보도가 있고 주변에는 잔디와 나무, 주차된 차량이 보입니다."
+s40_ca5d99f90e02ea6ed792,images/train/s40_ca5d99f90e02ea6ed792.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:41:26,492,91,grass,open,인물 뒤로 잔디밭이 펼쳐져 있고 멀리 나무가 보이는 야외 공간입니다.
+s40_cae18989a314488672d3,images/train/s40_cae18989a314488672d3.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:41:27,589,92,grass,open,"넓은 잔디밭이 펼쳐져 있고 주변에 나무와 주택, 주차된 차량이 보입니다."
+s40_caf0483e27fbf65a8629,images/train/s40_caf0483e27fbf65a8629.jpg,train,Running,gpt-6-luna,2026-12-03T14:41:28,504,114,track_or_road,open,"아스팔트 도로가 보이며, 주변에는 홍보 현수막과 도로 경계 시설이 있습니다."
+s40_cc738653bb8e82d45ba1,images/train/s40_cc738653bb8e82d45ba1.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:41:29,526,142,water,open,"인물 아래에는 얕은 파도가 밀려오는 해변의 물가가 있고, 주변은 탁 트인 바다와 젖은 모래사장이다."
+s40_cc86566171d0c2f9956b,images/train/s40_cc86566171d0c2f9956b.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:41:28,636,91,water,open,"인물 아래로 얕은 바닷물이 펼쳐지고, 뒤편에는 수평선과 맑은 하늘이 보입니다."
+s40_cc8a9d060e1110d9acca,images/train/s40_cc8a9d060e1110d9acca.jpg,train,Running,gpt-6-luna,2026-12-03T14:41:29,408,112,dirt_or_sand,open,"모래사장이 바다와 맞닿아 있고, 뒤편에는 해안가 건물과 나무가 보입니다."
+s40_cea5fe5dc809f4824e84,images/train/s40_cea5fe5dc809f4824e84.jpg,train,Running,gpt-6-luna,2026-12-03T14:41:30,399,114,track_or_road,open,자갈이 깔린 길 주변으로 풀이 우거진 야외 공간이 펼쳐져 있다.
+s40_cfacaafd6ecb503e8610,images/train/s40_cfacaafd6ecb503e8610.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:41:33,504,94,dirt_or_sand,open,"넓은 모래사장이 펼쳐져 있고, 뒤로 바다와 수평선이 보입니다."
+s40_cfdb888b73fe325d459f,images/val/s40_cfdb888b73fe325d459f.jpg,val,Running,gpt-6-luna,2026-12-03T14:41:31,765,104,track_or_road,open,"아스팔트 도로와 보도가 보이고, 주변에는 고층 건물과 가로수, 맑은 하늘이 펼쳐져 있다."
+s40_d03473eb972978480846,images/train/s40_d03473eb972978480846.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:41:32,504,137,grass,open,인물 아래에는 햇빛이 드는 잔디밭이 펼쳐져 있고 뒤쪽에는 관목과 나무가 보입니다.
+s40_d1058295626874d693bc,images/train/s40_d1058295626874d693bc.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:41:32,468,89,grass,open,넓은 잔디밭이 펼쳐져 있고 주황색 표식물이 보입니다.
+s40_d1d1175e26edf4a368a2,images/val/s40_d1d1175e26edf4a368a2.jpg,val,Throwing Frisbee,gpt-6-luna,2026-12-03T14:41:33,480,111,not_visible,open,지면은 보이지 않으며 주변에는 구름 낀 하늘이 넓게 펼쳐져 있다.
+s40_d28d67efec96fd12abe0,images/val/s40_d28d67efec96fd12abe0.jpg,val,Throwing Frisbee,gpt-6-luna,2026-12-03T14:41:34,504,88,grass,open,넓은 잔디밭이 펼쳐져 있고 가장자리에는 나무와 건물들이 보입니다.
+s40_d35a6dcf70eee9629f0e,images/val/s40_d35a6dcf70eee9629f0e.jpg,val,Throwing Frisbee,gpt-6-luna,2026-12-03T14:41:35,985,91,grass,open,잔디 운동장 주변으로 철망 울타리와 다른 사람들이 보입니다.
+s40_d39392e32bcf902fc27c,images/train/s40_d39392e32bcf902fc27c.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:41:35,492,85,grass,open,마른 풀이 깔린 넓은 야외 공간이며 뒤편에 나무가 우거져 있다.
+s40_d51b17f8559e680df7ca,images/train/s40_d51b17f8559e680df7ca.jpg,train,Running,gpt-6-luna,2026-12-03T14:41:35,516,160,track_or_road,open,"인물 아래에는 밝은 포장 보도가 있고 옆으로 잔디밭과 큰 나무가 있으며, 뒤편은 어둡게 그늘져 있다."
+s40_d6c023178c9853ba0b2f,images/train/s40_d6c023178c9853ba0b2f.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:41:36,504,131,other,open,"넓은 야외 광장에 회색 석재 타일이 깔려 있고, 주변에는 나무와 건물들이 보입니다."
+s40_d7a13daf7f7bba0c7bad,images/train/s40_d7a13daf7f7bba0c7bad.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:41:37,480,146,dirt_or_sand,partially_enclosed,흙길과 잔디가 이어진 지면 주변으로 나무와 관목이 울창하게 둘러싸여 있다.
+s40_d938af720cbab3b14976,images/train/s40_d938af720cbab3b14976.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:41:37,504,131,grass,open,"풀과 작은 꽃이 자란 넓은 들판이며, 멀리 낮은 나무들이 있고 위로 구름 낀 하늘이 펼쳐져 있다."
+s40_d9afdb02a6566ebe4a77,images/train/s40_d9afdb02a6566ebe4a77.jpg,train,Running,gpt-6-luna,2026-12-03T14:41:38,480,100,track_or_road,partially_enclosed,"아스팔트 도로와 중앙 차선이 보이고, 양옆으로 높은 건물들이 늘어서 있다."
+s40_da6302880056de57b04d,images/train/s40_da6302880056de57b04d.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:41:38,504,114,grass,open,"앞쪽에는 풀이 난 지면이 있고, 뒤로 물과 낮은 언덕, 하늘이 탁 트여 보입니다."
+s40_da63ddec4b0b083436a3,images/val/s40_da63ddec4b0b083436a3.jpg,val,Throwing Frisbee,gpt-6-luna,2026-12-03T14:41:39,504,92,grass,open,잔디밭 주변에 낮은 풀과 관목이 있고 뒤로 나무들이 늘어서 있다.
+s40_da8b2e56b7183ec3d01d,images/train/s40_da8b2e56b7183ec3d01d.jpg,train,Running,gpt-6-luna,2026-12-03T14:41:40,842,123,dirt_or_sand,open,"흙길 주변으로 나무와 큰 잎 식물, 붉은 꽃이 자라고 있으며 위쪽에 하늘이 보이는 야외 정원입니다."
+s40_dab82598d49029f0e243,images/train/s40_dab82598d49029f0e243.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:41:40,492,100,grass,open,넓은 잔디밭이 펼쳐져 있고 뒤쪽으로 나무와 길이 보이는 야외 공간입니다.
+s40_dbce57802f5b11dc81f9,images/val/s40_dbce57802f5b11dc81f9.jpg,val,Throwing Frisbee,gpt-6-luna,2026-12-03T14:41:40,542,86,grass,open,"지면은 잔디이며, 주변에는 나무가 듬성듬성 서 있는 탁 트인 야외 공간이 보입니다."
+s40_dbe23a636e381e815f88,images/train/s40_dbe23a636e381e815f88.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:41:41,916,109,track_or_road,open,"인물 주변에는 포장된 보행로와 잔디밭이 펼쳐져 있고, 나무와 도로가 보이는 탁 트인 공원 환경이다."
+s40_dc104a6d1decd8df1d37,images/train/s40_dc104a6d1decd8df1d37.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:41:42,504,104,grass,open,"넓은 잔디 지면이 보이고, 주변에 도로와 주차된 차량 및 건물이 있다."
+s40_dc45aae3a494a89a7bb1,images/train/s40_dc45aae3a494a89a7bb1.jpg,train,Running,gpt-6-luna,2026-12-03T14:41:42,480,153,track_or_road,partially_enclosed,"인물 아래에는 어두운 포장 지면이 있고, 뒤편에는 잔디와 철망 울타리 및 건물이 보입니다."
+s40_dd537b3021fdc105301c,images/train/s40_dd537b3021fdc105301c.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:41:42,504,101,track_or_road,open,"인물 아래에는 포장도로가 있고 옆으로 풀밭과 나무들이 이어지며, 뒤편은 탁 트인 하늘이다."
+s40_dd64f8499af6772bf5f3,images/train/s40_dd64f8499af6772bf5f3.jpg,train,Running,gpt-6-luna,2026-12-03T14:41:43,504,105,track_or_road,open,밝은색 야외 길이 이어지고 양옆에는 풀과 야생화가 있으며 주변 공간은 탁 트여 있다.
+s40_ddb6f1d56b266e29c9ae,images/train/s40_ddb6f1d56b266e29c9ae.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:41:44,480,127,water,open,얕은 바닷물이 모래사장에 밀려오고 있으며 주변은 탁 트인 해변이다.
+s40_df5fa48cfa937488b0bc,images/train/s40_df5fa48cfa937488b0bc.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:41:44,504,119,grass,open,마른 풀로 덮인 넓은 야외 운동장 뒤로 나무들이 보입니다.
+s40_dfdc51e6a263cf5ba868,images/train/s40_dfdc51e6a263cf5ba868.jpg,train,Running,gpt-6-luna,2026-12-03T14:41:44,504,87,track_or_road,open,포장된 도로가 펼쳐져 있고 양옆에는 풀밭과 나무가 보입니다.
+s40_e2709cc33291158aec9b,images/val/s40_e2709cc33291158aec9b.jpg,val,Jumping,gpt-6-luna,2026-12-03T14:41:46,504,145,other,partially_enclosed,"검은색 트램펄린 매트가 지면을 이루며, 주변에는 안전망과 나무 및 작은 야외 구조물이 보입니다."
+s40_e3381c12494bdf5722f4,images/train/s40_e3381c12494bdf5722f4.jpg,train,Running,gpt-6-luna,2026-12-03T14:41:46,504,114,track_or_road,open,"회색 아스팔트 도로에 흰 선과 주황색 교통 콘이 보이고, 주변은 야외로 트여 있습니다."
+s40_e3a7c71a4422f535440c,images/train/s40_e3a7c71a4422f535440c.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:41:47,480,136,grass,open,"풀이 듬성듬성 난 산비탈 지면이 펼쳐져 있고, 주변에는 숲이 우거진 산과 멀리 이어지는 산맥이 보입니다."
+s40_e5e4d3df7ade970c762f,images/train/s40_e5e4d3df7ade970c762f.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:41:46,504,133,dirt_or_sand,open,"자갈이 섞인 넓고 메마른 지면이 펼쳐져 있고 드문드문 작은 나무와 관목이 있으며, 위로 탁 트인 하늘이 보입니다."
+s40_e7d3828f6153de1bc2f0,images/train/s40_e7d3828f6153de1bc2f0.jpg,train,Running,gpt-6-luna,2026-12-03T14:41:48,504,132,track_or_road,open,"아스팔트 도로와 양옆의 보도가 보이며, 주변에는 나무와 울타리, 낮은 건물들이 있고 위로는 구름 낀 하늘이 펼쳐져 있습니다."
+s40_e8946d43bfc6283488e3,images/train/s40_e8946d43bfc6283488e3.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:41:48,408,125,track_or_road,partially_enclosed,인물 아래에는 포장된 길이 있고 주변으로 흙바닥과 나무가 우거진 숲이 보입니다.
+s40_e89ac574cfab7f97093b,images/train/s40_e89ac574cfab7f97093b.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:41:50,526,126,grass,open,"인물 아래에는 풀이 깔려 있고, 주변에는 나무와 풀숲이 있는 야외 공간이 보입니다."
+s40_ea519eab068532107d6d,images/train/s40_ea519eab068532107d6d.jpg,train,Running,gpt-6-luna,2026-12-03T14:41:50,631,184,track_or_road,open,"회색 포장도로가 이어지고, 주변에는 주황색 교통 콘과 푸른 나무와 풀이 우거진 숲이 보인다."
+s40_eb2bf4d7a16c587334ac,images/val/s40_eb2bf4d7a16c587334ac.jpg,val,Throwing Frisbee,gpt-6-luna,2026-12-03T14:41:50,399,98,grass,open,넓은 잔디밭이 펼쳐져 있고 뒤편에는 짙은 녹색의 수목이 보입니다.
+s40_ed472c2743bee59bd543,images/val/s40_ed472c2743bee59bd543.jpg,val,Throwing Frisbee,gpt-6-luna,2026-12-03T14:41:50,504,108,grass,open,잔디밭이 넓게 펼쳐져 있고 뒤쪽에 주차된 자동차들이 보인다.
+s40_ee65e6bd8ba1241904be,images/train/s40_ee65e6bd8ba1241904be.jpg,train,Running,gpt-6-luna,2026-12-03T14:41:52,848,105,track_or_road,open,"넓은 포장 지면이 펼쳐져 있고, 밤하늘 아래 멀리 낮은 구조물이 보입니다."
+s40_ee88e25ca7c747964e74,images/train/s40_ee88e25ca7c747964e74.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:41:52,480,103,grass,open,"넓은 잔디밭 주변에 나무가 늘어서 있고, 뒤편으로 산책로와 벤치가 보입니다."
+s40_ef2e6aa2e09afe2667d7,images/train/s40_ef2e6aa2e09afe2667d7.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:41:53,480,120,grass,open,"노란 꽃이 넓게 핀 들판 사이로 흙길이 이어지고, 주변에는 탁 트인 푸른 하늘이 보입니다."
+s40_f14201136b61b107de16,images/train/s40_f14201136b61b107de16.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:41:54,504,153,indoor_floor,enclosed,"밝은 실내에는 나무색 마루 바닥과 큰 창문, 흰 벽이 있으며 한쪽에 검은 가구가 놓여 있다."
+s40_f15ed94d85c5aecd8d69,images/val/s40_f15ed94d85c5aecd8d69.jpg,val,Throwing Frisbee,gpt-6-luna,2026-12-03T14:41:54,894,114,track_or_road,open,"포장된 길과 주변의 나무와 관목이 있는 야외 공원으로, 하늘이 트여 있다."
+s40_f16c079bd2e2b436a635,images/train/s40_f16c079bd2e2b436a635.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:41:54,408,121,grass,open,잔디 지면이 넓게 펼쳐져 있고 뒤쪽에는 흐릿한 나무와 야외 공간이 보인다.
+s40_f190a2419994f743eb92,images/train/s40_f190a2419994f743eb92.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:41:55,492,111,dirt_or_sand,open,"넓은 모래 해변과 얕은 파도가 보이고, 주변은 탁 트여 있다."
+s40_f19bbfc4498a1929c0a3,images/val/s40_f19bbfc4498a1929c0a3.jpg,val,Running,gpt-6-luna,2026-12-03T14:41:56,492,95,dirt_or_sand,open,"넓은 모래사장이 펼쳐져 있고, 바다와 해변의 배구 네트가 보입니다."
+s40_f214c91bcd73eb98db36,images/train/s40_f214c91bcd73eb98db36.jpg,train,Running,gpt-6-luna,2026-12-03T14:41:57,516,115,track_or_road,open,"인물 뒤로 야외 육상 트랙과 낮은 관중석이 보이고, 주변은 탁 트여 있으며 위쪽에는 맑은 하늘이 펼쳐져 있다."
+s40_f39c192b254d7f759c07,images/train/s40_f39c192b254d7f759c07.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:41:56,780,63,dirt_or_sand,open,"넓은 모래 지면 뒤로 풀이 드문드문 자란 모래 언덕이 펼쳐져 있고, 주변은 탁 트여 있다."
+s40_f45db46929765cd73c92,images/train/s40_f45db46929765cd73c92.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:41:57,516,139,track_or_road,open,"콘크리트 포장 지면이 물가를 따라 펼쳐져 있고, 주변에는 탁 트인 수면과 하늘, 철탑이 보입니다."
+s40_f4d75030636af9a6bc06,images/train/s40_f4d75030636af9a6bc06.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:42:00,558,123,grass,open,넓은 잔디밭이 펼쳐져 있고 뒤쪽에는 울창한 나무와 관목이 보인다.
+s40_f4f8f7a6033b196e1909,images/train/s40_f4f8f7a6033b196e1909.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:41:59,391,219,other,open,회색 콘크리트 계단이 넓게 이어져 있고 주변은 탁 트여 있습니다.
+s40_f53507d75a61c9764180,images/train/s40_f53507d75a61c9764180.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:41:59,573,105,dirt_or_sand,open,"주변은 회색빛의 모래와 흙이 드러난 넓은 지면이며, 뒤쪽에 통나무가 놓여 있다."
+s40_f5a6baf92d78b7369a53,images/train/s40_f5a6baf92d78b7369a53.jpg,train,Running,gpt-6-luna,2026-12-03T14:41:59,480,99,grass,open,"풀과 흙이 섞인 길이 펼쳐져 있고, 주변에는 산과 맑은 하늘이 보입니다."
+s40_f603542e66b1ce417813,images/val/s40_f603542e66b1ce417813.jpg,val,Jumping,gpt-6-luna,2026-12-03T14:42:01,894,91,grass,open,넓은 잔디밭이 펼쳐져 있고 주변에 나무와 멀리 건물이 보이며 위로 하늘이 트여 있다.
+s40_f734c982802b72ee819b,images/train/s40_f734c982802b72ee819b.jpg,train,Running,gpt-6-luna,2026-12-03T14:42:01,480,90,track_or_road,open,포장된 길 옆으로 풀이 자란 물가와 나무들이 펼쳐져 있다.
+s40_f78b44150d68a72bd13d,images/val/s40_f78b44150d68a72bd13d.jpg,val,Jumping,gpt-6-luna,2026-12-03T14:42:01,784,81,grass,open,푸른 하늘 아래 풀이 자란 완만한 경사지가 보인다.
+s40_f78bea6f60204acdb611,images/train/s40_f78bea6f60204acdb611.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:42:03,480,128,other,open,"물 위로 이어진 나무 부두 바닥과 난간이 보이고, 끝부분에는 작은 구조물이 있으며 주변은 탁 트인 수면과 산으로 둘러싸여 있습니다."
+s40_f7b00d26708d6b9f4d0c,images/train/s40_f7b00d26708d6b9f4d0c.jpg,train,Running,gpt-6-luna,2026-12-03T14:42:03,804,126,track_or_road,open,"흰 선이 표시된 포장 도로 옆으로 콘크리트 구조물과 나무, 풀이 우거진 야외 공간이 펼쳐져 있습니다."
+s40_f94840f417fc29508cf9,images/train/s40_f94840f417fc29508cf9.jpg,train,Running,gpt-6-luna,2026-12-03T14:42:03,504,124,track_or_road,open,넓은 회색 포장 도로가 펼쳐져 있고 가장자리에 노란 선이 보이며 주변은 탁 트여 있다.
+s40_f950d8a9937b4caae9ae,images/train/s40_f950d8a9937b4caae9ae.jpg,train,Running,gpt-6-luna,2026-12-03T14:42:03,916,92,snow_or_ice,open,눈과 얼음이 덮인 트랙 주변으로 낮은 건물과 맑은 하늘이 펼쳐져 있다.
+s40_f96a52bb4bc0adaef957,images/val/s40_f96a52bb4bc0adaef957.jpg,val,Running,gpt-6-luna,2026-12-03T14:42:05,480,158,dirt_or_sand,open,"인물 아래에는 흙길과 잔디가 맞닿아 있고, 주변으로 나무와 풀이 있는 탁 트인 야외 공간이 보입니다."
+s40_fc320be30b9ced688286,images/train/s40_fc320be30b9ced688286.jpg,train,Throwing Frisbee,gpt-6-luna,2026-12-03T14:42:05,468,114,grass,open,"잔디가 듬성듬성 난 넓은 운동장 바닥이 보이며, 멀리 펜스와 건물 구조물이 있습니다."
+s40_ff0775005cb5a5646409,images/train/s40_ff0775005cb5a5646409.jpg,train,Jumping,gpt-6-luna,2026-12-03T14:42:05,504,133,track_or_road,open,"콘크리트 보도와 가장자리에 잔디가 보이며, 주변에는 나무와 울창한 관목이 있습니다."

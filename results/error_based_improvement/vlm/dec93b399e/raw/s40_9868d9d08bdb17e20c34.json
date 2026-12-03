@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_9868d9d08bdb17e20c34",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_013b831d7a7cdf50006b1100e62ffc87d0b2633b7910696804",
+  "called_at": "2026-12-03T14:40:55",
+  "input_tokens": 504,
+  "output_tokens": 120,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "open",
+    "background_description": "젖은 포장도로가 이어지고, 양옆에는 건물과 관중들이 늘어서 있다."
+  }
+}

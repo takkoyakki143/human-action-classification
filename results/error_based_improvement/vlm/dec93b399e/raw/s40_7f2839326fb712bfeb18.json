@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_7f2839326fb712bfeb18",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0f42605174b92bbc006b1100d59fb487d09eb3f7374b6840dd",
+  "called_at": "2026-12-03T14:40:39",
+  "input_tokens": 480,
+  "output_tokens": 106,
+  "output": {
+    "ground_surface": "dirt_or_sand",
+    "openness": "open",
+    "background_description": "넓고 평평한 모래사장이 펼쳐져 있고, 멀리 바다와 탁 트인 하늘이 보입니다."
+  }
+}

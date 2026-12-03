@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_2423d0a1ae49292aa7b8",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_001ebc1dd66a8eb5006b110096303087d0a973a16a94e4310c",
+  "called_at": "2026-12-03T14:39:37",
+  "input_tokens": 504,
+  "output_tokens": 161,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "open",
+    "background_description": "붉은색 트랙이 보이며 주변은 흐릿하고 탁 트여 있다."
+  }
+}

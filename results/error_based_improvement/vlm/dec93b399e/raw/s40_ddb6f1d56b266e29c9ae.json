@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_ddb6f1d56b266e29c9ae",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0c4f33a0a9c59af6006b110116888c87d089d024aa028b0c31",
+  "called_at": "2026-12-03T14:41:44",
+  "input_tokens": 480,
+  "output_tokens": 127,
+  "output": {
+    "ground_surface": "water",
+    "openness": "open",
+    "background_description": "얕은 바닷물이 모래사장에 밀려오고 있으며 주변은 탁 트인 해변이다."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_d6c023178c9853ba0b2f",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0a0f49193e3b77c3006b11010e723c87d0938a020a9a54d5db",
+  "called_at": "2026-12-03T14:41:36",
+  "input_tokens": 504,
+  "output_tokens": 131,
+  "output": {
+    "ground_surface": "other",
+    "openness": "open",
+    "background_description": "넓은 야외 광장에 회색 석재 타일이 깔려 있고, 주변에는 나무와 건물들이 보입니다."
+  }
+}

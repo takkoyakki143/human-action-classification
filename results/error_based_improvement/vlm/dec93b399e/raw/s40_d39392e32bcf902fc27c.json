@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_d39392e32bcf902fc27c",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_07638febdd637a75006b11010d9cb487d08bcb819a9ae46694",
+  "called_at": "2026-12-03T14:41:35",
+  "input_tokens": 492,
+  "output_tokens": 85,
+  "output": {
+    "ground_surface": "grass",
+    "openness": "open",
+    "background_description": "마른 풀이 깔린 넓은 야외 공간이며 뒤편에 나무가 우거져 있다."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_fc320be30b9ced688286",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0b403a0bb3a08fba006b11012bd88487d08feb71ff781586c8",
+  "called_at": "2026-12-03T14:42:05",
+  "input_tokens": 468,
+  "output_tokens": 114,
+  "output": {
+    "ground_surface": "grass",
+    "openness": "open",
+    "background_description": "잔디가 듬성듬성 난 넓은 운동장 바닥이 보이며, 멀리 펜스와 건물 구조물이 있습니다."
+  }
+}

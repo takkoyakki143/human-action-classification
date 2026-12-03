@@ -1,0 +1,2 @@
+experiment_name,split,epoch,loss,accuracy,macro_precision,macro_recall,macro_f1
+IMP-BLUR01_s123_8d33e3cd3851,validation,20,0.3468534767627716,0.9125,0.917439621781727,0.9125,0.9100913473582053

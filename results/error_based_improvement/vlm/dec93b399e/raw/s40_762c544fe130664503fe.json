@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_762c544fe130664503fe",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_09532c8d6e765c35006b1100cd1e4087d08c4b818423d9d28a",
+  "called_at": "2026-12-03T14:40:31",
+  "input_tokens": 542,
+  "output_tokens": 126,
+  "output": {
+    "ground_surface": "indoor_floor",
+    "openness": "enclosed",
+    "background_description": "베이지색 카펫이 깔린 실내 거실이며, 크리스마스트리와 선물 상자, 창문과 커튼, 가구가 보입니다."
+  }
+}

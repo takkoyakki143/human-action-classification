@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_5a70a924d26aadf2fdaf",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0700ef8faa7f9b92006b1100bb775487d09f7e7a66472aaf29",
+  "called_at": "2026-12-03T14:40:13",
+  "input_tokens": 504,
+  "output_tokens": 137,
+  "output": {
+    "ground_surface": "other",
+    "openness": "partially_enclosed",
+    "background_description": "벽돌로 포장된 계단식 바닥이 있고, 덩굴로 덮인 기둥과 벽이 주변을 둘러싼 반개방 공간입니다."
+  }
+}

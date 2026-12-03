@@ -1,0 +1,10 @@
+{
+  "selected_experiment_id": "PFT-02",
+  "reason": "사전 판단 기준을 모두 충족한 조건이 없음",
+  "candidates": [
+    "PFT-02",
+    "IMP-BLUR01",
+    "IMP-SWAP01",
+    "IMP-CROP01"
+  ]
+}

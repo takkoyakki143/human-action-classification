@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_19ce03e123d5e52fdaa1",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0dacea640a96f84b006b11008a3c9887d0b19850dffeb2d87a",
+  "called_at": "2026-12-03T14:39:24",
+  "input_tokens": 620,
+  "output_tokens": 86,
+  "output": {
+    "ground_surface": "grass",
+    "openness": "open",
+    "background_description": "잔디밭이 펼쳐져 있고 주변에 낮은 관목과 나무가 우거져 있다."
+  }
+}

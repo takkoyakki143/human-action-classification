@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_b67abb9ff1768dad3611",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0bf3678cef1cca39006b1100faf74887d0a57dbcb4c272eb70",
+  "called_at": "2026-12-03T14:41:17",
+  "input_tokens": 391,
+  "output_tokens": 188,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "open",
+    "background_description": "인물 아래에는 포장된 산책로가 있고, 주변에는 물과 도시 건물, 탁 트인 하늘이 보입니다."
+  }
+}

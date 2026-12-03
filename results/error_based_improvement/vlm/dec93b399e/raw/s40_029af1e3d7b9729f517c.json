@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_029af1e3d7b9729f517c",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_069bde2dbf862e20006b110079d20087d086fc0a2705b84b13",
+  "called_at": "2026-12-03T14:39:08",
+  "input_tokens": 408,
+  "output_tokens": 170,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "open",
+    "background_description": "넓은 야외 포장 바닥이 펼쳐져 있고 한쪽에 건물 외벽과 창문이 보입니다."
+  }
+}

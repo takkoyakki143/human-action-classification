@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_2a11b12e66c704a9adb8",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_01bec83cde6b0994006b110099812c87d0a7380a9c926e6eb4",
+  "called_at": "2026-12-03T14:39:39",
+  "input_tokens": 631,
+  "output_tokens": 116,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "open",
+    "background_description": "자갈이 깔린 철로가 이어지고, 주변에는 화물열차와 전신주, 나무가 있는 야외 철도 야적장이 보입니다."
+  }
+}

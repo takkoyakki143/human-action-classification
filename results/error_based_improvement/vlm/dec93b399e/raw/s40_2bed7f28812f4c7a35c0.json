@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_2bed7f28812f4c7a35c0",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_038e7482cfa14460006b11009c6efc87d0a37bd1af13e41293",
+  "called_at": "2026-12-03T14:39:42",
+  "input_tokens": 558,
+  "output_tokens": 165,
+  "output": {
+    "ground_surface": "other",
+    "openness": "partially_enclosed",
+    "background_description": "돌계단과 옆의 난간이 보이며, 주변에는 높은 건물들이 늘어선 도심 공간이 있다."
+  }
+}

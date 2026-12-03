@@ -1,0 +1,12 @@
+﻿image_id,true_class,ground_surface,PFT-02,IMP-BLUR01,IMP-BLUR02,IMP-BLUR01_diff,IMP-BLUR02_diff
+s40_0216b979b86639cf5693,Running,dirt_or_sand,3,3,3,0,0
+s40_029af1e3d7b9729f517c,Throwing Frisbee,track_or_road,0,0,0,0,0
+s40_22d21ba5dca59ebea834,Running,dirt_or_sand,3,3,3,0,0
+s40_2bed7f28812f4c7a35c0,Running,other,2,3,1,1,-1
+s40_6a57733cf098a8d69fa7,Running,indoor_floor,0,0,0,0,0
+s40_7c7994ed193a3535ddc3,Running,grass,0,1,1,1,1
+s40_ae40c531b1efbd378b10,Throwing Frisbee,grass,3,3,3,0,0
+s40_d1d1175e26edf4a368a2,Throwing Frisbee,not_visible,1,0,0,-1,-1
+s40_f15ed94d85c5aecd8d69,Throwing Frisbee,track_or_road,0,0,0,0,0
+s40_f19bbfc4498a1929c0a3,Running,dirt_or_sand,2,1,1,-1,-1
+s40_f96a52bb4bc0adaef957,Running,dirt_or_sand,3,3,3,0,0

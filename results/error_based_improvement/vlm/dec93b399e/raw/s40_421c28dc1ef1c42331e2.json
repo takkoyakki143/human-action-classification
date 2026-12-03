@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_421c28dc1ef1c42331e2",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_06071a57d0b0795a006b1100ab61b487d09247e50e3c47464c",
+  "called_at": "2026-12-03T14:39:57",
+  "input_tokens": 504,
+  "output_tokens": 133,
+  "output": {
+    "ground_surface": "grass",
+    "openness": "open",
+    "background_description": "인물 주변에는 풀이 난 지면이 있고, 철제 울타리 너머로 물과 나무, 도시 건물들이 보입니다."
+  }
+}

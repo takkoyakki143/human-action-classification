@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_f5a6baf92d78b7369a53",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0c008dc8998c0a7b006b1101260c1487d0ba20f609778c4c83",
+  "called_at": "2026-12-03T14:41:59",
+  "input_tokens": 480,
+  "output_tokens": 99,
+  "output": {
+    "ground_surface": "grass",
+    "openness": "open",
+    "background_description": "풀과 흙이 섞인 길이 펼쳐져 있고, 주변에는 산과 맑은 하늘이 보입니다."
+  }
+}

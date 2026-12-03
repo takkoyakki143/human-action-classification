@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_72dc9b81e75ba2e8623f",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_09adec507cf17e89006b1100cbd15c87d0ad4cde101133fbd4",
+  "called_at": "2026-12-03T14:40:29",
+  "input_tokens": 480,
+  "output_tokens": 145,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "open",
+    "background_description": "회색 포장도로 주변에 임시 가판대와 울타리, 나무가 있고 뒤로 고층 빌딩들이 보입니다."
+  }
+}

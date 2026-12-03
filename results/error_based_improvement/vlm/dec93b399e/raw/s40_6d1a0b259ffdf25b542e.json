@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_6d1a0b259ffdf25b542e",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_07b61074c91a31d7006b1100c718d487d0ba6c03c95282c0f2",
+  "called_at": "2026-12-03T14:40:25",
+  "input_tokens": 589,
+  "output_tokens": 157,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "open",
+    "background_description": "포장된 도로가 낮은 초지와 관목이 펼쳐진 넓은 지대를 가로지르며, 주변은 탁 트여 있고 하늘에는 구름이 보인다."
+  }
+}

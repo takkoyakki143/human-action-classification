@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_b34f2bda9077c20574c4",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_008dda7bb2e9bc4a006b1100f6ca9487d0939447c49fc4717e",
+  "called_at": "2026-12-03T14:41:12",
+  "input_tokens": 504,
+  "output_tokens": 114,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "open",
+    "background_description": "넓은 포장 지면과 일부 잔디가 보이며, 주변에는 도시와 산, 탁 트인 하늘이 펼쳐져 있다."
+  }
+}

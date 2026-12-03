@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_e89ac574cfab7f97093b",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0692fe089522090d006b11011b66ac87d09b6455ee38a17378",
+  "called_at": "2026-12-03T14:41:50",
+  "input_tokens": 526,
+  "output_tokens": 126,
+  "output": {
+    "ground_surface": "grass",
+    "openness": "open",
+    "background_description": "인물 아래에는 풀이 깔려 있고, 주변에는 나무와 풀숲이 있는 야외 공간이 보입니다."
+  }
+}

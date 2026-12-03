@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_19b389ad24291c5c25e6",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0084de842eb1c9a4006b1100895f5487d0980e7d7f09795023",
+  "called_at": "2026-12-03T14:39:23",
+  "input_tokens": 504,
+  "output_tokens": 163,
+  "output": {
+    "ground_surface": "snow_or_ice",
+    "openness": "open",
+    "background_description": "눈이 덮인 바닥 주변에 주택과 울타리, 잎이 없는 나무와 관목이 보이는 야외 공간입니다."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_19e917f895e8657e70c2",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_02dd2031104e55f2006b11008b3aac87d0a7bb5104a5d6f68e",
+  "called_at": "2026-12-03T14:39:25",
+  "input_tokens": 573,
+  "output_tokens": 116,
+  "output": {
+    "ground_surface": "dirt_or_sand",
+    "openness": "open",
+    "background_description": "모래언덕에 풀이 듬성듬성 자라 있고 주변은 탁 트여 있으며, 뒤로 푸른 하늘이 보입니다."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_58104c0deac415a346c0",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0dd19ec9762cd245006b1100b90c4c87d09e1ab4104911454d",
+  "called_at": "2026-12-03T14:40:11",
+  "input_tokens": 894,
+  "output_tokens": 89,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "open",
+    "background_description": "인물 아래에는 흰색 선과 결승선 표시가 있는 어두운 포장 도로가 펼쳐져 있고 주변이 트여 있다."
+  }
+}

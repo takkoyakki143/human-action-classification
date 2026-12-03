@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_45224420b5f43e607c9c",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0e3aacf5a27c6c49006b1100adbda487d0a4718cd3ac4126bd",
+  "called_at": "2026-12-03T14:39:59",
+  "input_tokens": 504,
+  "output_tokens": 117,
+  "output": {
+    "ground_surface": "dirt_or_sand",
+    "openness": "open",
+    "background_description": "흙길이 풀로 덮인 비탈을 지나며 주변에는 잔디와 나무가 보인다."
+  }
+}

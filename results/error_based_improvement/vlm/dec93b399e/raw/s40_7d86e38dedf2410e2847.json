@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_7d86e38dedf2410e2847",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0fd75cb4950a1457006b1100d3159c87d098ab85640323671e",
+  "called_at": "2026-12-03T14:40:36",
+  "input_tokens": 480,
+  "output_tokens": 116,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "open",
+    "background_description": "아스팔트 도로 옆에 금속 가드레일이 있고, 뒤편으로 풀이 듬성한 흙비탈과 주변 식물이 보입니다."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_df5fa48cfa937488b0bc",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_03992e973f69b8b6006b110116d5b087d0aa5fa7d66a512546",
+  "called_at": "2026-12-03T14:41:44",
+  "input_tokens": 504,
+  "output_tokens": 119,
+  "output": {
+    "ground_surface": "grass",
+    "openness": "open",
+    "background_description": "마른 풀로 덮인 넓은 야외 운동장 뒤로 나무들이 보입니다."
+  }
+}

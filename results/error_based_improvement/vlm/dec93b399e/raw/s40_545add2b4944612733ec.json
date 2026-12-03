@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_545add2b4944612733ec",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0a8120965865f3c3006b1100b66e6087d0bca34e41a6569280",
+  "called_at": "2026-12-03T14:40:08",
+  "input_tokens": 480,
+  "output_tokens": 149,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "open",
+    "background_description": "넓은 콘크리트 포장길 옆으로 야자수와 낮은 돌담이 이어지고, 주변에 건물과 녹지가 보입니다."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_7042d44bb4d5dd157a21",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0c8a08d18a8b1ee0006b1100ca387887d0bd11cc3942b77074",
+  "called_at": "2026-12-03T14:40:28",
+  "input_tokens": 573,
+  "output_tokens": 170,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "open",
+    "background_description": "인물 아래에는 야외의 포장된 지면이 보이고, 주변에는 나무와 사람들이 있으며 멀리 바위 지형과 탁 트인 하늘이 펼쳐져 있습니다."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_531fef7b89bf2df324d7",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0589d02c02596950006b1100b5f59087d0bfe9882155931477",
+  "called_at": "2026-12-03T14:40:08",
+  "input_tokens": 468,
+  "output_tokens": 173,
+  "output": {
+    "ground_surface": "grass",
+    "openness": "open",
+    "background_description": "잔디가 덮인 경사면과 낮은 돌담이 있고, 옆으로 포장된 길이 이어지는 탁 트인 야외 공간입니다."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_a4a4d53e0cf8dc50174a",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0b05960118ce3a94006b1100ed10f087d0a188bb9da444a18d",
+  "called_at": "2026-12-03T14:41:03",
+  "input_tokens": 492,
+  "output_tokens": 137,
+  "output": {
+    "ground_surface": "grass",
+    "openness": "open",
+    "background_description": "주변에 별다른 구조물 없이 넓은 초록 잔디밭이 펼쳐져 있고, 왼쪽에 흰 새 한 마리가 보입니다."
+  }
+}

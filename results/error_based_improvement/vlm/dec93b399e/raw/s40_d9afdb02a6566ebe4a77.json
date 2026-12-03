@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_d9afdb02a6566ebe4a77",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0d5a8ad96a6dbd90006b110110209087d08578f0a84933f9eb",
+  "called_at": "2026-12-03T14:41:38",
+  "input_tokens": 480,
+  "output_tokens": 100,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "partially_enclosed",
+    "background_description": "아스팔트 도로와 중앙 차선이 보이고, 양옆으로 높은 건물들이 늘어서 있다."
+  }
+}

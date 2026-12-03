@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_f15ed94d85c5aecd8d69",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0f91af50c314c333006b110120fb5c87d08a8b0fcaaeb9fea6",
+  "called_at": "2026-12-03T14:41:54",
+  "input_tokens": 894,
+  "output_tokens": 114,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "open",
+    "background_description": "포장된 길과 주변의 나무와 관목이 있는 야외 공원으로, 하늘이 트여 있다."
+  }
+}

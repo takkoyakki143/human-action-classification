@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_89902a1cfc8e7d2a166e",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_04ca7ccccc774d38006b1100dc293887d0a132839088d1844d",
+  "called_at": "2026-12-03T14:40:46",
+  "input_tokens": 504,
+  "output_tokens": 146,
+  "output": {
+    "ground_surface": "grass",
+    "openness": "open",
+    "background_description": "잔디가 깔린 넓은 야외 공간이며, 뒤쪽에도 사람들이 있고 개방된 운동장이 이어져 있다."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_f190a2419994f743eb92",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_00cb7e0e965af4db006b110121758887d0a4e5004023a36a26",
+  "called_at": "2026-12-03T14:41:55",
+  "input_tokens": 492,
+  "output_tokens": 111,
+  "output": {
+    "ground_surface": "dirt_or_sand",
+    "openness": "open",
+    "background_description": "넓은 모래 해변과 얕은 파도가 보이고, 주변은 탁 트여 있다."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_b3b7d9b95e1ad5f5c9e4",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0e469c3345d1b289006b1100f7ae0887d0bed372383d0f2b66",
+  "called_at": "2026-12-03T14:41:13",
+  "input_tokens": 880,
+  "output_tokens": 97,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "open",
+    "background_description": "밝은 포장 보행로가 이어지고 주변에 사람들과 건물 및 가로 구조물이 보이는 야외 공간입니다."
+  }
+}

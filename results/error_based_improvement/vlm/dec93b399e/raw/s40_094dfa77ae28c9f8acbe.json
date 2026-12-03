@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_094dfa77ae28c9f8acbe",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0bc20e05ee472481006b11007eec7c87d0ad891e685dd34d68",
+  "called_at": "2026-12-03T14:39:13",
+  "input_tokens": 480,
+  "output_tokens": 183,
+  "output": {
+    "ground_surface": "dirt_or_sand",
+    "openness": "open",
+    "background_description": "다져진 흙빛 지면이 펼쳐져 있고, 한쪽에 철제 울타리와 경계석이 있으며 주변에 나무와 가로등이 보이는 야외 공간이다."
+  }
+}

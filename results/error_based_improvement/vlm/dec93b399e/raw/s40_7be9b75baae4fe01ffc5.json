@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_7be9b75baae4fe01ffc5",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0b76eb22d9f7d708006b1100d05cfc87d0bbbbe395690e4412",
+  "called_at": "2026-12-03T14:40:35",
+  "input_tokens": 408,
+  "output_tokens": 143,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "open",
+    "background_description": "잔디밭 옆으로 포장된 길이 나 있고, 주변에는 푸른 풀과 나무가 우거져 있습니다."
+  }
+}

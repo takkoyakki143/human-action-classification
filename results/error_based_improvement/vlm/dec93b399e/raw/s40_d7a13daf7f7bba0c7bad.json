@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_d7a13daf7f7bba0c7bad",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_07fe49e4fddf2f33006b11010f72d487d0991215863af1f49f",
+  "called_at": "2026-12-03T14:41:37",
+  "input_tokens": 480,
+  "output_tokens": 146,
+  "output": {
+    "ground_surface": "dirt_or_sand",
+    "openness": "partially_enclosed",
+    "background_description": "흙길과 잔디가 이어진 지면 주변으로 나무와 관목이 울창하게 둘러싸여 있다."
+  }
+}

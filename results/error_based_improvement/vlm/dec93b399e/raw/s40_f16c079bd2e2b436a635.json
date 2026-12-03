@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_f16c079bd2e2b436a635",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0d5ddf8b9f769e10006b110120ffcc87d0902a17a1064a877e",
+  "called_at": "2026-12-03T14:41:54",
+  "input_tokens": 408,
+  "output_tokens": 121,
+  "output": {
+    "ground_surface": "grass",
+    "openness": "open",
+    "background_description": "잔디 지면이 넓게 펼쳐져 있고 뒤쪽에는 흐릿한 나무와 야외 공간이 보인다."
+  }
+}

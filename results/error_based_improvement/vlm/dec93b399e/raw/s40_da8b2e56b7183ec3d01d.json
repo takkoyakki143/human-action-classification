@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_da8b2e56b7183ec3d01d",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0ce33732da0aef28006b110112403487d0ad5c8c2a3d58c026",
+  "called_at": "2026-12-03T14:41:40",
+  "input_tokens": 842,
+  "output_tokens": 123,
+  "output": {
+    "ground_surface": "dirt_or_sand",
+    "openness": "open",
+    "background_description": "흙길 주변으로 나무와 큰 잎 식물, 붉은 꽃이 자라고 있으며 위쪽에 하늘이 보이는 야외 정원입니다."
+  }
+}

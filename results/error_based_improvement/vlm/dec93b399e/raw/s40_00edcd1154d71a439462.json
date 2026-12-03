@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_00edcd1154d71a439462",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0de850b68b78ba72006b11006720c487d09a4cd0ced5662659",
+  "called_at": "2026-12-03T14:38:49",
+  "input_tokens": 526,
+  "output_tokens": 115,
+  "output": {
+    "ground_surface": "snow_or_ice",
+    "openness": "open",
+    "background_description": "눈이 덮인 보도와 도로 주변에 가로수, 주차된 차량, 건물들이 보이는 야외 공간입니다."
+  }
+}

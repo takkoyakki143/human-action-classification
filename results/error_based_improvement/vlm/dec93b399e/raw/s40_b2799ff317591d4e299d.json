@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_b2799ff317591d4e299d",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0c53b2f3d3ee2713006b1100f5b60c87d09379aef4658c07fe",
+  "called_at": "2026-12-03T14:41:11",
+  "input_tokens": 480,
+  "output_tokens": 151,
+  "output": {
+    "ground_surface": "grass",
+    "openness": "open",
+    "background_description": "인물 아래에는 풀밭과 돌기둥이 있고, 뒤로 포장된 산책로와 물가, 탁 트인 하늘이 보입니다."
+  }
+}

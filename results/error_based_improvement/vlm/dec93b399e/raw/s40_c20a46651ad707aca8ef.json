@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_c20a46651ad707aca8ef",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0f069af9df43d0a6006b110101e40887d0bf6f7c3c6f882f67",
+  "called_at": "2026-12-03T14:41:24",
+  "input_tokens": 526,
+  "output_tokens": 129,
+  "output": {
+    "ground_surface": "grass",
+    "openness": "open",
+    "background_description": "잔디 지면 주변에 나무와 낮은 관목이 있는 탁 트인 야외 공간이며, 오른쪽에 벤치가 보입니다."
+  }
+}

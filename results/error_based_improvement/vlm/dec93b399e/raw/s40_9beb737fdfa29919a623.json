@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_9beb737fdfa29919a623",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_038ce9e5ccb712e1006b1100e8585087d095080ad2eef4b4f0",
+  "called_at": "2026-12-03T14:40:58",
+  "input_tokens": 589,
+  "output_tokens": 122,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "open",
+    "background_description": "눈이 쌓인 가장자리와 낙엽이 진 나무들, 건물이 보이는 야외 포장길입니다."
+  }
+}

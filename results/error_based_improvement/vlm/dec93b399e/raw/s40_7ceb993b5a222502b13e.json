@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_7ceb993b5a222502b13e",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0d18db2cf0605a9c006b1100d1b06887d0af496f32cd0063a0",
+  "called_at": "2026-12-03T14:40:35",
+  "input_tokens": 480,
+  "output_tokens": 122,
+  "output": {
+    "ground_surface": "dirt_or_sand",
+    "openness": "open",
+    "background_description": "인물 아래에는 모래빛 흙길이 있고, 주변으로 연못과 나무가 있는 탁 트인 야외 공간이 펼쳐져 있다."
+  }
+}

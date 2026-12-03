@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_21ec0bb082a5458ff528",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_090887f85cb30c63006b110094008887d0b9794f739418939a",
+  "called_at": "2026-12-03T14:39:33",
+  "input_tokens": 480,
+  "output_tokens": 103,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "open",
+    "background_description": "포장된 길 옆으로 잔디 둔덕이 이어지고 주변에 사람들이 앉아 있는 야외 공간이다."
+  }
+}

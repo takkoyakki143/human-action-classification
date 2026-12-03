@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_07438de0d50b0254f484",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_03a513dd8fff3674006b11007d367887d0b06c06002bcbf199",
+  "called_at": "2026-12-03T14:39:10",
+  "input_tokens": 492,
+  "output_tokens": 85,
+  "output": {
+    "ground_surface": "grass",
+    "openness": "open",
+    "background_description": "인물 아래와 주변은 풀이 자란 넓은 야외 공간이며, 뒤편에 나무들이 보입니다."
+  }
+}

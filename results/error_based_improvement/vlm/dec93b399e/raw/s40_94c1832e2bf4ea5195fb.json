@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_94c1832e2bf4ea5195fb",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0260da80dd309ff8006b1100e2afbc87d0b2249e98a1eaab4f",
+  "called_at": "2026-12-03T14:40:52",
+  "input_tokens": 650,
+  "output_tokens": 136,
+  "output": {
+    "ground_surface": "grass",
+    "openness": "open",
+    "background_description": "잔디가 깔린 넓은 야외 공간이며 뒤쪽에 흰색 경계선과 다른 인물이 보인다."
+  }
+}

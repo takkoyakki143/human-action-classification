@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_bf75c5549474a6a63717",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_063184ce97d81727006b1100ffecbc87d0b7332be692c131bc",
+  "called_at": "2026-12-03T14:41:21",
+  "input_tokens": 480,
+  "output_tokens": 129,
+  "output": {
+    "ground_surface": "grass",
+    "openness": "partially_enclosed",
+    "background_description": "지면에는 풀이 무성하고, 주변에 벽돌 주택과 울타리가 있으며 위쪽으로 하늘이 보입니다."
+  }
+}

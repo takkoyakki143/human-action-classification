@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_2d83a16fe138ea30fe45",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0524c58e53d28506006b11009e409887d0bb6facf7775c9a12",
+  "called_at": "2026-12-03T14:39:44",
+  "input_tokens": 504,
+  "output_tokens": 121,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "open",
+    "background_description": "회색 포장도로가 펼쳐져 있고 주변에 건물과 나무, 사람들이 보인다."
+  }
+}

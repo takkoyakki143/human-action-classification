@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_61e78d903d4e22db91a8",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0b54e6008445e55f006b1100c0343887d0999b06eac04da482",
+  "called_at": "2026-12-03T14:40:18",
+  "input_tokens": 620,
+  "output_tokens": 187,
+  "output": {
+    "ground_surface": "dirt_or_sand",
+    "openness": "open",
+    "background_description": "흙과 낙엽이 깔린 숲 바닥이 보이고, 주변에는 나무들이 서 있으며 나뭇가지 사이로 하늘이 드러나 있다."
+  }
+}

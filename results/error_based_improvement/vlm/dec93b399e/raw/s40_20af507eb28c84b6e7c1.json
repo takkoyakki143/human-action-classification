@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_20af507eb28c84b6e7c1",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0b89124a23c80553006b110091c07887d0a849de7c484f44f7",
+  "called_at": "2026-12-03T14:39:31",
+  "input_tokens": 504,
+  "output_tokens": 139,
+  "output": {
+    "ground_surface": "dirt_or_sand",
+    "openness": "open",
+    "background_description": "넓은 모래 해변 뒤로 물가와 해안가 건물, 낮은 언덕이 보이고 하늘은 흐리다."
+  }
+}

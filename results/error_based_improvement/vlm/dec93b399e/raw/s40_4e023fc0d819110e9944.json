@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_4e023fc0d819110e9944",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0412108fcd9566ae006b1100b0cdb087d0995c89231d36176e",
+  "called_at": "2026-12-03T14:40:03",
+  "input_tokens": 504,
+  "output_tokens": 146,
+  "output": {
+    "ground_surface": "indoor_floor",
+    "openness": "enclosed",
+    "background_description": "밝은 실내 매장의 매끈한 바닥 양쪽에 상품 진열대가 늘어서 있고 천장 조명이 보인다."
+  }
+}

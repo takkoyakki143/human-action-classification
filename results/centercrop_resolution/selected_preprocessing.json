@@ -1,0 +1,19 @@
+{
+  "selected_experiment_id": "IMP-CROP01",
+  "rule_passed": false,
+  "preprocessing": {
+    "id": 26,
+    "name": "320_centercrop_flip_color",
+    "size": 320,
+    "resize": "center_crop",
+    "aug": [
+      "flip",
+      "color"
+    ]
+  },
+  "candidates": [
+    "PFT-02",
+    "IMP-CROP01",
+    "IMP-CROP02"
+  ]
+}

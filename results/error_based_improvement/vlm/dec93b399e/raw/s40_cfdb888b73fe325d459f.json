@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_cfdb888b73fe325d459f",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_08d94f1d0b1fac27006b1101098b6087d09dbf4415e8bf0d2c",
+  "called_at": "2026-12-03T14:41:31",
+  "input_tokens": 765,
+  "output_tokens": 104,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "open",
+    "background_description": "아스팔트 도로와 보도가 보이고, 주변에는 고층 건물과 가로수, 맑은 하늘이 펼쳐져 있다."
+  }
+}

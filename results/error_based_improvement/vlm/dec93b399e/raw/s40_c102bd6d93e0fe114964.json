@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_c102bd6d93e0fe114964",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0053ae574e1d37c3006b110101d7ac87d0af56ac15027d9c4a",
+  "called_at": "2026-12-03T14:41:23",
+  "input_tokens": 492,
+  "output_tokens": 112,
+  "output": {
+    "ground_surface": "grass",
+    "openness": "open",
+    "background_description": "잔디밭 주변으로 철제 울타리와 나무가 보입니다."
+  }
+}

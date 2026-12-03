@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_6164bace2d4f8cd8ab1a",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0a55f0d145012015006b1100bfdb9887d0bd8283916e73d4fc",
+  "called_at": "2026-12-03T14:40:17",
+  "input_tokens": 558,
+  "output_tokens": 104,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "open",
+    "background_description": "아스팔트 도로와 인도가 보이며, 주변에 주차된 차량과 나무가 있는 야외 거리입니다."
+  }
+}

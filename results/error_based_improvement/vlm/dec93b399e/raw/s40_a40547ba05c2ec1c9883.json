@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_a40547ba05c2ec1c9883",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0d54cee88c4c7b0d006b1100ebc79887d0a7906d4dae661e91",
+  "called_at": "2026-12-03T14:41:01",
+  "input_tokens": 504,
+  "output_tokens": 116,
+  "output": {
+    "ground_surface": "grass",
+    "openness": "open",
+    "background_description": "잔디가 깔린 야외 공간이며 주변에 나무와 무성한 녹음이 보입니다."
+  }
+}

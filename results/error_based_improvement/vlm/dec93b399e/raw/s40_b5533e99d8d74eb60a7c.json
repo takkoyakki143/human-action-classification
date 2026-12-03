@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_b5533e99d8d74eb60a7c",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_03f88d2bc5c57e2e006b1100f999ac87d0943f16e5f7a3c63a",
+  "called_at": "2026-12-03T14:41:15",
+  "input_tokens": 504,
+  "output_tokens": 119,
+  "output": {
+    "ground_surface": "dirt_or_sand",
+    "openness": "open",
+    "background_description": "풀과 관목이 드문드문 자란 흙길이 호숫가에 이어지고, 주변에는 넓은 호수와 산들이 펼쳐져 있다."
+  }
+}

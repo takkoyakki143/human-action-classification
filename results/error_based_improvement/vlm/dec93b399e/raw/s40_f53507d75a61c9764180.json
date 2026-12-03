@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_f53507d75a61c9764180",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_03199ee65b2ecd61006b1101256ca887d0984d14e68c4bc427",
+  "called_at": "2026-12-03T14:41:59",
+  "input_tokens": 573,
+  "output_tokens": 105,
+  "output": {
+    "ground_surface": "dirt_or_sand",
+    "openness": "open",
+    "background_description": "주변은 회색빛의 모래와 흙이 드러난 넓은 지면이며, 뒤쪽에 통나무가 놓여 있다."
+  }
+}

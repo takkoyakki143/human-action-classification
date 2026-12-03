@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_762db609e8b8058c8e3e",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_011d31b2173abd63006b1100ce0af887d0992a8f042150b30b",
+  "called_at": "2026-12-03T14:40:31",
+  "input_tokens": 894,
+  "output_tokens": 118,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "open",
+    "background_description": "주변에는 표지판과 차량, 드문드문한 나무가 있는 야외의 포장도로이며 가장자리에 보도와 연석이 보입니다."
+  }
+}

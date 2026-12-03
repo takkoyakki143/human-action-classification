@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_e5e4d3df7ade970c762f",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_02fc10b47681b74c006b11011925f087d0887c549a2248a25b",
+  "called_at": "2026-12-03T14:41:46",
+  "input_tokens": 504,
+  "output_tokens": 133,
+  "output": {
+    "ground_surface": "dirt_or_sand",
+    "openness": "open",
+    "background_description": "자갈이 섞인 넓고 메마른 지면이 펼쳐져 있고 드문드문 작은 나무와 관목이 있으며, 위로 탁 트인 하늘이 보입니다."
+  }
+}

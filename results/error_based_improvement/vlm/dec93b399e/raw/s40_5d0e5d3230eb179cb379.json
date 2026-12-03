@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_5d0e5d3230eb179cb379",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_00f0c19380e709ea006b1100bc114887d0a59a9cf18f2f9f2e",
+  "called_at": "2026-12-03T14:40:14",
+  "input_tokens": 871,
+  "output_tokens": 164,
+  "output": {
+    "ground_surface": "dirt_or_sand",
+    "openness": "open",
+    "background_description": "인물 아래에는 마른 풀과 관목이 드문드문 난 흙·모래 지면이 있고, 주변은 탁 트여 있으며 멀리 수면과 하늘이 보입니다."
+  }
+}

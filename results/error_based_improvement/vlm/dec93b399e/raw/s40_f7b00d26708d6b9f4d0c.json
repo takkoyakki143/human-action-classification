@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_f7b00d26708d6b9f4d0c",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_02003b1b425ddd37006b1101298f3087d0bf316411f4fc719b",
+  "called_at": "2026-12-03T14:42:03",
+  "input_tokens": 804,
+  "output_tokens": 126,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "open",
+    "background_description": "흰 선이 표시된 포장 도로 옆으로 콘크리트 구조물과 나무, 풀이 우거진 야외 공간이 펼쳐져 있습니다."
+  }
+}

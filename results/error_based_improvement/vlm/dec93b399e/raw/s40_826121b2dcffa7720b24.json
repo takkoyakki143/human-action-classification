@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_826121b2dcffa7720b24",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_07013517f0834ca3006b1100d7906c87d0b4927340a41b0802",
+  "called_at": "2026-12-03T14:40:41",
+  "input_tokens": 669,
+  "output_tokens": 94,
+  "output": {
+    "ground_surface": "grass",
+    "openness": "open",
+    "background_description": "마른 잔디밭이 넓게 펼쳐져 있고, 주변에 사람들과 가방 및 장비가 놓여 있다."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_9ae51fb4f262c459225e",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_08b98c7558837ad7006b1100e82a9c87d09d1e327aed12e7fd",
+  "called_at": "2026-12-03T14:40:58",
+  "input_tokens": 985,
+  "output_tokens": 121,
+  "output": {
+    "ground_surface": "rock_or_wall",
+    "openness": "open",
+    "background_description": "넓은 바위 지면 주변으로 해안가 마을과 바다가 보이고, 위로 탁 트인 하늘이 펼쳐져 있다."
+  }
+}

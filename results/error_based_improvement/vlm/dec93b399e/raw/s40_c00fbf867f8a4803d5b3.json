@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_c00fbf867f8a4803d5b3",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0c95118049cac0e2006b110100864087d0aacfa506e1315da9",
+  "called_at": "2026-12-03T14:41:22",
+  "input_tokens": 504,
+  "output_tokens": 133,
+  "output": {
+    "ground_surface": "grass",
+    "openness": "partially_enclosed",
+    "background_description": "잔디밭이 펼쳐져 있고 뒤로 벽돌 건물 벽과 나무가 보인다."
+  }
+}

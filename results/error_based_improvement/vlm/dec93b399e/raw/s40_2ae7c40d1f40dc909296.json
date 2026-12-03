@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_2ae7c40d1f40dc909296",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0beb4c762933a3a2006b11009add5c87d0a946014c135e9212",
+  "called_at": "2026-12-03T14:39:41",
+  "input_tokens": 480,
+  "output_tokens": 196,
+  "output": {
+    "ground_surface": "not_visible",
+    "openness": "partially_enclosed",
+    "background_description": "지면은 보이지 않고, 인물 뒤로 붉은색 패널형 문이 화면을 채우고 있습니다."
+  }
+}

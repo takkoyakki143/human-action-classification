@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_79b3eced1cd435df9b2e",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0b11e00fcf0ada07006b1100ce483c87d08eacf71bcc001592",
+  "called_at": "2026-12-03T14:40:32",
+  "input_tokens": 745,
+  "output_tokens": 142,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "partially_enclosed",
+    "background_description": "아스팔트 도로 옆에 낮은 관목과 관중이 있고, 뒤편으로 나무와 울타리 및 건물이 보입니다."
+  }
+}

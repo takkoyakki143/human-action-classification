@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_4ea3587e5b08395d28cc",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0f1f7631c6b9cf55006b1100b1ece887d09d69e79a77c64d5e",
+  "called_at": "2026-12-03T14:40:03",
+  "input_tokens": 504,
+  "output_tokens": 99,
+  "output": {
+    "ground_surface": "grass",
+    "openness": "open",
+    "background_description": "넓은 잔디밭 주변에 나무와 낮은 건물들이 있고, 위쪽으로 하늘이 트여 있다."
+  }
+}

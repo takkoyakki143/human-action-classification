@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_b44a82f7664c7de7fd3c",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_06513bca71d9aed2006b1100f82cf487d09a3e47917fc1860b",
+  "called_at": "2026-12-03T14:41:13",
+  "input_tokens": 708,
+  "output_tokens": 100,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "open",
+    "background_description": "넓은 도로가 지면으로 펼쳐져 있고, 양옆에는 관중과 안전 펜스가 있으며 주변에 도시 건물이 보입니다."
+  }
+}

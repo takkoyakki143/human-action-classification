@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_e3a7c71a4422f535440c",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_033037cf7a8af854006b11011918e487d08102bdd541fd3d83",
+  "called_at": "2026-12-03T14:41:47",
+  "input_tokens": 480,
+  "output_tokens": 136,
+  "output": {
+    "ground_surface": "grass",
+    "openness": "open",
+    "background_description": "풀이 듬성듬성 난 산비탈 지면이 펼쳐져 있고, 주변에는 숲이 우거진 산과 멀리 이어지는 산맥이 보입니다."
+  }
+}

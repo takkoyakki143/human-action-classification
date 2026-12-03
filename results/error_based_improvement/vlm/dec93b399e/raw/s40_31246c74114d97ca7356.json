@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_31246c74114d97ca7356",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_01f114bcae184b2d006b1100a09a4487d08444ab277cf0cddb",
+  "called_at": "2026-12-03T14:39:46",
+  "input_tokens": 604,
+  "output_tokens": 111,
+  "output": {
+    "ground_surface": "dirt_or_sand",
+    "openness": "open",
+    "background_description": "갈색 흙길이 이어지고 주변에는 나무와 풀이 보입니다."
+  }
+}

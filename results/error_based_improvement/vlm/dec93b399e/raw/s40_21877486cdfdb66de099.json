@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_21877486cdfdb66de099",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_090a82f5f79c82d6006b110092e29c87d08a974db5128badbe",
+  "called_at": "2026-12-03T14:39:33",
+  "input_tokens": 492,
+  "output_tokens": 150,
+  "output": {
+    "ground_surface": "not_visible",
+    "openness": "open",
+    "background_description": "지면은 보이지 않으며, 주변에는 나무와 관목이 있고 하늘이 넓게 드러난 야외 공간이다."
+  }
+}

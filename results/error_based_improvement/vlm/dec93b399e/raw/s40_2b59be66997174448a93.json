@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_2b59be66997174448a93",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_072e36ea324a24d8006b11009c1c3487d0b834e6efb6498e0c",
+  "called_at": "2026-12-03T14:39:41",
+  "input_tokens": 985,
+  "output_tokens": 111,
+  "output": {
+    "ground_surface": "dirt_or_sand",
+    "openness": "open",
+    "background_description": "밝은 모래사장에 해초가 흩어져 있고, 옆으로 바다와 탁 트인 하늘이 펼쳐져 있다."
+  }
+}

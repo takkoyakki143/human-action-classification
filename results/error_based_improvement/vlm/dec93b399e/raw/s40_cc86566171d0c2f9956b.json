@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_cc86566171d0c2f9956b",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_09850a18aba64049006b110107431c87d085ca43ccbd787f9c",
+  "called_at": "2026-12-03T14:41:28",
+  "input_tokens": 636,
+  "output_tokens": 91,
+  "output": {
+    "ground_surface": "water",
+    "openness": "open",
+    "background_description": "인물 아래로 얕은 바닷물이 펼쳐지고, 뒤편에는 수평선과 맑은 하늘이 보입니다."
+  }
+}

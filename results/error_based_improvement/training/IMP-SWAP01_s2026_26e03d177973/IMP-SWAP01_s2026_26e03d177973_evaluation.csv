@@ -1,0 +1,2 @@
+experiment_name,split,epoch,loss,accuracy,macro_precision,macro_recall,macro_f1
+IMP-SWAP01_s2026_26e03d177973,validation,5,0.31652114987373353,0.91875,0.9290230228882806,0.91875,0.9179496437784413

@@ -1,0 +1,9 @@
+class_name,precision,recall,f1-score,support
+Climbing,0.9523809523809523,1.0,0.975609756097561,20.0
+Jumping,0.7037037037037037,0.95,0.8085106382978723,20.0
+Riding Bike,0.95,0.95,0.95,20.0
+Riding Horse,1.0,1.0,1.0,20.0
+Rowing Boat,1.0,1.0,1.0,20.0
+Running,0.875,0.7,0.7777777777777778,20.0
+Shooting Arrow,1.0,1.0,1.0,20.0
+Throwing Frisbee,1.0,0.8,0.8888888888888888,20.0

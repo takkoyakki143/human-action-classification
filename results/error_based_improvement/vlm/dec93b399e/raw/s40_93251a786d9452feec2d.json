@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_93251a786d9452feec2d",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0c084eaa59eb9a66006b1100e1980487d0be81dac8288dadbf",
+  "called_at": "2026-12-03T14:40:51",
+  "input_tokens": 589,
+  "output_tokens": 112,
+  "output": {
+    "ground_surface": "water",
+    "openness": "open",
+    "background_description": "얕은 물이 넓게 펼쳐져 있고 먼 가장자리에는 바위와 풀이 보입니다."
+  }
+}

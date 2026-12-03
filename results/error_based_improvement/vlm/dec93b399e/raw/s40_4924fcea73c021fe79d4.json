@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_4924fcea73c021fe79d4",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0492336a1b221afa006b1100ae634487d09d27b91b0239c2e9",
+  "called_at": "2026-12-03T14:40:00",
+  "input_tokens": 480,
+  "output_tokens": 136,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "open",
+    "background_description": "포장된 도로 양옆으로 풀과 관목, 나무가 우거져 있고 야외 공간이 트여 있다."
+  }
+}

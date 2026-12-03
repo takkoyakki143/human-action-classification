@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_bc87165d9e1a07b6f45f",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_071a30b29444fa85006b1100fe1b0087d0b48a639a1d160cb0",
+  "called_at": "2026-12-03T14:41:19",
+  "input_tokens": 939,
+  "output_tokens": 86,
+  "output": {
+    "ground_surface": "grass",
+    "openness": "open",
+    "background_description": "넓은 잔디밭이 펼쳐져 있고, 뒤편에 나무와 사람들이 보입니다."
+  }
+}

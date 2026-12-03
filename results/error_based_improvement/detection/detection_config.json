@@ -1,0 +1,21 @@
+{
+  "model": "maskrcnn_resnet50_fpn_v2",
+  "weights": "MaskRCNN_ResNet50_FPN_V2_Weights.COCO_V1",
+  "keep_labels": [
+    "person",
+    "bicycle",
+    "horse",
+    "boat",
+    "frisbee"
+  ],
+  "save_score_min": 0.3,
+  "elapsed_sec": 94.44389450000017,
+  "environment": {
+    "device": "cuda",
+    "gpu_name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "torch_version": "2.10.0+cu128",
+    "cuda_version": "12.8",
+    "cudnn_deterministic": false,
+    "cudnn_benchmark": false
+  }
+}

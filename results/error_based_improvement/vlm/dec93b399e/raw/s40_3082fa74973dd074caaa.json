@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_3082fa74973dd074caaa",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0656ec6f128197db006b11009fabb887d0bf3930c0bffca737",
+  "called_at": "2026-12-03T14:39:46",
+  "input_tokens": 558,
+  "output_tokens": 323,
+  "output": {
+    "ground_surface": "other",
+    "openness": "open",
+    "background_description": "인물 아래쪽에 회색의 단단한 바닥이 일부 보이고, 뒤로는 장비가 놓인 붉은 벽돌 벽이 펼쳐져 있습니다."
+  }
+}

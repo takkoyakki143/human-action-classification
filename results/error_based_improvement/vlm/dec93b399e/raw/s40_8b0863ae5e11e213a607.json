@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_8b0863ae5e11e213a607",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_03b8ca7deb270472006b1100dc993487d0954cac026e5871ca",
+  "called_at": "2026-12-03T14:40:46",
+  "input_tokens": 504,
+  "output_tokens": 102,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "open",
+    "background_description": "아스팔트 도로 위에 물기가 있고, 주변에는 관중과 나무가 보이는 야외 공간입니다."
+  }
+}

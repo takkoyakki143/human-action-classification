@@ -1,0 +1,2 @@
+experiment_name,split,epoch,loss,accuracy,macro_precision,macro_recall,macro_f1
+IMP-CROP02_s2026_38b905d6f361,validation,5,0.27247958779335024,0.95,0.9543417366946778,0.95,0.9492785468395224

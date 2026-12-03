@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_4cbb13280646ac3fed99",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0a47a48bdf40d111006b1100afd84c87d09e3a1d948e015e30",
+  "called_at": "2026-12-03T14:40:01",
+  "input_tokens": 504,
+  "output_tokens": 103,
+  "output": {
+    "ground_surface": "grass",
+    "openness": "open",
+    "background_description": "노란 야생화와 풀이 무성한 초원이 펼쳐져 있고, 뒤로 낮은 산과 탁 트인 푸른 하늘이 보입니다."
+  }
+}

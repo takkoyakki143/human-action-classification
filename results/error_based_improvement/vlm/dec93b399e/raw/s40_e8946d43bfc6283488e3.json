@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_e8946d43bfc6283488e3",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0f2a1f9c06c657ff006b11011aec0087d08574f2bc57d1e14e",
+  "called_at": "2026-12-03T14:41:48",
+  "input_tokens": 408,
+  "output_tokens": 125,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "partially_enclosed",
+    "background_description": "인물 아래에는 포장된 길이 있고 주변으로 흙바닥과 나무가 우거진 숲이 보입니다."
+  }
+}

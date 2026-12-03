@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_7c7994ed193a3535ddc3",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_00bf4fb593b09390006b1100d166fc87d0b5878aef5e082c7b",
+  "called_at": "2026-12-03T14:40:35",
+  "input_tokens": 504,
+  "output_tokens": 128,
+  "output": {
+    "ground_surface": "grass",
+    "openness": "open",
+    "background_description": "주변은 넓은 잔디밭이며, 나무와 주차된 차량, 의자와 사람들이 보입니다."
+  }
+}

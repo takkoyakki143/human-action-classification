@@ -1,0 +1,5 @@
+﻿true_class,typical_scene,n_images,mean_correct_rate,images_with_error
+Running,False,7,0.619047619047619,4
+Running,True,13,0.717948717948718,4
+Throwing Frisbee,False,4,0.3333333333333333,3
+Throwing Frisbee,True,16,0.9375,1

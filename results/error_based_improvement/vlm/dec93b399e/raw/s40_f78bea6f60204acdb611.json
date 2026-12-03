@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_f78bea6f60204acdb611",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0650e1ce7195f537006b110129537087d0995c67f7cd7465f6",
+  "called_at": "2026-12-03T14:42:03",
+  "input_tokens": 480,
+  "output_tokens": 128,
+  "output": {
+    "ground_surface": "other",
+    "openness": "open",
+    "background_description": "물 위로 이어진 나무 부두 바닥과 난간이 보이고, 끝부분에는 작은 구조물이 있으며 주변은 탁 트인 수면과 산으로 둘러싸여 있습니다."
+  }
+}

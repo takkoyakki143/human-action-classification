@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_b48b674261d799c003d5",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0b1099375b9a71f8006b1100f8b7b487d0ba7ee3d315a2b82f",
+  "called_at": "2026-12-03T14:41:14",
+  "input_tokens": 468,
+  "output_tokens": 98,
+  "output": {
+    "ground_surface": "grass",
+    "openness": "open",
+    "background_description": "마른 누런 풀이 넓게 깔린 들판이며, 멀리 나무들이 줄지어 있고 하늘이 트여 있다."
+  }
+}

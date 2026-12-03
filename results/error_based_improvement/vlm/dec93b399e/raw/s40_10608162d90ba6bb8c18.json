@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_10608162d90ba6bb8c18",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_04767eb42ddfd7c7006b110083aa0887d09e1200710e4cc9ca",
+  "called_at": "2026-12-03T14:39:18",
+  "input_tokens": 985,
+  "output_tokens": 97,
+  "output": {
+    "ground_surface": "grass",
+    "openness": "open",
+    "background_description": "잔디 지면 주변으로 나무와 낮은 관목이 무성하게 자라 있다."
+  }
+}

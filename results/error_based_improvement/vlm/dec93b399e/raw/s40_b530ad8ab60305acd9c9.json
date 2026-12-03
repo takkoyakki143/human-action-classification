@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_b530ad8ab60305acd9c9",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_049bb721d3d39ec0006b1100f8f04c87d09bc7b61ff4d69a23",
+  "called_at": "2026-12-03T14:41:15",
+  "input_tokens": 504,
+  "output_tokens": 122,
+  "output": {
+    "ground_surface": "dirt_or_sand",
+    "openness": "open",
+    "background_description": "모래길 양옆으로 풀이 우거져 있고 나무 기둥과 밧줄이 이어져 있으며, 주변은 하늘이 트인 해안 모래언덕이다."
+  }
+}

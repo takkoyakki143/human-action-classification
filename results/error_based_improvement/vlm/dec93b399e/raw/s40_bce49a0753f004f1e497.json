@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_bce49a0753f004f1e497",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0bc6d459a7332d61006b1100ffcf6887d0b64a03d46f8696a9",
+  "called_at": "2026-12-03T14:41:21",
+  "input_tokens": 492,
+  "output_tokens": 99,
+  "output": {
+    "ground_surface": "grass",
+    "openness": "open",
+    "background_description": "노란 꽃이 드문드문 핀 넓은 초원이 지평선까지 펼쳐지고, 위로 탁 트인 하늘이 보입니다."
+  }
+}

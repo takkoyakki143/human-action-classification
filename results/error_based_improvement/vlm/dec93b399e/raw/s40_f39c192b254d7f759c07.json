@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_f39c192b254d7f759c07",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_05c500eaefda6efe006b110123629487d09bf53292bea72961",
+  "called_at": "2026-12-03T14:41:56",
+  "input_tokens": 780,
+  "output_tokens": 63,
+  "output": {
+    "ground_surface": "dirt_or_sand",
+    "openness": "open",
+    "background_description": "넓은 모래 지면 뒤로 풀이 드문드문 자란 모래 언덕이 펼쳐져 있고, 주변은 탁 트여 있다."
+  }
+}

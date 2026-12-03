@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_3217bf1fb070dfb51a00",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_07003cee70b40f4b006b1100a1b20c87d0a75155fb3af9515c",
+  "called_at": "2026-12-03T14:39:47",
+  "input_tokens": 456,
+  "output_tokens": 167,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "open",
+    "background_description": "인물 아래에는 포장된 지면이 보이고, 뒤편에는 잔디와 나무가 있는 야외 공간이 펼쳐져 있습니다."
+  }
+}

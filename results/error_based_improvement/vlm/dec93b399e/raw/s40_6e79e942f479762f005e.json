@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_6e79e942f479762f005e",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0b01c32c3aad6efc006b1100c8b9cc87d0a3100106f2adf18a",
+  "called_at": "2026-12-03T14:40:26",
+  "input_tokens": 480,
+  "output_tokens": 120,
+  "output": {
+    "ground_surface": "rock_or_wall",
+    "openness": "open",
+    "background_description": "밝은 바위 지면이 넓게 펼쳐져 있고, 주변에는 깊은 협곡과 탁 트인 하늘이 보입니다."
+  }
+}

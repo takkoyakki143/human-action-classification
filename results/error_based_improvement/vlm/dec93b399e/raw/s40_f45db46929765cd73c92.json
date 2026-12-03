@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_f45db46929765cd73c92",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_04f0a00029a9ab24006b1101239ca087d0a313dc4de8307bc3",
+  "called_at": "2026-12-03T14:41:57",
+  "input_tokens": 516,
+  "output_tokens": 139,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "open",
+    "background_description": "콘크리트 포장 지면이 물가를 따라 펼쳐져 있고, 주변에는 탁 트인 수면과 하늘, 철탑이 보입니다."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_658182ced6f0d1a2cfeb",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0d16757a55b4fcc1006b1100c1d52487d0a332f8d3695a668a",
+  "called_at": "2026-12-03T14:40:19",
+  "input_tokens": 589,
+  "output_tokens": 114,
+  "output": {
+    "ground_surface": "grass",
+    "openness": "open",
+    "background_description": "잔디가 깔린 넓은 야외 공간이며, 뒤쪽에 철망 울타리와 큰 회색 건물이 보입니다."
+  }
+}

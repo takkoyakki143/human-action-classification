@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_186d2fde4f04ceef73eb",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0853b5558e39a832006b110089244487d0bcd5a9aeab285bae",
+  "called_at": "2026-12-03T14:39:23",
+  "input_tokens": 480,
+  "output_tokens": 112,
+  "output": {
+    "ground_surface": "water",
+    "openness": "open",
+    "background_description": "발밑에는 파도가 이는 바닷물이 있고, 주변은 넓은 바다와 탁 트인 하늘로 이어져 있습니다."
+  }
+}

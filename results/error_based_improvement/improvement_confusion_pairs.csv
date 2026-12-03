@@ -1,0 +1,16 @@
+﻿pair,PFT-02,IMP-BLUR01,IMP-BLUR02
+Running → Jumping,10,12,4
+Throwing Frisbee → Jumping,7,8,8
+Running → Throwing Frisbee,5,4,4
+Throwing Frisbee → Running,3,3,4
+Running → Riding Bike,3,3,3
+Jumping → Running,2,2,3
+Riding Bike → Climbing,0,3,2
+Jumping → Throwing Frisbee,0,2,2
+Running → Riding Horse,1,0,3
+Throwing Frisbee → Shooting Arrow,1,1,1
+Shooting Arrow → Riding Bike,1,0,2
+Shooting Arrow → Throwing Frisbee,2,0,0
+Riding Bike → Jumping,2,0,0
+Jumping → Shooting Arrow,0,0,1
+Running → Shooting Arrow,0,0,1

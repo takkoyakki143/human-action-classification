@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_3f3c8453e8d0d7809d1f",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_02a7c4adc0bfb82d006b1100a8eefc87d0a4360d9dd19674a3",
+  "called_at": "2026-12-03T14:39:54",
+  "input_tokens": 504,
+  "output_tokens": 122,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "partially_enclosed",
+    "background_description": "회색 포장도로 양옆에 금속 펜스와 관중들이 있으며, 뒤쪽으로 건물 외벽이 보입니다."
+  }
+}

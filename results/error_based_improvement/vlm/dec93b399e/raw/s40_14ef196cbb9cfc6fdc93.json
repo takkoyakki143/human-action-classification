@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_14ef196cbb9cfc6fdc93",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_080a6f9f70ecdd35006b110086b2b887d0803cf8a4f990a247",
+  "called_at": "2026-12-03T14:39:20",
+  "input_tokens": 480,
+  "output_tokens": 144,
+  "output": {
+    "ground_surface": "grass",
+    "openness": "open",
+    "background_description": "풀과 흙이 섞인 지면 뒤로 갈색 벽과 환기구가 있는 건물 일부가 보입니다."
+  }
+}

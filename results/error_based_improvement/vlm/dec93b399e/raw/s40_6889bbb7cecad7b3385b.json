@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_6889bbb7cecad7b3385b",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0f2e0954284f5f60006b1100c31f8087d0af8dcace1fd9ae02",
+  "called_at": "2026-12-03T14:40:20",
+  "input_tokens": 526,
+  "output_tokens": 125,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "open",
+    "background_description": "콘크리트 보도가 보이며, 철제 울타리 너머로 식물과 도심 건물들이 보인다."
+  }
+}

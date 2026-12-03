@@ -1,0 +1,73 @@
+﻿experiment_id,seed,class_name,recall
+IMP-CROP01,42,Climbing,1.0
+IMP-CROP01,42,Jumping,0.9
+IMP-CROP01,42,Riding Bike,1.0
+IMP-CROP01,42,Riding Horse,1.0
+IMP-CROP01,42,Rowing Boat,1.0
+IMP-CROP01,42,Running,0.8
+IMP-CROP01,42,Shooting Arrow,1.0
+IMP-CROP01,42,Throwing Frisbee,0.8
+IMP-CROP01,123,Climbing,1.0
+IMP-CROP01,123,Jumping,0.95
+IMP-CROP01,123,Riding Bike,0.95
+IMP-CROP01,123,Riding Horse,1.0
+IMP-CROP01,123,Rowing Boat,1.0
+IMP-CROP01,123,Running,0.75
+IMP-CROP01,123,Shooting Arrow,1.0
+IMP-CROP01,123,Throwing Frisbee,0.8
+IMP-CROP01,2026,Climbing,1.0
+IMP-CROP01,2026,Jumping,0.95
+IMP-CROP01,2026,Riding Bike,0.95
+IMP-CROP01,2026,Riding Horse,1.0
+IMP-CROP01,2026,Rowing Boat,1.0
+IMP-CROP01,2026,Running,0.85
+IMP-CROP01,2026,Shooting Arrow,1.0
+IMP-CROP01,2026,Throwing Frisbee,0.8
+IMP-CROP02,42,Climbing,1.0
+IMP-CROP02,42,Jumping,0.9
+IMP-CROP02,42,Riding Bike,1.0
+IMP-CROP02,42,Riding Horse,1.0
+IMP-CROP02,42,Rowing Boat,1.0
+IMP-CROP02,42,Running,0.75
+IMP-CROP02,42,Shooting Arrow,0.95
+IMP-CROP02,42,Throwing Frisbee,0.8
+IMP-CROP02,123,Climbing,0.95
+IMP-CROP02,123,Jumping,0.95
+IMP-CROP02,123,Riding Bike,1.0
+IMP-CROP02,123,Riding Horse,1.0
+IMP-CROP02,123,Rowing Boat,1.0
+IMP-CROP02,123,Running,0.75
+IMP-CROP02,123,Shooting Arrow,1.0
+IMP-CROP02,123,Throwing Frisbee,0.8
+IMP-CROP02,2026,Climbing,1.0
+IMP-CROP02,2026,Jumping,1.0
+IMP-CROP02,2026,Riding Bike,1.0
+IMP-CROP02,2026,Riding Horse,1.0
+IMP-CROP02,2026,Rowing Boat,1.0
+IMP-CROP02,2026,Running,0.8
+IMP-CROP02,2026,Shooting Arrow,1.0
+IMP-CROP02,2026,Throwing Frisbee,0.8
+PFT-02,42,Climbing,1.0
+PFT-02,42,Jumping,0.95
+PFT-02,42,Riding Bike,1.0
+PFT-02,42,Riding Horse,1.0
+PFT-02,42,Rowing Boat,1.0
+PFT-02,42,Running,0.7
+PFT-02,42,Shooting Arrow,0.9
+PFT-02,42,Throwing Frisbee,0.8
+PFT-02,123,Climbing,1.0
+PFT-02,123,Jumping,1.0
+PFT-02,123,Riding Bike,0.95
+PFT-02,123,Riding Horse,1.0
+PFT-02,123,Rowing Boat,1.0
+PFT-02,123,Running,0.7
+PFT-02,123,Shooting Arrow,0.95
+PFT-02,123,Throwing Frisbee,0.8
+PFT-02,2026,Climbing,1.0
+PFT-02,2026,Jumping,0.95
+PFT-02,2026,Riding Bike,0.95
+PFT-02,2026,Riding Horse,1.0
+PFT-02,2026,Rowing Boat,1.0
+PFT-02,2026,Running,0.65
+PFT-02,2026,Shooting Arrow,1.0
+PFT-02,2026,Throwing Frisbee,0.85

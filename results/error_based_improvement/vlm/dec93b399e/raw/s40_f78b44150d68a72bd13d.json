@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_f78b44150d68a72bd13d",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0218826ad0b6be12006b110127fe8487d08878c4c0bf1ef3b3",
+  "called_at": "2026-12-03T14:42:01",
+  "input_tokens": 784,
+  "output_tokens": 81,
+  "output": {
+    "ground_surface": "grass",
+    "openness": "open",
+    "background_description": "푸른 하늘 아래 풀이 자란 완만한 경사지가 보인다."
+  }
+}

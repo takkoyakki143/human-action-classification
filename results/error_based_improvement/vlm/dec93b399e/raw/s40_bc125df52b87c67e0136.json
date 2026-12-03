@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_bc125df52b87c67e0136",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_025bea9dae3f1410006b1100fdf99487d0a326bc04e915300c",
+  "called_at": "2026-12-03T14:41:20",
+  "input_tokens": 573,
+  "output_tokens": 193,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "partially_enclosed",
+    "background_description": "인물 아래에는 밝은 회색 콘크리트 포장면이 있고, 뒤쪽에는 넓은 붉은 벽돌 벽이 보입니다."
+  }
+}

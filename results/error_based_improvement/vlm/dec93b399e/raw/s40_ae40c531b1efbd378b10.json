@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_ae40c531b1efbd378b10",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0cd5252ad36f4a89006b1100f125c887d0842a33050639cc14",
+  "called_at": "2026-12-03T14:41:06",
+  "input_tokens": 620,
+  "output_tokens": 79,
+  "output": {
+    "ground_surface": "grass",
+    "openness": "partially_enclosed",
+    "background_description": "잔디밭 주변에 나무 울타리와 관목, 나무가 보인다."
+  }
+}

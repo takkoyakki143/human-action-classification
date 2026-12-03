@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_22ed234cffaa0879d3c8",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0ccc954f5f936272006b11009613b487d080f846e30e048582",
+  "called_at": "2026-12-03T14:39:36",
+  "input_tokens": 939,
+  "output_tokens": 124,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "partially_enclosed",
+    "background_description": "낙엽이 흩어진 포장 보행로 옆으로 콘크리트 턱과 세로 막대 울타리가 이어지고 한쪽에 나뭇가지가 보입니다."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_818a8f4b0fc1baad1cbb",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0f82fcb9fe53905f006b1100d77a2087d0839b61ed4914f01b",
+  "called_at": "2026-12-03T14:40:41",
+  "input_tokens": 504,
+  "output_tokens": 147,
+  "output": {
+    "ground_surface": "grass",
+    "openness": "open",
+    "background_description": "잔디밭이 펼쳐져 있고 뒤쪽에는 보도와 금속 울타리, 건물이 보인다."
+  }
+}

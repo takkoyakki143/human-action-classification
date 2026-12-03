@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_7efa6b8e74daf839cf70",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_040ee76c005d63ba006b1100d5273c87d081f0c5141b591880",
+  "called_at": "2026-12-03T14:40:39",
+  "input_tokens": 424,
+  "output_tokens": 141,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "open",
+    "background_description": "전경에는 포장된 산책로가 있고, 뒤로 모래사장과 바다 및 탁 트인 하늘이 보입니다."
+  }
+}

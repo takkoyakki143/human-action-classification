@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_5d41c530d36738849280",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_089c87a1b5955aa9006b1100bd7a1487d08b9505894063f5ce",
+  "called_at": "2026-12-03T14:40:15",
+  "input_tokens": 504,
+  "output_tokens": 97,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "open",
+    "background_description": "넓고 평평한 포장 지면이 펼쳐져 있으며 가장자리에 나무와 풀이 우거져 있다."
+  }
+}

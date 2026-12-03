@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_966d361c2aacbf36caf1",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0e1746ad5089f78a006b1100e3b68c87d0a6476a63fccea1c9",
+  "called_at": "2026-12-03T14:40:53",
+  "input_tokens": 504,
+  "output_tokens": 110,
+  "output": {
+    "ground_surface": "rock_or_wall",
+    "openness": "open",
+    "background_description": "인물 아래에는 붉은 바위 지형이 펼쳐져 있고 주변은 구름이 낀 푸른 하늘로 트여 있습니다."
+  }
+}

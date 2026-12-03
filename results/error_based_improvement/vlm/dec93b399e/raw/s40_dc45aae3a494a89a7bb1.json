@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_dc45aae3a494a89a7bb1",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0203a6539ff960ee006b1101147e2887d0b65beb713f766513",
+  "called_at": "2026-12-03T14:41:42",
+  "input_tokens": 480,
+  "output_tokens": 153,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "partially_enclosed",
+    "background_description": "인물 아래에는 어두운 포장 지면이 있고, 뒤편에는 잔디와 철망 울타리 및 건물이 보입니다."
+  }
+}

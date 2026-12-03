@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_7fe02d51e206f3f2ed41",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_04730fd6a1f3d96a006b1100d5ff2c87d08525f97a354cefa6",
+  "called_at": "2026-12-03T14:40:39",
+  "input_tokens": 408,
+  "output_tokens": 109,
+  "output": {
+    "ground_surface": "grass",
+    "openness": "open",
+    "background_description": "잔디와 풀이 덮인 넓은 지면 주변에 나무들이 있고, 위로 하늘이 트여 있다."
+  }
+}

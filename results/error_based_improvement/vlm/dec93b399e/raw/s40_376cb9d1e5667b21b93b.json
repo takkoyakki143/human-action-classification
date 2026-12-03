@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_376cb9d1e5667b21b93b",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0d63329a346025e3006b1100a51f1087d0825c40cac7222ed3",
+  "called_at": "2026-12-03T14:39:51",
+  "input_tokens": 399,
+  "output_tokens": 147,
+  "output": {
+    "ground_surface": "indoor_floor",
+    "openness": "partially_enclosed",
+    "background_description": "회색 타일 바닥 주변에 분홍색 난간과 꽃이 핀 관목이 있으며, 뒤로 건물 외벽이 보입니다."
+  }
+}

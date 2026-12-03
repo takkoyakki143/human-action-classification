@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_1ae8779ddc46f09fc83e",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0ed4377a994d7677006b11008bce2887d0856d17ca9de7cdb8",
+  "called_at": "2026-12-03T14:39:25",
+  "input_tokens": 573,
+  "output_tokens": 105,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "open",
+    "background_description": "포장된 도로 주변에 관중과 울타리, 나무가 있고 위로는 탁 트인 하늘이 보입니다."
+  }
+}

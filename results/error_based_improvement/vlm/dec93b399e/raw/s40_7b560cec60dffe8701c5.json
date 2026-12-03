@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_7b560cec60dffe8701c5",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_08442b19e5f79af2006b1100cf304887d09378356acc6c4d28",
+  "called_at": "2026-12-03T14:40:33",
+  "input_tokens": 391,
+  "output_tokens": 147,
+  "output": {
+    "ground_surface": "grass",
+    "openness": "open",
+    "background_description": "잔디가 깔린 야외 공간이며 주변에 나무와 울타리, 건물이 보입니다."
+  }
+}

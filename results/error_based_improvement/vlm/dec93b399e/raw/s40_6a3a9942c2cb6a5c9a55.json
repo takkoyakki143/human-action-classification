@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_6a3a9942c2cb6a5c9a55",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0f91fe4dd13e06ab006b1100c44a6c87d0881d9cd02e16b1f7",
+  "called_at": "2026-12-03T14:40:22",
+  "input_tokens": 573,
+  "output_tokens": 146,
+  "output": {
+    "ground_surface": "dirt_or_sand",
+    "openness": "open",
+    "background_description": "앞쪽은 흙이 드러난 잔디밭이고 뒤로 넓은 초지와 흐릿한 경계 시설이 보입니다."
+  }
+}

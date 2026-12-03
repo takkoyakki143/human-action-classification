@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_964dc192b94aa25afd5e",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0859bb60761cd00e006b1100e2be1887d0a77e96cffb2f2db2",
+  "called_at": "2026-12-03T14:40:53",
+  "input_tokens": 985,
+  "output_tokens": 104,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "open",
+    "background_description": "포장된 길 주변에 잔디와 물가가 있고, 뒤로 나무와 탁 트인 하늘이 보입니다."
+  }
+}

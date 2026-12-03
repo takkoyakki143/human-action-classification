@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_d1d1175e26edf4a368a2",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_054c046853ee5ec7006b11010bd5c487d08ce18f9112b28421",
+  "called_at": "2026-12-03T14:41:33",
+  "input_tokens": 480,
+  "output_tokens": 111,
+  "output": {
+    "ground_surface": "not_visible",
+    "openness": "open",
+    "background_description": "지면은 보이지 않으며 주변에는 구름 낀 하늘이 넓게 펼쳐져 있다."
+  }
+}

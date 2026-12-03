@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_a43cc5d6f5d6bf8f4098",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_08188b3f5c2d704b006b1100ec501887d0bf61cb59ec60d03f",
+  "called_at": "2026-12-03T14:41:02",
+  "input_tokens": 504,
+  "output_tokens": 152,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "partially_enclosed",
+    "background_description": "포장된 도로 주변에 석조 건물과 사람들이 보입니다."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_2705d0de5f1464ecbabb",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_015d0af760529a13006b110098b48087d0b915450ea0a49ce9",
+  "called_at": "2026-12-03T14:39:40",
+  "input_tokens": 542,
+  "output_tokens": 138,
+  "output": {
+    "ground_surface": "grass",
+    "openness": "open",
+    "background_description": "인물 아래에는 잔디밭이 있고 주변에 관목과 나무, 건물 및 주차된 자동차가 보입니다."
+  }
+}

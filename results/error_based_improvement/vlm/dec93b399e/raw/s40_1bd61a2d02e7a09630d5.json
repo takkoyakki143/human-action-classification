@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_1bd61a2d02e7a09630d5",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_08d886043919237b006b11008dbbfc87d09635120bc51c7355",
+  "called_at": "2026-12-03T14:39:27",
+  "input_tokens": 504,
+  "output_tokens": 93,
+  "output": {
+    "ground_surface": "grass",
+    "openness": "open",
+    "background_description": "잔디밭이 넓게 펼쳐져 있고 주변에 축구 골대와 나무, 멀리 눈 덮인 산이 보입니다."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_8343780e88cfc385326c",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_06ac7cdf5ed4e7fe006b1100d9e50087d09d85c1131b7f5093",
+  "called_at": "2026-12-03T14:40:44",
+  "input_tokens": 504,
+  "output_tokens": 125,
+  "output": {
+    "ground_surface": "dirt_or_sand",
+    "openness": "open",
+    "background_description": "흙과 모래가 섞인 넓은 길이 이어지고 양옆으로 나무와 관목이 우거져 있다."
+  }
+}

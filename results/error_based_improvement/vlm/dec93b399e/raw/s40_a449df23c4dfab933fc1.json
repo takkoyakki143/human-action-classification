@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_a449df23c4dfab933fc1",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_05036bc2b4c5e021006b1100ecbe2487d0ae0e1412663a14fc",
+  "called_at": "2026-12-03T14:41:02",
+  "input_tokens": 504,
+  "output_tokens": 116,
+  "output": {
+    "ground_surface": "dirt_or_sand",
+    "openness": "partially_enclosed",
+    "background_description": "마른 흙과 낙엽이 깔린 숲 가장자리의 빈터이며, 주변은 나무와 관목으로 둘러싸여 있다."
+  }
+}

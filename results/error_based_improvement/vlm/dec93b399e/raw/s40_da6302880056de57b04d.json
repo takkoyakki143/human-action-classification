@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_da6302880056de57b04d",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_08737d5f19739446006b110110a4bc87d09b0ca26f6118d5e0",
+  "called_at": "2026-12-03T14:41:38",
+  "input_tokens": 504,
+  "output_tokens": 114,
+  "output": {
+    "ground_surface": "grass",
+    "openness": "open",
+    "background_description": "앞쪽에는 풀이 난 지면이 있고, 뒤로 물과 낮은 언덕, 하늘이 탁 트여 보입니다."
+  }
+}

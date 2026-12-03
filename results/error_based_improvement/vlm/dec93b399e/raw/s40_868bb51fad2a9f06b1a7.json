@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_868bb51fad2a9f06b1a7",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0d8864b0a40e479a006b1100da5b9487d08a3eaecd1309f2c6",
+  "called_at": "2026-12-03T14:40:44",
+  "input_tokens": 620,
+  "output_tokens": 111,
+  "output": {
+    "ground_surface": "dirt_or_sand",
+    "openness": "open",
+    "background_description": "넓은 흙과 모래가 드러난 지면이 펼쳐져 있고, 뒤쪽에는 바위가 있는 지형이 보입니다."
+  }
+}

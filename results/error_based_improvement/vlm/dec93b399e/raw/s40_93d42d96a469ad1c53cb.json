@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_93d42d96a469ad1c53cb",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_044650154a1a6ad7006b1100e19ee887d0b27a3ebb503f7c73",
+  "called_at": "2026-12-03T14:40:51",
+  "input_tokens": 480,
+  "output_tokens": 152,
+  "output": {
+    "ground_surface": "grass",
+    "openness": "open",
+    "background_description": "잔디밭이 펼쳐진 야외 공간이며, 주변에 나무와 벤치가 있고 멀리 숲과 물가가 보인다."
+  }
+}

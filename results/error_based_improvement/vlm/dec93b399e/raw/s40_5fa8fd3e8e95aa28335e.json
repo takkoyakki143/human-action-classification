@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_5fa8fd3e8e95aa28335e",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_04ab24ca28f3839b006b1100bed09487d0a88e0e3047791320",
+  "called_at": "2026-12-03T14:40:16",
+  "input_tokens": 504,
+  "output_tokens": 136,
+  "output": {
+    "ground_surface": "other",
+    "openness": "open",
+    "background_description": "나무 판재가 깔린 산책로가 물가의 난간을 따라 이어져 있으며 주변은 탁 트여 있다."
+  }
+}

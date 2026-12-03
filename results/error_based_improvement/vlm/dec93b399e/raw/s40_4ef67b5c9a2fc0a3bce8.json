@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_4ef67b5c9a2fc0a3bce8",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0841c4833c90ebd7006b1100b20e5087d0afb3181b74482c62",
+  "called_at": "2026-12-03T14:40:03",
+  "input_tokens": 480,
+  "output_tokens": 132,
+  "output": {
+    "ground_surface": "indoor_floor",
+    "openness": "enclosed",
+    "background_description": "검은색과 흰색 타일 바닥이 깔린 실내이며, 진열장과 카운터, 조명과 메뉴판이 있는 카페 공간이 보입니다."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_e7d3828f6153de1bc2f0",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_037bbdfcef383f3a006b11011a650c87d0a3d9380f564a3d3f",
+  "called_at": "2026-12-03T14:41:48",
+  "input_tokens": 504,
+  "output_tokens": 132,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "open",
+    "background_description": "아스팔트 도로와 양옆의 보도가 보이며, 주변에는 나무와 울타리, 낮은 건물들이 있고 위로는 구름 낀 하늘이 펼쳐져 있습니다."
+  }
+}

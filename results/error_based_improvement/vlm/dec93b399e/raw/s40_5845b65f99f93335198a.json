@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_5845b65f99f93335198a",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_067b1c0fb3890454006b1100ba09d887d0a821ef3671c25b6b",
+  "called_at": "2026-12-03T14:40:11",
+  "input_tokens": 480,
+  "output_tokens": 121,
+  "output": {
+    "ground_surface": "grass",
+    "openness": "open",
+    "background_description": "잔디밭 뒤로 철망 울타리와 마른 관목이 보이는 야외 공간입니다."
+  }
+}

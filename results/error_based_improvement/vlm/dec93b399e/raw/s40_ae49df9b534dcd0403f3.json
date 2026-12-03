@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_ae49df9b534dcd0403f3",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_03a8b07dd3419ce7006b1100f257ec87d09adc9d304253eafe",
+  "called_at": "2026-12-03T14:41:08",
+  "input_tokens": 504,
+  "output_tokens": 138,
+  "output": {
+    "ground_surface": "other",
+    "openness": "open",
+    "background_description": "인물 아래에는 검은색 트램펄린이 있고, 뒤로 풀밭과 나무가 늘어서 있으며 주변은 탁 트여 있다."
+  }
+}

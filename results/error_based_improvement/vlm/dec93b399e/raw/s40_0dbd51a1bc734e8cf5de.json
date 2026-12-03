@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_0dbd51a1bc734e8cf5de",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0b5f7a7c87226627006b1100817ad487d0af7184b18964ad44",
+  "called_at": "2026-12-03T14:39:16",
+  "input_tokens": 492,
+  "output_tokens": 325,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "partially_enclosed",
+    "background_description": "벽돌 벽 앞에 콘크리트 바닥과 낮은 단차가 보이며, 주변 공간은 벽으로 일부 막혀 있습니다."
+  }
+}

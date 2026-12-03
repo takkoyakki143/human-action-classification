@@ -1,0 +1,4 @@
+﻿true_class,dirt_or_sand,grass,indoor_floor,not_visible,other,rock_or_wall,snow_or_ice,track_or_road,water
+Jumping,0.2,0.2875,0.05,0.05,0.0875,0.0625,0.0125,0.2,0.05
+Running,0.2,0.0875,0.0,0.0,0.025,0.0,0.025,0.6625,0.0
+Throwing Frisbee,0.1375,0.7625,0.0,0.0,0.0,0.0,0.0,0.0875,0.0125

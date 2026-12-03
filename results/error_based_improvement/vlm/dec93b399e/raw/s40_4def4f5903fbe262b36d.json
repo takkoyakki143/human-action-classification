@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_4def4f5903fbe262b36d",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_02577e481a78b043006b1100b0706487d08944b0f5133d5e89",
+  "called_at": "2026-12-03T14:40:02",
+  "input_tokens": 504,
+  "output_tokens": 103,
+  "output": {
+    "ground_surface": "grass",
+    "openness": "open",
+    "background_description": "인물 아래에는 풀이 난 지면이 있고, 뒤로는 큰 바위와 멀리 건물들이 보이는 탁 트인 야외 공간이다."
+  }
+}

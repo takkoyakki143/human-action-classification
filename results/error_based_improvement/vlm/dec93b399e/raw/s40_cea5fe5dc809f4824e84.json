@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_cea5fe5dc809f4824e84",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0475dcf1654c93ae006b110108b4bc87d09a0746782ef3d732",
+  "called_at": "2026-12-03T14:41:30",
+  "input_tokens": 399,
+  "output_tokens": 114,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "open",
+    "background_description": "자갈이 깔린 길 주변으로 풀이 우거진 야외 공간이 펼쳐져 있다."
+  }
+}

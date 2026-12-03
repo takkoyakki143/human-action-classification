@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_7b789dbe82c80ece49c5",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_058e26b8b71577e6006b1100cf70f487d0bfadc390d9750b58",
+  "called_at": "2026-12-03T14:40:32",
+  "input_tokens": 765,
+  "output_tokens": 92,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "open",
+    "background_description": "넓은 포장 보행로가 이어지고 가장자리에 잔디와 나무가 있는 야외 공간입니다."
+  }
+}

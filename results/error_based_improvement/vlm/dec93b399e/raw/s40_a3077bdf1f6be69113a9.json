@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_a3077bdf1f6be69113a9",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_05b7a5dffcfa7a36006b1100ea8de887d09127b85bf50ea482",
+  "called_at": "2026-12-03T14:41:00",
+  "input_tokens": 480,
+  "output_tokens": 107,
+  "output": {
+    "ground_surface": "dirt_or_sand",
+    "openness": "open",
+    "background_description": "모래사장과 파도가 보이는 탁 트인 해변이다."
+  }
+}

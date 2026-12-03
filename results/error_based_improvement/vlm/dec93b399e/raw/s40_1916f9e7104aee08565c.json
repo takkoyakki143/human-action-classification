@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_1916f9e7104aee08565c",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_022fff6e7375e54e006b1100892ae087d0ad4bd1b6c04f5c7d",
+  "called_at": "2026-12-03T14:39:22",
+  "input_tokens": 480,
+  "output_tokens": 107,
+  "output": {
+    "ground_surface": "dirt_or_sand",
+    "openness": "open",
+    "background_description": "모래사장이 넓게 펼쳐져 있고 파도가 치는 바다와 안개 낀 먼 해안선이 보인다."
+  }
+}

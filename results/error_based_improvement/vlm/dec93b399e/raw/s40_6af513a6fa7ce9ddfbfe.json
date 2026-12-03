@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_6af513a6fa7ce9ddfbfe",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_04714ac31d9ee00d006b1100c6446487d0bc8d80e4361d7501",
+  "called_at": "2026-12-03T14:40:24",
+  "input_tokens": 939,
+  "output_tokens": 143,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "open",
+    "background_description": "콘크리트 계단과 포장된 보도가 있고, 주변에는 잔디와 나무 및 낮은 석축이 보입니다."
+  }
+}

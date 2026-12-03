@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_a565c52882cdcae722ab",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0322257e64ca9494006b1100ee11a087d0a8f1a45beacc4c5d",
+  "called_at": "2026-12-03T14:41:03",
+  "input_tokens": 504,
+  "output_tokens": 120,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "open",
+    "background_description": "포장된 보행자 다리 바닥 양쪽에 금속 난간이 있고 주변에는 나무와 탁 트인 하늘이 보입니다."
+  }
+}

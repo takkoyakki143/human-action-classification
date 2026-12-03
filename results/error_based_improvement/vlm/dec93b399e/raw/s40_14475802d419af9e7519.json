@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_14475802d419af9e7519",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_083fcd67f414707d006b11008665fc87d0aa5547fc5a63a996",
+  "called_at": "2026-12-03T14:39:20",
+  "input_tokens": 504,
+  "output_tokens": 96,
+  "output": {
+    "ground_surface": "dirt_or_sand",
+    "openness": "open",
+    "background_description": "넓은 모래사장이 바다와 맞닿아 있고, 주변으로 탁 트인 수평선과 하늘이 보입니다."
+  }
+}

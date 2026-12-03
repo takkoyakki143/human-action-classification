@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_f214c91bcd73eb98db36",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_05ea8d8a6a66c1d4006b110123220c87d08d477d5546101570",
+  "called_at": "2026-12-03T14:41:57",
+  "input_tokens": 516,
+  "output_tokens": 115,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "open",
+    "background_description": "인물 뒤로 야외 육상 트랙과 낮은 관중석이 보이고, 주변은 탁 트여 있으며 위쪽에는 맑은 하늘이 펼쳐져 있다."
+  }
+}

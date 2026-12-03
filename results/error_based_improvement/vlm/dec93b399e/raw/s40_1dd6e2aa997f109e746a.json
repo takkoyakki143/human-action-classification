@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_1dd6e2aa997f109e746a",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_078c3dae3a2e1781006b11008fafb087d0bf7862b28ecb15da",
+  "called_at": "2026-12-03T14:39:31",
+  "input_tokens": 504,
+  "output_tokens": 141,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "open",
+    "background_description": "회색 포장도로에 노란 차선이 이어지고, 양옆으로 나무와 사람들이 보이는 야외 공간이다."
+  }
+}

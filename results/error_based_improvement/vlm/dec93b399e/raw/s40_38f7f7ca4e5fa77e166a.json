@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_38f7f7ca4e5fa77e166a",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_06a0bee9177b3860006b1100a5dbbc87d0ba93ff2b5c9bc5cb",
+  "called_at": "2026-12-03T14:39:52",
+  "input_tokens": 573,
+  "output_tokens": 224,
+  "output": {
+    "ground_surface": "dirt_or_sand",
+    "openness": "open",
+    "background_description": "모래 해변이 잔잔한 호숫물과 맞닿아 있고, 멀리 산과 흐린 하늘이 펼쳐져 있다."
+  }
+}

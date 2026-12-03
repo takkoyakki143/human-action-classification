@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_f19bbfc4498a1929c0a3",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_04da971b140a4225006b110123159887d08f6fc7eab60a5966",
+  "called_at": "2026-12-03T14:41:56",
+  "input_tokens": 492,
+  "output_tokens": 95,
+  "output": {
+    "ground_surface": "dirt_or_sand",
+    "openness": "open",
+    "background_description": "넓은 모래사장이 펼쳐져 있고, 바다와 해변의 배구 네트가 보입니다."
+  }
+}

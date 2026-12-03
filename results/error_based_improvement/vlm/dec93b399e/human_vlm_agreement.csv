@@ -1,0 +1,5 @@
+﻿item,n,agree,agreement_rate
+ground_surface,30,25,0.8333333333333334
+openness,30,25,0.8333333333333334
+road_or_track,30,28,0.9333333333333333
+open_grass,30,28,0.9333333333333333

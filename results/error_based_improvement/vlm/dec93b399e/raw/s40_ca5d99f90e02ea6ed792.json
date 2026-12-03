@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_ca5d99f90e02ea6ed792",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0838766ab0c0032a006b1101052c3487d09e8b8f97420f5eba",
+  "called_at": "2026-12-03T14:41:26",
+  "input_tokens": 492,
+  "output_tokens": 91,
+  "output": {
+    "ground_surface": "grass",
+    "openness": "open",
+    "background_description": "인물 뒤로 잔디밭이 펼쳐져 있고 멀리 나무가 보이는 야외 공간입니다."
+  }
+}

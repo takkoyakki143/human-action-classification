@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_c2ac55df9e50d07f87d6",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_08cc7c878274efe6006b110102154487d08843659505352918",
+  "called_at": "2026-12-03T14:41:24",
+  "input_tokens": 492,
+  "output_tokens": 116,
+  "output": {
+    "ground_surface": "grass",
+    "openness": "open",
+    "background_description": "잔디가 깔린 넓은 마당 주변에 나무와 낮은 건물이 보입니다."
+  }
+}

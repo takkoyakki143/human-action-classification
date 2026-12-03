@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_31ec1a4003ab87a143a3",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_02b9e6a5a5df63e7006b1100a1325487d09e8ad2f917498d86",
+  "called_at": "2026-12-03T14:39:47",
+  "input_tokens": 480,
+  "output_tokens": 146,
+  "output": {
+    "ground_surface": "indoor_floor",
+    "openness": "enclosed",
+    "background_description": "실내의 카펫 바닥 주변에 텔레비전과 탁자, 가구가 놓여 있고 벽으로 둘러싸여 있습니다."
+  }
+}

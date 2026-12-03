@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_af3315ca8c3399ed803e",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0dc18511df661eb8006b1100f4c72487d081ba41a4b3e6c068",
+  "called_at": "2026-12-03T14:41:10",
+  "input_tokens": 573,
+  "output_tokens": 92,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "open",
+    "background_description": "아스팔트 도로와 흰색 차선이 보이며, 주변에는 차량과 바위로 된 옹벽이 있습니다."
+  }
+}

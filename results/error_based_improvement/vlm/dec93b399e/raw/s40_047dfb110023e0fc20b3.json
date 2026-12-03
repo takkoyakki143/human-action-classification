@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_047dfb110023e0fc20b3",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_09ea23750affef8d006b11007c843087d0b1116b40f903cada",
+  "called_at": "2026-12-03T14:39:10",
+  "input_tokens": 408,
+  "output_tokens": 130,
+  "output": {
+    "ground_surface": "dirt_or_sand",
+    "openness": "open",
+    "background_description": "흙길 양옆으로 나무와 덤불이 우거진 숲이 펼쳐져 있다."
+  }
+}

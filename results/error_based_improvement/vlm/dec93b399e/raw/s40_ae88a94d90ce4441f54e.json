@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_ae88a94d90ce4441f54e",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0f5438badbe471f4006b1100f3307887d0bdeda3ddbd6ad0ae",
+  "called_at": "2026-12-03T14:41:09",
+  "input_tokens": 985,
+  "output_tokens": 145,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "partially_enclosed",
+    "background_description": "인물 아래에는 콘크리트 보도와 붉은색 연석이 있고, 주변은 건물의 흰 벽과 회색 기둥으로 둘러싸여 있습니다."
+  }
+}

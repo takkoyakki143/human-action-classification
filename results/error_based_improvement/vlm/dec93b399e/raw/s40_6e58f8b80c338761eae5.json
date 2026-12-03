@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_6e58f8b80c338761eae5",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0635f444cf7bedd7006b1100c7ab3887d095cdcae676a8c492",
+  "called_at": "2026-12-03T14:40:25",
+  "input_tokens": 729,
+  "output_tokens": 115,
+  "output": {
+    "ground_surface": "grass",
+    "openness": "open",
+    "background_description": "풀과 흙이 섞인 야외 지면에 나무와 풀이 드문드문 있고, 주변으로 탁 트인 풍경이 보입니다."
+  }
+}

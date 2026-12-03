@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_51a8721d9a9099e89573",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_037e7ef9f3927f29006b1100b4674c87d0b252db4c481fd22a",
+  "called_at": "2026-12-03T14:40:06",
+  "input_tokens": 480,
+  "output_tokens": 147,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "open",
+    "background_description": "포장된 도로가 있고, 뒤로 식물과 나무가 놓인 정원 및 목조 주택이 보입니다."
+  }
+}

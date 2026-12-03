@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_1e4039f6abbd0271b51c",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0a4e2f7515ba9732006b11009067c087d095aeb793c9859826",
+  "called_at": "2026-12-03T14:39:30",
+  "input_tokens": 480,
+  "output_tokens": 143,
+  "output": {
+    "ground_surface": "dirt_or_sand",
+    "openness": "open",
+    "background_description": "흙과 작은 돌이 섞인 산길 주변에 큰 바위와 나무, 관목이 보입니다."
+  }
+}

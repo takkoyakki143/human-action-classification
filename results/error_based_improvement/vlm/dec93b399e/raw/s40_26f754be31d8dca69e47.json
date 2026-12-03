@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_26f754be31d8dca69e47",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0f533cdef788c592006b1100986d1087d0bdf2f9c01ba06a66",
+  "called_at": "2026-12-03T14:39:38",
+  "input_tokens": 516,
+  "output_tokens": 150,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "open",
+    "background_description": "포장된 도로 주변에 관중과 안전 펜스가 있고 뒤편에 건물 구조물이 보입니다."
+  }
+}

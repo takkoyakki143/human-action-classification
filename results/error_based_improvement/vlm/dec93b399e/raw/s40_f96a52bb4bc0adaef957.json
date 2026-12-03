@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_f96a52bb4bc0adaef957",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0092b4b66a2ef27c006b11012bac9087d0bc86d5a2ed219502",
+  "called_at": "2026-12-03T14:42:05",
+  "input_tokens": 480,
+  "output_tokens": 158,
+  "output": {
+    "ground_surface": "dirt_or_sand",
+    "openness": "open",
+    "background_description": "인물 아래에는 흙길과 잔디가 맞닿아 있고, 주변으로 나무와 풀이 있는 탁 트인 야외 공간이 보입니다."
+  }
+}

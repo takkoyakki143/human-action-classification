@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_40d415fe924246408016",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0aacb89f36138312006b1100aa5ca487d08f0a88bc4ef9d6fa",
+  "called_at": "2026-12-03T14:39:56",
+  "input_tokens": 504,
+  "output_tokens": 118,
+  "output": {
+    "ground_surface": "grass",
+    "openness": "open",
+    "background_description": "넓은 잔디밭 주변에 야자수와 여러 나무가 있고, 뒤편으로 도로와 주차된 차량이 보이며 하늘이 트여 있습니다."
+  }
+}

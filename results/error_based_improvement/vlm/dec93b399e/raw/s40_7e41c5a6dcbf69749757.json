@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_7e41c5a6dcbf69749757",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_03d811e3bc420b30006b1100d39ab487d0b735e7addc42d589",
+  "called_at": "2026-12-03T14:40:37",
+  "input_tokens": 424,
+  "output_tokens": 138,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "partially_enclosed",
+    "background_description": "콘크리트 포장 바닥 주변에 낮은 담장과 흰색 울타리, 관목과 나무가 보입니다."
+  }
+}

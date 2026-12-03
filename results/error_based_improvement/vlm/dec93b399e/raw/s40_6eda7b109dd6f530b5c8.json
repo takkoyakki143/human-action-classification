@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_6eda7b109dd6f530b5c8",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0c980cca6a94efb6006b1100c8e36c87d0afbca44c7cbe9a2d",
+  "called_at": "2026-12-03T14:40:26",
+  "input_tokens": 939,
+  "output_tokens": 88,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "open",
+    "background_description": "회색 포장도로가 펼쳐져 있고 주변에는 풀이 듬성한 낮은 언덕이 보인다."
+  }
+}

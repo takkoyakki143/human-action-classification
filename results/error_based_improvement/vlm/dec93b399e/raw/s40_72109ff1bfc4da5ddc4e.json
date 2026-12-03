@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_72109ff1bfc4da5ddc4e",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0bcfb0c33c95139c006b1100caeeac87d0b9527f9c706a853a",
+  "called_at": "2026-12-03T14:40:28",
+  "input_tokens": 558,
+  "output_tokens": 110,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "open",
+    "background_description": "회색 아스팔트 도로와 노란 차선이 보이며, 가장자리에는 보도와 보행자, 나무와 관목이 있다."
+  }
+}

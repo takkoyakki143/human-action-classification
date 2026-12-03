@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_e2709cc33291158aec9b",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_05b32317a62a3c02006b11011811b487d0b73bd2a0e7183590",
+  "called_at": "2026-12-03T14:41:46",
+  "input_tokens": 504,
+  "output_tokens": 145,
+  "output": {
+    "ground_surface": "other",
+    "openness": "partially_enclosed",
+    "background_description": "검은색 트램펄린 매트가 지면을 이루며, 주변에는 안전망과 나무 및 작은 야외 구조물이 보입니다."
+  }
+}

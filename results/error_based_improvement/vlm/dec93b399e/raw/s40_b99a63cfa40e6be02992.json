@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_b99a63cfa40e6be02992",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0b86b5f7015494f8006b1100fdadac87d0b358dd85b9a37b58",
+  "called_at": "2026-12-03T14:41:19",
+  "input_tokens": 573,
+  "output_tokens": 97,
+  "output": {
+    "ground_surface": "grass",
+    "openness": "open",
+    "background_description": "잔디밭이 펼쳐져 있고 주변에 나무와 낮은 철망이 있으며 위로 하늘이 트여 있다."
+  }
+}

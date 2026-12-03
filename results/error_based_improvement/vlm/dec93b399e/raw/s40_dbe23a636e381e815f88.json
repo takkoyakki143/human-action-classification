@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_dbe23a636e381e815f88",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0b97713ff3452741006b110114172c87d091634d19d9e107ea",
+  "called_at": "2026-12-03T14:41:41",
+  "input_tokens": 916,
+  "output_tokens": 109,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "open",
+    "background_description": "인물 주변에는 포장된 보행로와 잔디밭이 펼쳐져 있고, 나무와 도로가 보이는 탁 트인 공원 환경이다."
+  }
+}

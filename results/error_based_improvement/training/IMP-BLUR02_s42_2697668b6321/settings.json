@@ -1,0 +1,96 @@
+{
+  "experiment": {
+    "experiment_id": "IMP-BLUR02",
+    "strategy": "partial_fine_tuning",
+    "preprocessing_id": 24,
+    "model": "resnet18",
+    "weights": "IMAGENET1K_V1",
+    "trainable_layers": [
+      "layer3",
+      "layer4",
+      "fc"
+    ],
+    "optimizer": "Adam",
+    "lr": 0.001,
+    "backbone_lr": 0.0001,
+    "weight_decay": 0.0,
+    "momentum": null,
+    "scheduler": null,
+    "batch_size": 32,
+    "epochs": 30,
+    "bn_policy": "freeze_non_trainable_bn",
+    "base_experiment": "PFT-02",
+    "seed": 42,
+    "blur_mode": "full",
+    "blur_p": 0.5
+  },
+  "preprocessing": {
+    "id": 24,
+    "name": "320_flip_color",
+    "size": 320,
+    "resize": "pad",
+    "aug": [
+      "flip",
+      "color"
+    ]
+  },
+  "blur_config": {
+    "score_threshold": 0.5,
+    "box_margin": 0.1,
+    "sigma_ratio": 0.02,
+    "feather_ratio": 0.01,
+    "p": 0.5
+  },
+  "detection": {
+    "model": "maskrcnn_resnet50_fpn_v2",
+    "weights": "MaskRCNN_ResNet50_FPN_V2_Weights.COCO_V1",
+    "keep_labels": [
+      "person",
+      "bicycle",
+      "horse",
+      "boat",
+      "frisbee"
+    ],
+    "save_score_min": 0.3,
+    "file_hash": "7bd1082a39a8"
+  },
+  "criterion": "CrossEntropyLoss",
+  "normalization": {
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "padding_color": [
+      124,
+      116,
+      104
+    ]
+  },
+  "environment": {
+    "device": "cuda",
+    "gpu_name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "torch_version": "2.10.0+cu128",
+    "cuda_version": "12.8",
+    "cudnn_deterministic": false,
+    "cudnn_benchmark": false
+  },
+  "function_sources": {
+    "make_keep_mask": "def make_keep_mask(size, boxes, margin):\n    # 남길 영역(사람·도구 bbox + 여백) = 255, 나머지 = 0\n    w, h = size\n    mask = Image.new(\"L\", (w, h), 0)\n    draw = ImageDraw.Draw(mask)\n\n    for x1, y1, x2, y2 in boxes:\n        dx, dy = (x2 - x1) * margin, (y2 - y1) * margin\n        draw.rectangle(\n            [max(0, x1 - dx), max(0, y1 - dy), min(w, x2 + dx), min(h, y2 + dy)],\n            fill=255\n        )\n\n    return mask\n",
+    "apply_blur": "def apply_blur(image, boxes, mode, cfg):\n\n    long_side = max(image.size)\n    blurred = image.filter(ImageFilter.GaussianBlur(cfg[\"sigma_ratio\"] * long_side))\n\n    if mode == \"full\":\n        return blurred\n\n    # mode == \"background\": 남길 영역은 원본, 나머지는 흐린 이미지\n    mask = make_keep_mask(image.size, boxes, cfg[\"box_margin\"])\n\n    if cfg[\"feather_ratio\"] > 0:\n        mask = mask.filter(ImageFilter.GaussianBlur(cfg[\"feather_ratio\"] * long_side))\n\n    return Image.composite(image, blurred, mask)\n",
+    "maybe_blur": "def maybe_blur(image, image_id, boxes_map, cfg, mode, p):\n    # 반환: (이미지, 흐림 적용 여부)\n    if mode == \"none\" or p <= 0:\n        return image, False\n\n    if torch.rand(1).item() >= p:\n        return image, False\n\n    boxes = boxes_map.get(image_id, [])\n\n    # 검출이 없으면 배경 흐리기는 적용하지 않음\n    if mode == \"background\" and not boxes:\n        return image, False\n\n    return apply_blur(image, boxes, mode, cfg), True\n",
+    "build_transform": "def build_transform(cfg, train=False):\n    size = cfg[\"size\"]\n    aug = cfg[\"aug\"] if train else []\n\n    ops = [T.Lambda(lambda img: resize_with_padding(img, size=size))]\n\n    choices = {\n        \"flip\": T.RandomHorizontalFlip(p=0.5),\n        \"color\": T.ColorJitter(brightness=0.2, contrast=0.2, saturation=0.2, hue=0.02)\n    }\n\n    ops.extend(choices[a] for a in aug)\n    ops.extend([T.ToTensor(), T.Normalize(MEAN, STD)])\n\n    return T.Compose(ops)\n",
+    "make_loaders": "def make_loaders(exp, seed):\n\n    train_ds = BlurActionDataset(\n        train_df, DATA_DIR, build_transform(PREP_CFG, train=True),\n        BOXES_MAP, BLUR_CONFIG,\n        mode=exp[\"blur_mode\"], p=exp[\"blur_p\"]\n    )\n\n    val_ds = ActionDataset(val_df, DATA_DIR, build_transform(PREP_CFG, train=False))\n\n    train_loader = DataLoader(\n        train_ds, batch_size=exp[\"batch_size\"], shuffle=True,\n        generator=torch.Generator().manual_seed(seed), num_workers=0\n    )\n\n    val_loader = DataLoader(val_ds, batch_size=exp[\"batch_size\"], shuffle=False, num_workers=0)\n\n    return train_loader, val_loader\n",
+    "make_model": "def make_model(exp):\n    model = resnet18(weights=ResNet18_Weights.IMAGENET1K_V1)\n    model.fc = nn.Linear(model.fc.in_features, NUM_CLASSES)\n\n    # 지정 레이어만 학습\n    trainable_layers = set(exp[\"trainable_layers\"])\n    for name, param in model.named_parameters():\n        param.requires_grad = name.split(\".\")[0] in trainable_layers\n\n    return model.to(DEVICE)\n",
+    "make_optimizer": "def make_optimizer(model, exp):\n    # Backbone(학습 레이어)과 FC의 학습률 분리\n    params = [\n        {\n            \"params\": [p for name, p in model.named_parameters()\n                       if not name.startswith(\"fc.\") and p.requires_grad],\n            \"lr\": exp[\"backbone_lr\"]\n        },\n        {\n            \"params\": [p for p in model.fc.parameters() if p.requires_grad],\n            \"lr\": exp[\"lr\"]\n        }\n    ]\n    assert exp[\"optimizer\"] == \"Adam\"\n    return torch.optim.Adam(params, lr=exp[\"lr\"], weight_decay=exp[\"weight_decay\"])\n",
+    "set_partial_train_mode": "def set_partial_train_mode(model, trainable_layers):\n    # 고정 레이어의 BatchNorm은 eval 모드로 유지 (running statistics 고정)\n    model.train()\n    trainable_layers = set(trainable_layers)\n\n    for name, module in model.named_modules():\n        if isinstance(module, nn.BatchNorm2d):\n            if name.split(\".\")[0] not in trainable_layers:\n                module.eval()\n",
+    "train_one_epoch_partial": "def train_one_epoch_partial(model, dataloader, criterion, optimizer, device, trainable_layers):\n\n    set_partial_train_mode(model, trainable_layers)\n\n    running_loss = 0.0\n    all_preds, all_labels = [], []\n\n    for images, labels in dataloader:\n        images, labels = images.to(device), labels.to(device)\n\n        optimizer.zero_grad()\n        logits = model(images)\n        loss = criterion(logits, labels)\n        loss.backward()\n        optimizer.step()\n\n        running_loss += loss.item() * images.size(0)\n        all_preds.extend(logits.argmax(dim=1).detach().cpu().tolist())\n        all_labels.extend(labels.cpu().tolist())\n\n    return {\n        \"loss\": running_loss / len(all_labels),\n        \"accuracy\": accuracy_score(all_labels, all_preds),\n        \"f1\": f1_score(all_labels, all_preds, labels=list(range(NUM_CLASSES)),\n                       average=\"macro\", zero_division=0)\n    }\n",
+    "fit_experiment": "def fit_experiment(model, train_loader, val_loader, criterion, optimizer, device, exp, checkpoint_path):\n\n    history = []\n    best_val_f1 = -float(\"inf\")\n    epochs = exp[\"epochs\"]\n\n    if device.type == \"cuda\":\n        torch.cuda.synchronize(device)\n    total_start = time.perf_counter()\n\n    for epoch in range(1, epochs + 1):\n\n        epoch_start = time.perf_counter()\n\n        train_metrics = train_one_epoch_partial(\n            model, train_loader, criterion, optimizer, device, exp[\"trainable_layers\"]\n        )\n        val_metrics = validate_one_epoch(model, val_loader, criterion, device)\n\n        if not np.isfinite([train_metrics[\"loss\"], val_metrics[\"loss\"]]).all():\n            raise FloatingPointError(f\"Non-finite loss: epoch {epoch}\")\n\n        if device.type == \"cuda\":\n            torch.cuda.synchronize(device)\n        epoch_time = time.perf_counter() - epoch_start\n\n        history.append({\n            \"epoch\": epoch,\n            \"train_loss\": train_metrics[\"loss\"],\n            \"train_accuracy\": train_metrics[\"accuracy\"],\n            \"train_f1\": train_metrics[\"f1\"],\n            \"val_loss\": val_metrics[\"loss\"],\n            \"val_accuracy\": val_metrics[\"accuracy\"],\n            \"val_f1\": val_metrics[\"f1\"],\n            \"epoch_time_sec\": epoch_time,\n            \"lr\": optimizer.param_groups[1][\"lr\"],\n            \"backbone_lr\": optimizer.param_groups[0][\"lr\"]\n        })\n\n        # Best Checkpoint (최고 Validation Macro F1)\n        is_best = val_metrics[\"f1\"] > best_val_f1\n\n        if is_best:\n            best_val_f1 = val_metrics[\"f1\"]\n            torch.save({\n                \"epoch\": epoch,\n                \"model_state_dict\": model.state_dict(),\n                \"val_f1\": best_val_f1,\n                \"val_loss\": val_metrics[\"loss\"],\n                \"val_accuracy\": val_metrics[\"accuracy\"]\n            }, checkpoint_path)\n\n        print(\n            f\"Epoch [{epoch:02d}/{epochs}] | \"\n            f\"Train F1: {train_metrics['f1']:.4f} | \"\n            f\"Val F1: {val_metrics['f1']:.4f} | \"\n            f\"Val Loss: {val_metrics['loss']:.4f} | \"\n            f\"Time: {epoch_time:.2f}s\"\n            + (\" | Best\" if is_best else \"\")\n        )\n\n    return pd.DataFrame(history), time.perf_counter() - total_start\n"
+  },
+  "metadata_hash": "893167f3ca78db9e0709972904f0b026911d518414aac87fdb1eca12f29b3f0e"
+}

@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_35325a50eafe802924fa",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_00e1ddb274477fc5006b1100a3aef087d0bdcec981171c26b0",
+  "called_at": "2026-12-03T14:39:49",
+  "input_tokens": 504,
+  "output_tokens": 106,
+  "output": {
+    "ground_surface": "grass",
+    "openness": "open",
+    "background_description": "잔디밭이 넓게 펼쳐져 있고, 뒤쪽으로 야자수와 낮은 건물들이 보이며 위로 하늘이 트여 있다."
+  }
+}

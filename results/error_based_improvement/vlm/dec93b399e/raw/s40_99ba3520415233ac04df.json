@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_99ba3520415233ac04df",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_01ec1f4b8d32be47006b1100e78bb487d09caa6320429bbd73",
+  "called_at": "2026-12-03T14:40:57",
+  "input_tokens": 504,
+  "output_tokens": 130,
+  "output": {
+    "ground_surface": "other",
+    "openness": "partially_enclosed",
+    "background_description": "회색 타일 포장 지면이 유리벽과 출입문이 있는 건물 입구 앞에 펼쳐져 있다."
+  }
+}

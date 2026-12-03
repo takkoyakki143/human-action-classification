@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_1ad66a39cf8f531f389e",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_025b2d5a172fff8e006b11008ba1b887d09a0945250c58e5a3",
+  "called_at": "2026-12-03T14:39:25",
+  "input_tokens": 589,
+  "output_tokens": 108,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "open",
+    "background_description": "회색 포장 도로가 보이고 주변에는 차량이 있다."
+  }
+}

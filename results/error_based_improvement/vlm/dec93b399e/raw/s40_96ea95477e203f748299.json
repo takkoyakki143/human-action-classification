@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_96ea95477e203f748299",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_04173b5842aafab9006b1100e4052c87d08bbabf04f639b287",
+  "called_at": "2026-12-03T14:40:55",
+  "input_tokens": 480,
+  "output_tokens": 120,
+  "output": {
+    "ground_surface": "grass",
+    "openness": "open",
+    "background_description": "잔디밭을 지면으로 하며, 주변에는 관목과 나무가 있고 뒤쪽에 벤치와 건물 일부가 보입니다."
+  }
+}

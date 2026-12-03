@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_56e9fad12c3103ba5dd5",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0e1dd8bfbf9aabb4006b1100b886fc87d08f2442db118c6a0a",
+  "called_at": "2026-12-03T14:40:11",
+  "input_tokens": 441,
+  "output_tokens": 183,
+  "output": {
+    "ground_surface": "other",
+    "openness": "open",
+    "background_description": "콘크리트 계단과 경사면이 이어지고 한쪽에 낮은 벽이 있으며, 주변은 하늘이 트인 야외 공간이다."
+  }
+}

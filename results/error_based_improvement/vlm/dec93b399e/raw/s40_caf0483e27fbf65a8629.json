@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_caf0483e27fbf65a8629",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0f2ef46493dd8b9f006b110106b24c87d09a85d0de7d73de61",
+  "called_at": "2026-12-03T14:41:28",
+  "input_tokens": 504,
+  "output_tokens": 114,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "open",
+    "background_description": "아스팔트 도로가 보이며, 주변에는 홍보 현수막과 도로 경계 시설이 있습니다."
+  }
+}

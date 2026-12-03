@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_0c9126ce12fa19044151",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_00278b95ea376869006b110080df8c87d0afe03625130aaf36",
+  "called_at": "2026-12-03T14:39:14",
+  "input_tokens": 504,
+  "output_tokens": 101,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "open",
+    "background_description": "인물 아래에는 포장된 길이 있고, 그 뒤로 넓은 잔디밭과 낮은 나무들이 펼쳐져 있다."
+  }
+}

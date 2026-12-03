@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_0f4696577a9147c46510",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_046b667caf845456006b11008344ec87d08887574d2265ff81",
+  "called_at": "2026-12-03T14:39:17",
+  "input_tokens": 480,
+  "output_tokens": 190,
+  "output": {
+    "ground_surface": "not_visible",
+    "openness": "open",
+    "background_description": "지면은 나무와 주변 물체에 가려 보이지 않으며, 야외에 침엽수와 낙엽수, 일부 건물과 차량이 보인다."
+  }
+}

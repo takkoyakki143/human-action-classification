@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_6a57733cf098a8d69fa7",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_040dee4650c86ab7006b1100c4c12887d09d6355970e8a712a",
+  "called_at": "2026-12-03T14:40:22",
+  "input_tokens": 480,
+  "output_tokens": 108,
+  "output": {
+    "ground_surface": "indoor_floor",
+    "openness": "enclosed",
+    "background_description": "실내 운동 공간의 바닥은 실내 바닥재이며, 운동기구와 큰 창문이 주변에 보입니다."
+  }
+}

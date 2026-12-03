@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_1d0c69419e289d356c18",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_074cc7b303df46e8006b11008dec9087d0b5ccd287275eba4d",
+  "called_at": "2026-12-03T14:39:27",
+  "input_tokens": 526,
+  "output_tokens": 94,
+  "output": {
+    "ground_surface": "grass",
+    "openness": "open",
+    "background_description": "풀밭이 넓게 펼쳐져 있고 뒤편에는 낮은 난간과 나무가 보입니다."
+  }
+}

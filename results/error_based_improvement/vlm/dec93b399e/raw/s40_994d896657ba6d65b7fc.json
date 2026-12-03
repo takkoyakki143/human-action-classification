@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_994d896657ba6d65b7fc",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_02e0965d70b6d349006b1100e7602487d0bbb2c84b98394fa9",
+  "called_at": "2026-12-03T14:40:57",
+  "input_tokens": 504,
+  "output_tokens": 146,
+  "output": {
+    "ground_surface": "water",
+    "openness": "open",
+    "background_description": "얕은 바닷물이 펼쳐진 해변으로, 뒤편에 파도와 바다 수평선이 보인다."
+  }
+}

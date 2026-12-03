@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_d03473eb972978480846",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_04a68f5049a65525006b11010a4c6887d088d01069dc5eb3ee",
+  "called_at": "2026-12-03T14:41:32",
+  "input_tokens": 504,
+  "output_tokens": 137,
+  "output": {
+    "ground_surface": "grass",
+    "openness": "open",
+    "background_description": "인물 아래에는 햇빛이 드는 잔디밭이 펼쳐져 있고 뒤쪽에는 관목과 나무가 보입니다."
+  }
+}

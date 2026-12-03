@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_f14201136b61b107de16",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0c78dca35c53361f006b11011f3c5487d0bbb1a8e129ef86e4",
+  "called_at": "2026-12-03T14:41:54",
+  "input_tokens": 504,
+  "output_tokens": 153,
+  "output": {
+    "ground_surface": "indoor_floor",
+    "openness": "enclosed",
+    "background_description": "밝은 실내에는 나무색 마루 바닥과 큰 창문, 흰 벽이 있으며 한쪽에 검은 가구가 놓여 있다."
+  }
+}

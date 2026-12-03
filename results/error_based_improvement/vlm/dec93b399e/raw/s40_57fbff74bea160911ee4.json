@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_57fbff74bea160911ee4",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_098adb8267e3275a006b1100b8b98887d0b1f5cfe485feda7d",
+  "called_at": "2026-12-03T14:40:11",
+  "input_tokens": 480,
+  "output_tokens": 185,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "open",
+    "background_description": "붉은색 포장 지면과 잔디·관목이 있는 야외 정원이며, 야자수와 맑은 하늘이 보입니다."
+  }
+}

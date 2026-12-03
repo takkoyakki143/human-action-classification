@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_abffb3b674ee517a2441",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_012f9aca386ac257006b1100f03e7487d08a1c01053d4d68b6",
+  "called_at": "2026-12-03T14:41:05",
+  "input_tokens": 504,
+  "output_tokens": 99,
+  "output": {
+    "ground_surface": "grass",
+    "openness": "open",
+    "background_description": "넓은 잔디밭 뒤로 역사적인 성곽 건물과 나무가 펼쳐져 있고, 위로는 맑은 하늘이 보입니다."
+  }
+}

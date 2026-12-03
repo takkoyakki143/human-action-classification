@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_f4f8f7a6033b196e1909",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0d05eb32820ac38e006b1101251f6487d0a429568d25a3a1db",
+  "called_at": "2026-12-03T14:41:59",
+  "input_tokens": 391,
+  "output_tokens": 219,
+  "output": {
+    "ground_surface": "other",
+    "openness": "open",
+    "background_description": "회색 콘크리트 계단이 넓게 이어져 있고 주변은 탁 트여 있습니다."
+  }
+}

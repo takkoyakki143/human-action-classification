@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_3f84dcb692b601191fbb",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0ab571eeddd692d8006b1100a8ef7887d0b79420c0378eaa9d",
+  "called_at": "2026-12-03T14:39:55",
+  "input_tokens": 631,
+  "output_tokens": 166,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "open",
+    "background_description": "회색 포장도로가 넓게 펼쳐져 있고, 뒤쪽에는 낮은 벽과 나무 그늘이 보이는 야외 공간이다."
+  }
+}

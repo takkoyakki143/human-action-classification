@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_a0a3c431b91f0196808c",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_00e7bd5434cd0c93006b1100e9e4ac87d0bf1e04b6c9056d11",
+  "called_at": "2026-12-03T14:40:59",
+  "input_tokens": 727,
+  "output_tokens": 99,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "open",
+    "background_description": "자갈과 흙이 섞인 길이 풀밭을 따라 이어지고, 주변에는 나무와 짙은 녹지가 펼쳐져 있다."
+  }
+}

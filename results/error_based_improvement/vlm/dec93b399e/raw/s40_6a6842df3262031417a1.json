@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_6a6842df3262031417a1",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0317c24ad0e527cd006b1100c5aa6487d0b2ca8b80d6cb7071",
+  "called_at": "2026-12-03T14:40:23",
+  "input_tokens": 480,
+  "output_tokens": 98,
+  "output": {
+    "ground_surface": "not_visible",
+    "openness": "open",
+    "background_description": "지면은 보이지 않고, 탁 트인 하늘 아래 나무 꼭대기들이 보입니다."
+  }
+}

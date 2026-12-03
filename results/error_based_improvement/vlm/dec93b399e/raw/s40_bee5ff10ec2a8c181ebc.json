@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_bee5ff10ec2a8c181ebc",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_009f511c395c3ea4006b1100ffc7a487d08dd479956f572f3e",
+  "called_at": "2026-12-03T14:41:21",
+  "input_tokens": 504,
+  "output_tokens": 108,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "open",
+    "background_description": "넓은 포장도로가 펼쳐져 있고, 가장자리에는 펜스와 나무, 건물 및 행사 안내물이 보입니다."
+  }
+}

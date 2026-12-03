@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_4f16616ae5e74d4dfb4f",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_07f0ad0bc46d8b51006b1100b29f7c87d0b23103e5a15b4892",
+  "called_at": "2026-12-03T14:40:05",
+  "input_tokens": 408,
+  "output_tokens": 113,
+  "output": {
+    "ground_surface": "indoor_floor",
+    "openness": "partially_enclosed",
+    "background_description": "나무색 마루가 깔린 실내이며, 벽과 가구가 있고 한쪽에 옷걸이가 놓여 있습니다."
+  }
+}

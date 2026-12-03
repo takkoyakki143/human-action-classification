@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_741ac853fb9e661bafc4",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_006a103ffd471635006b1100ccd8f487d08dcf0ce8100924a7",
+  "called_at": "2026-12-03T14:40:30",
+  "input_tokens": 504,
+  "output_tokens": 154,
+  "output": {
+    "ground_surface": "grass",
+    "openness": "open",
+    "background_description": "풀과 바위가 섞인 언덕 지면이 보이고, 주변은 나무와 하늘이 드러난 탁 트인 야외입니다."
+  }
+}

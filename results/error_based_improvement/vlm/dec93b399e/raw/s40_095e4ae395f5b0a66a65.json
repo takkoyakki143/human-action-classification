@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_095e4ae395f5b0a66a65",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_03e12bdca3e71794006b11007f24d087d0b417514ab1af652e",
+  "called_at": "2026-12-03T14:39:12",
+  "input_tokens": 480,
+  "output_tokens": 138,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "partially_enclosed",
+    "background_description": "금속 구조물과 철망 난간이 이어진 야외 다리의 포장 보행로이며, 양옆은 트여 있고 위쪽으로 하늘이 보입니다."
+  }
+}

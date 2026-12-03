@@ -1,0 +1,19 @@
+﻿pair,PFT-02,IMP-BLUR01,IMP-SWAP01,IMP-CROP01
+Jumping → Climbing,0,0,1,0
+Jumping → Running,2,2,1,1
+Jumping → Throwing Frisbee,0,2,0,3
+Riding Bike → Climbing,0,3,3,2
+Riding Bike → Jumping,2,0,0,0
+Riding Horse → Riding Bike,0,0,1,0
+Rowing Boat → Climbing,0,0,1,0
+Running → Jumping,10,12,9,4
+Running → Riding Bike,3,3,4,2
+Running → Riding Horse,1,0,0,0
+Running → Rowing Boat,0,0,0,1
+Running → Throwing Frisbee,5,4,3,5
+Shooting Arrow → Climbing,0,0,2,0
+Shooting Arrow → Riding Bike,1,0,1,0
+Shooting Arrow → Throwing Frisbee,2,0,0,0
+Throwing Frisbee → Jumping,7,8,8,7
+Throwing Frisbee → Running,3,3,5,3
+Throwing Frisbee → Shooting Arrow,1,1,0,2

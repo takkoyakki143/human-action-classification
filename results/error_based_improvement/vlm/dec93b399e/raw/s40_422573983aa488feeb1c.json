@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_422573983aa488feeb1c",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_00eb26ce9d42eee6006b1100ab944887d08d71365b1bba4cb9",
+  "called_at": "2026-12-03T14:39:58",
+  "input_tokens": 516,
+  "output_tokens": 197,
+  "output": {
+    "ground_surface": "rock_or_wall",
+    "openness": "open",
+    "background_description": "인물 아래에는 물가를 따라 거친 콘크리트나 돌로 된 경사면이 있고, 앞쪽에는 모래와 자갈이 있으며 주변은 바다에 트여 있다."
+  }
+}

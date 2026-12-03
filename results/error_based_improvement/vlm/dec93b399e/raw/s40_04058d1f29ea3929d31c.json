@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_04058d1f29ea3929d31c",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0511a03decb97026006b11007c989487d0a3e6ad1e0fd1d45d",
+  "called_at": "2026-12-03T14:39:12",
+  "input_tokens": 589,
+  "output_tokens": 131,
+  "output": {
+    "ground_surface": "indoor_floor",
+    "openness": "partially_enclosed",
+    "background_description": "광택 있는 회색 타일 바닥과 유리벽으로 둘러싸인 넓은 실내 공간이 보입니다."
+  }
+}

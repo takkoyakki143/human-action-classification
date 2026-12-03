@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_ea519eab068532107d6d",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_03b7a6267bdecc65006b11011c142087d0b81f12a838daee11",
+  "called_at": "2026-12-03T14:41:50",
+  "input_tokens": 631,
+  "output_tokens": 184,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "open",
+    "background_description": "회색 포장도로가 이어지고, 주변에는 주황색 교통 콘과 푸른 나무와 풀이 우거진 숲이 보인다."
+  }
+}

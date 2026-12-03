@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_2d44eda40ef279c7908b",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0b315521bb4de1aa006b11009d95ec87d0b3608321df851014",
+  "called_at": "2026-12-03T14:39:43",
+  "input_tokens": 480,
+  "output_tokens": 115,
+  "output": {
+    "ground_surface": "grass",
+    "openness": "partially_enclosed",
+    "background_description": "잔디밭이 지면을 이루며, 한쪽에는 나무 울타리와 식물이 있고 다른 쪽에는 주택이 있어 주변이 부분적으로 둘러싸여 있습니다."
+  }
+}

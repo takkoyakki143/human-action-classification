@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_8abf409af64f26e99e15",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0f6b229d316c3479006b1100dc784487d0a0c264bcafe52714",
+  "called_at": "2026-12-03T14:40:46",
+  "input_tokens": 504,
+  "output_tokens": 107,
+  "output": {
+    "ground_surface": "grass",
+    "openness": "open",
+    "background_description": "인물 아래에는 풀이 난 가장자리가 있고 뒤로 포장된 도로와 나무가 보입니다."
+  }
+}

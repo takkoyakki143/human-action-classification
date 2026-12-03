@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_8c26e8045fca96bb252a",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0d3f669aff279788006b1100debba087d0a2ef5d95d98270b0",
+  "called_at": "2026-12-03T14:40:48",
+  "input_tokens": 504,
+  "output_tokens": 113,
+  "output": {
+    "ground_surface": "rock_or_wall",
+    "openness": "open",
+    "background_description": "검은 바위와 자갈이 널린 지면이 펼쳐져 있고, 주변에는 산과 맑은 하늘이 보입니다."
+  }
+}

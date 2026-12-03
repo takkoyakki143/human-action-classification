@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_854d3c43f89e5cd9aa0b",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_01889cc1e4a3e982006b1100da2cf087d0873b30e038f7052a",
+  "called_at": "2026-12-03T14:40:43",
+  "input_tokens": 589,
+  "output_tokens": 66,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "open",
+    "background_description": "회색의 거친 포장 지면이 펼쳐져 있고, 뒤쪽에는 차량과 낮은 건물이 보이며 위로는 탁 트인 하늘이 보인다."
+  }
+}

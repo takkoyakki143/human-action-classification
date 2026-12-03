@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_3fc8490cc640063c9dfe",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_00a4d2ef92a2320c006b1100aa052487d0af7701f9838b4ab1",
+  "called_at": "2026-12-03T14:39:57",
+  "input_tokens": 504,
+  "output_tokens": 128,
+  "output": {
+    "ground_surface": "grass",
+    "openness": "open",
+    "background_description": "넓은 잔디밭이 펼쳐져 있고 주변에 나무와 덤불이 우거져 있으며 한쪽에 통나무가 놓여 있다."
+  }
+}

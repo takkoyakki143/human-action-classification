@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_0f000f913a213b3dd291",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_056660c62e13255a006b110081f5d487d0a9f8cc1bd2d1cdfe",
+  "called_at": "2026-12-03T14:39:16",
+  "input_tokens": 480,
+  "output_tokens": 109,
+  "output": {
+    "ground_surface": "dirt_or_sand",
+    "openness": "open",
+    "background_description": "모래가 깔린 해변이 물가와 이어지고, 멀리 낮은 산과 나무가 보이며 하늘은 흐리다."
+  }
+}

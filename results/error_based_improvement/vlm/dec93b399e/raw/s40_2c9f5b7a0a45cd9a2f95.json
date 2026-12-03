@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_2c9f5b7a0a45cd9a2f95",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_046a8c7314bbbca1006b11009c8aac87d0b9284d751a352653",
+  "called_at": "2026-12-03T14:39:42",
+  "input_tokens": 480,
+  "output_tokens": 195,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "open",
+    "background_description": "인물 아래에는 분홍색 띠가 놓인 회색 포장 지면이 보이고, 주변은 짙은 녹색 관목과 나무로 둘러싸인 야외 공간입니다."
+  }
+}

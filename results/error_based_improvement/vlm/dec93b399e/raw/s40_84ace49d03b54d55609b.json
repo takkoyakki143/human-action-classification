@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_84ace49d03b54d55609b",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_0e129180d08df408006b1100da094087d09728849f88de4da1",
+  "called_at": "2026-12-03T14:40:43",
+  "input_tokens": 620,
+  "output_tokens": 92,
+  "output": {
+    "ground_surface": "dirt_or_sand",
+    "openness": "open",
+    "background_description": "인물 아래에는 모래사장이 펼쳐져 있고 뒤로 바다와 수평선이 보인다."
+  }
+}

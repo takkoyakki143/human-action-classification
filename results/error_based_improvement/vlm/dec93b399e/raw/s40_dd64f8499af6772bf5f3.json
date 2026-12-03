@@ -1,0 +1,15 @@
+{
+  "image_id": "s40_dd64f8499af6772bf5f3",
+  "prompt_version": "dec93b399e",
+  "requested_model": "gpt-6-luna",
+  "response_model": "gpt-6-luna",
+  "response_id": "resp_00b89cc497fa38b6006b1101160dbc87d08ccceb09db9ef1d8",
+  "called_at": "2026-12-03T14:41:43",
+  "input_tokens": 504,
+  "output_tokens": 105,
+  "output": {
+    "ground_surface": "track_or_road",
+    "openness": "open",
+    "background_description": "밝은색 야외 길이 이어지고 양옆에는 풀과 야생화가 있으며 주변 공간은 탁 트여 있다."
+  }
+}
