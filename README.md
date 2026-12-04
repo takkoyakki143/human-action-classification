@@ -44,12 +44,7 @@ human-action-classification/
 │   ├── class_mapping.csv
 │   ├── class_counts.csv
 │   └── images/
-├── src/
-│   ├── preprocessing.py          # Resize+Padding, Dataset, DataLoader, seed 고정
-│   ├── training.py               # fit(), BN 고정 옵션, 결과 저장
-│   ├── evaluation.py             # 평가, 클래스별 분석, 예측 저장
-│   └── visualization.py          # 학습 곡선, Confusion Matrix 등
-├── notebooks/
+├── notebooks/                    # 공통 함수(전처리·학습·평가·시각화)는 각 노트북 상단 "공통 함수" 셀에 정의
 │   ├── 01_eda.ipynb ~ 07_basic_tuning.ipynb          # 공통 기준선 (팀 공통 흐름)
 │   ├── 08 ~ 10                                        # 전처리 탐색 및 Multi-Seed 검증
 │   ├── 11_hyperparameter_tuning.ipynb
@@ -109,7 +104,7 @@ uv sync
 | 작업 구분 | 직접 수행한 작업 | 근거 자료 |
 |---|---|---|
 | 문제 정의·EDA | 메타데이터·파일 무결성 점검, SHA-256 파일/픽셀 해시와 pHash(거리 ≤5)로 중복·유사 이미지 및 split 간 누수 점검, 해상도·종횡비·RGB 분포 분석, 클래스별 정성 관찰과 가설 H1~H5 수립 | `01_eda.ipynb` |
-| 전처리 | Direct Resize / Center Crop / Resize+Padding을 정성·정량 비교한 뒤 224 Padding을 공통 기준으로 정함, 공통 모듈(`src/`) 구현 | `01`, `02`, `src/preprocessing.py` |
+| 전처리 | Direct Resize / Center Crop / Resize+Padding을 정성·정량 비교한 뒤 224 Padding을 공통 기준으로 정함, 공통 전처리 함수 구현(각 노트북 상단 "공통 함수" 셀) | `01`, `02` |
 | 기준선 학습 | Scratch, Feature Extraction(백본·BN 고정), Full FT(차등 LR) 기준선 학습과 비교 | `03`~`06` |
 | 튜닝 | 기본 튜닝 11회, 전처리 탐색(FT 26개 조합 + 전략별 18회 + 3 Seed 검증 24회), 단계별 하이퍼파라미터 탐색 23회, Partial FT 5회 | `07`~`12` |
 | Multi-Seed 검증 | 전략별 후보 8개 × 3 Seed, 평균±표준편차, 같은 Seed끼리 비교, 클래스별·효율 비교 | `10`, `13` |
