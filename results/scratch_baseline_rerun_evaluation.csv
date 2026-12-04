@@ -1,0 +1,2 @@
+experiment_name,split,epoch,loss,accuracy,macro_precision,macro_recall,macro_f1
+scratch_baseline_rerun,validation,21,1.935983419418335,0.55,0.5579622165631006,0.55,0.5247677343707817
