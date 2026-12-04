@@ -1,0 +1,6 @@
+experiment_id,preprocessing_name,scratch,feature_extraction,fine_tuning
+18,flip_color,,,
+19,flip_translation,,,
+20,rotation_color,,,
+21,flip_erasing,,,
+22,flip_rotation_color,,,

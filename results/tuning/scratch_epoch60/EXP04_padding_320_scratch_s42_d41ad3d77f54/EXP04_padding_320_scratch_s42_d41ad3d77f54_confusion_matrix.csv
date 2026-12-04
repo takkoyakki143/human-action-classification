@@ -1,0 +1,9 @@
+true_class,Climbing,Jumping,Riding Bike,Riding Horse,Rowing Boat,Running,Shooting Arrow,Throwing Frisbee
+Climbing,13,1,1,1,0,0,3,1
+Jumping,1,6,2,3,1,2,2,3
+Riding Bike,1,0,12,5,1,1,0,0
+Riding Horse,2,4,3,8,1,1,0,1
+Rowing Boat,0,0,2,1,17,0,0,0
+Running,1,4,1,0,4,7,1,2
+Shooting Arrow,0,0,2,1,0,1,9,7
+Throwing Frisbee,1,3,0,0,0,2,4,10

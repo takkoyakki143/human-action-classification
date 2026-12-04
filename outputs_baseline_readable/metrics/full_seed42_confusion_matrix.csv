@@ -1,0 +1,9 @@
+﻿actual_class,climbing,jumping,riding_a_bike,riding_a_horse,rowing_a_boat,running,shooting_an_arrow,throwing_frisby
+climbing,19,0,0,0,0,0,1,0
+jumping,0,17,0,1,0,2,0,0
+riding_a_bike,2,1,16,0,1,0,0,0
+riding_a_horse,0,2,0,17,1,0,0,0
+rowing_a_boat,0,0,0,0,20,0,0,0
+running,0,3,0,1,1,14,0,1
+shooting_an_arrow,1,1,0,0,1,2,15,0
+throwing_frisby,0,2,0,0,0,1,1,16

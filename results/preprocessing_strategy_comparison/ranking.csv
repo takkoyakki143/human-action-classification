@@ -1,0 +1,11 @@
+training_strategy,experiment_id,preprocessing_name,macro_f1,f1_std,delta_f1_pp,seeds
+feature_extraction,19,flip_translation,0.8968274399767535,,,1
+feature_extraction,18,flip_color,0.8897013161450034,,,1
+feature_extraction,21,flip_erasing,0.8890327260278448,,,1
+feature_extraction,20,rotation_color,0.8852114065741405,,,1
+feature_extraction,22,flip_rotation_color,0.8824060615041897,,,1
+scratch,18,flip_color,0.5339713757060273,,,1
+scratch,19,flip_translation,0.5265141840638772,,,1
+scratch,20,rotation_color,0.5246572871572872,,,1
+scratch,22,flip_rotation_color,0.5242091523341523,,,1
+scratch,21,flip_erasing,0.502547895787596,,,1

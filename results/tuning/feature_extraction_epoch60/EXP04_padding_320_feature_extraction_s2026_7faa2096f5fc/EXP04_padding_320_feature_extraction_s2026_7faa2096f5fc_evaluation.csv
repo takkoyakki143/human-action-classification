@@ -1,0 +1,2 @@
+experiment_name,split,epoch,loss,accuracy,macro_precision,macro_recall,macro_f1
+EXP04_padding_320_feature_extraction_s2026_7faa2096f5fc,validation,14,0.3748901128768921,0.9125,0.9117116312928333,0.9125,0.9083316406309883

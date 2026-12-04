@@ -1,0 +1,2 @@
+experiment_name,split,epoch,loss,accuracy,macro_precision,macro_recall,macro_f1
+EXP19_flip_translation_feature_extraction_s42_7f0758df6e54,validation,9,0.45516093969345095,0.9,0.9039821289821289,0.8999999999999999,0.8968274399767535

@@ -1,0 +1,76 @@
+﻿seed,check,passed
+42,학습 전략 일치,True
+42,Seed 일치,True
+42,학습 기록 Seed 일치,True
+42,학습 기록 전략 일치,True
+42,30 Epoch 기록,True
+42,Epoch 번호 일치,True
+42,Best Epoch 일치,True
+42,최고 Macro F1 일치,True
+42,최고 모델 Accuracy 일치,True
+42,Validation 예측 160장,True
+42,Validation 이미지 ID 중복 없음,True
+42,Validation 이미지 ID 일치,True
+42,Validation 실제 정답 일치,True
+42,Validation 분할 일치,True
+42,예측 결과 Seed 일치,True
+42,예측 결과 전략 일치,True
+42,예측 결과 Best Epoch 일치,True
+42,예측 클래스 범위 정상,True
+42,Accuracy 재계산 일치,True
+42,Macro F1 재계산 일치,True
+42,Epoch 시간 양수,True
+42,평균 Epoch 시간 일치,True
+42,전체 학습 시간 정상,True
+42,전체 파라미터 학습 가능,True
+42,동결 파라미터 없음,True
+43,학습 전략 일치,True
+43,Seed 일치,True
+43,학습 기록 Seed 일치,True
+43,학습 기록 전략 일치,True
+43,30 Epoch 기록,True
+43,Epoch 번호 일치,True
+43,Best Epoch 일치,True
+43,최고 Macro F1 일치,True
+43,최고 모델 Accuracy 일치,True
+43,Validation 예측 160장,True
+43,Validation 이미지 ID 중복 없음,True
+43,Validation 이미지 ID 일치,True
+43,Validation 실제 정답 일치,True
+43,Validation 분할 일치,True
+43,예측 결과 Seed 일치,True
+43,예측 결과 전략 일치,True
+43,예측 결과 Best Epoch 일치,True
+43,예측 클래스 범위 정상,True
+43,Accuracy 재계산 일치,True
+43,Macro F1 재계산 일치,True
+43,Epoch 시간 양수,True
+43,평균 Epoch 시간 일치,True
+43,전체 학습 시간 정상,True
+43,전체 파라미터 학습 가능,True
+43,동결 파라미터 없음,True
+44,학습 전략 일치,True
+44,Seed 일치,True
+44,학습 기록 Seed 일치,True
+44,학습 기록 전략 일치,True
+44,30 Epoch 기록,True
+44,Epoch 번호 일치,True
+44,Best Epoch 일치,True
+44,최고 Macro F1 일치,True
+44,최고 모델 Accuracy 일치,True
+44,Validation 예측 160장,True
+44,Validation 이미지 ID 중복 없음,True
+44,Validation 이미지 ID 일치,True
+44,Validation 실제 정답 일치,True
+44,Validation 분할 일치,True
+44,예측 결과 Seed 일치,True
+44,예측 결과 전략 일치,True
+44,예측 결과 Best Epoch 일치,True
+44,예측 클래스 범위 정상,True
+44,Accuracy 재계산 일치,True
+44,Macro F1 재계산 일치,True
+44,Epoch 시간 양수,True
+44,평균 Epoch 시간 일치,True
+44,전체 학습 시간 정상,True
+44,전체 파라미터 학습 가능,True
+44,동결 파라미터 없음,True

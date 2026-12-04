@@ -1,0 +1,13 @@
+﻿strategy,seed,best_epoch_match,total_params_match,trainable_params_match,frozen_params_match,final_val_loss_match,final_val_accuracy_match,final_val_macro_f1_match,epoch_metrics_match,predictions_match,confusion_matrix_match,class_metrics_match,status
+scratch,42,True,True,True,True,True,True,True,True,True,True,True,일치
+scratch,43,True,True,True,True,True,True,True,True,True,True,True,일치
+scratch,44,True,True,True,True,True,True,True,True,True,True,True,일치
+partial,42,True,True,True,True,True,True,True,True,True,True,True,일치
+partial,43,True,True,True,True,True,True,True,True,True,True,True,일치
+partial,44,True,True,True,True,True,True,True,True,True,True,True,일치
+feature_extraction,42,True,True,True,True,True,True,True,True,True,True,True,일치
+feature_extraction,43,True,True,True,True,True,True,True,True,True,True,True,일치
+feature_extraction,44,True,True,True,True,True,True,True,True,True,True,True,일치
+full,42,True,True,True,True,True,True,True,True,True,True,True,일치
+full,43,True,True,True,True,True,True,True,True,True,True,True,일치
+full,44,True,True,True,True,True,True,True,True,True,True,True,일치

@@ -1,0 +1,2 @@
+experiment_name,split,epoch,loss,accuracy,macro_precision,macro_recall,macro_f1
+EXP21_flip_erasing_feature_extraction_s42_a0b2057b341d,validation,17,0.3939553737640381,0.89375,0.899265318015318,0.8937499999999999,0.8890327260278448

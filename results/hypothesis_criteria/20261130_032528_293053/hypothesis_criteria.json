@@ -1,0 +1,153 @@
+{
+    "reference_split": "train",
+    "reference_sample_count": 640,
+    "class_count": 8,
+    "samples_per_class": 80,
+    "thresholds": {
+        "low_resolution": 0.12,
+        "low_brightness": 103.22383689880371,
+        "low_contrast": 46.57608985900879,
+        "low_color_diff": 15.413759231567383,
+        "high_aspect_deviation": 0.4076848648464773,
+        "high_atypicality": 0.9506908777140752
+    },
+    "condition_definitions": {
+        "low_resolution": {
+            "variable": "megapixels",
+            "quantile": "Q1",
+            "operator": "<="
+        },
+        "low_brightness": {
+            "variable": "brightness",
+            "quantile": "Q1",
+            "operator": "<="
+        },
+        "low_contrast": {
+            "variable": "contrast",
+            "quantile": "Q1",
+            "operator": "<="
+        },
+        "low_color_diff": {
+            "variable": "mean_channel_diff",
+            "quantile": "Q1",
+            "operator": "<="
+        },
+        "high_aspect_deviation": {
+            "variable": "aspect_deviation",
+            "quantile": "Q3",
+            "operator": ">="
+        },
+        "high_atypicality": {
+            "variable": "atypicality_score",
+            "quantile": "Q3",
+            "operator": ">="
+        }
+    },
+    "H1": {
+        "conditions": [
+            "low_resolution",
+            "low_contrast"
+        ]
+    },
+    "H2": {
+        "conditions": [
+            "low_brightness",
+            "low_contrast"
+        ]
+    },
+    "H3": {
+        "conditions": [
+            "low_color_diff",
+            "low_contrast"
+        ]
+    },
+    "H4": {
+        "conditions": [
+            "high_aspect_deviation",
+            "low_resolution"
+        ],
+        "aspect_deviation_formula": "abs(ln(width / height))"
+    },
+    "H1_H4_group_definition": {
+        "A": [
+            false,
+            false
+        ],
+        "B": [
+            true,
+            false
+        ],
+        "C": [
+            false,
+            true
+        ],
+        "D": [
+            true,
+            true
+        ]
+    },
+    "H1_H4_evaluation": {
+        "support": "D > B and D > C",
+        "partial_support": "(D > B and D <= C) or (D > C and D <= B)",
+        "not_support": "D <= B and D <= C",
+        "reference_group": "A",
+        "minimum_required_groups": [
+            "B",
+            "C",
+            "D"
+        ],
+        "interpretation": "오분류율의 탐색적 비교이며 통계적 상호작용 효과나 인과관계를 의미하지 않음"
+    },
+    "H5": {
+        "representative_features": [
+            "megapixels",
+            "aspect_ratio",
+            "brightness",
+            "contrast",
+            "mean_channel_diff"
+        ],
+        "reference_class": "true_class",
+        "reference_statistics": "Train class mean and std",
+        "std_ddof": 1,
+        "absolute_zscore_formula": "abs((x - class_mean) / class_std)",
+        "atypicality_formula": "mean of five absolute z-scores",
+        "weighting": "equal",
+        "high_group": "atypicality_score >= Train Q3",
+        "comparison_group": "atypicality_score < Train Q3",
+        "support": "high_group_error_rate > comparison_group_error_rate",
+        "not_support": "high_group_error_rate <= comparison_group_error_rate",
+        "secondary_evaluation": [
+            "정분류 및 오분류 이미지의 점수 평균 비교",
+            "정분류 및 오분류 이미지의 점수 중앙값 비교",
+            "표본이 충분한 경우 클래스별 비교"
+        ],
+        "interpretation": "두 그룹의 오분류율 비교 결과를 연속적 증가 관계나 인과관계로 확대 해석하지 않음"
+    },
+    "evaluation_metric": {
+        "name": "misclassification_rate",
+        "formula": "(misclassified_count / group_count) * 100",
+        "unit": "%"
+    },
+    "sample_size_policy": {
+        "minimum_group_size": 10,
+        "zero_samples": "비교 불가능",
+        "one_to_nine_samples": "판단 유보",
+        "ten_or_more_samples": "탐색적 비교 수행",
+        "note": "10장은 프로젝트 내부의 탐색적 분석 기준이며 통계적 유의성을 보장하지 않음"
+    },
+    "data_leakage_policy": {
+        "threshold_source": "Train EDA only",
+        "hypothesis_evaluation_split": "validation",
+        "recalculate_thresholds_on_validation": false,
+        "recalculate_class_statistics_on_validation": false,
+        "change_thresholds_due_to_sample_shortage": false,
+        "use_rounded_thresholds": false,
+        "use_test_for_criteria_selection": false,
+        "use_true_class_atypicality_as_model_input": false
+    },
+    "future_decisions": {
+        "training_strategy_for_hypothesis_evaluation": "pending",
+        "seed_aggregation_method": "pending",
+        "decision_timing": "before inspecting misclassification results"
+    }
+}

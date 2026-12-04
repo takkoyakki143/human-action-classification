@@ -1,0 +1,2 @@
+experiment_name,split,epoch,loss,accuracy,macro_precision,macro_recall,macro_f1
+EXP04_padding_320_scratch_s42_44473aadae0d,validation,27,2.007197451591492,0.46875,0.5117882521225544,0.46875,0.4734560517455254

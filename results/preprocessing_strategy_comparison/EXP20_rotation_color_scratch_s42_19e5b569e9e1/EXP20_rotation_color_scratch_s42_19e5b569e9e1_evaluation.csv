@@ -1,0 +1,2 @@
+experiment_name,split,epoch,loss,accuracy,macro_precision,macro_recall,macro_f1
+EXP20_rotation_color_scratch_s42_19e5b569e9e1,validation,28,1.7021734952926635,0.53125,0.564459602897103,0.53125,0.5246572871572872
