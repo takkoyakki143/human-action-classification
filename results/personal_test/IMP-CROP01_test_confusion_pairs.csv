@@ -1,0 +1,31 @@
+true_class,predicted_class,count,rate_of_true_class
+Jumping,Running,48,0.08205128205128205
+Running,Throwing Frisbee,39,0.08609271523178808
+Jumping,Throwing Frisbee,33,0.05641025641025641
+Throwing Frisbee,Running,26,0.08496732026143791
+Jumping,Climbing,13,0.022222222222222223
+Running,Jumping,12,0.026490066225165563
+Throwing Frisbee,Jumping,11,0.03594771241830065
+Jumping,Riding Bike,8,0.013675213675213675
+Shooting Arrow,Jumping,5,0.014619883040935672
+Riding Bike,Rowing Boat,4,0.0069084628670120895
+Riding Bike,Shooting Arrow,3,0.0051813471502590676
+Jumping,Rowing Boat,3,0.005128205128205128
+Riding Bike,Running,3,0.0051813471502590676
+Climbing,Running,3,0.005128205128205128
+Throwing Frisbee,Riding Horse,3,0.00980392156862745
+Shooting Arrow,Throwing Frisbee,3,0.008771929824561403
+Shooting Arrow,Rowing Boat,3,0.008771929824561403
+Running,Climbing,3,0.006622516556291391
+Running,Riding Horse,3,0.006622516556291391
+Running,Riding Bike,3,0.006622516556291391
+Climbing,Jumping,2,0.003418803418803419
+Riding Horse,Riding Bike,2,0.003401360544217687
+Shooting Arrow,Running,2,0.005847953216374269
+Rowing Boat,Running,2,0.00784313725490196
+Riding Bike,Climbing,2,0.0034542314335060447
+Rowing Boat,Shooting Arrow,2,0.00784313725490196
+Throwing Frisbee,Shooting Arrow,2,0.006535947712418301
+Shooting Arrow,Riding Horse,2,0.005847953216374269
+Riding Bike,Jumping,1,0.0017271157167530224
+Shooting Arrow,Climbing,1,0.0029239766081871343

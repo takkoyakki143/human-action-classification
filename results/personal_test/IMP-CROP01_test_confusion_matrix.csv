@@ -1,0 +1,25 @@
+true_class,Climbing,Jumping,Riding Bike,Riding Horse,Rowing Boat,Running,Shooting Arrow,Throwing Frisbee,seed
+Climbing,194,0,0,0,0,1,0,0,42
+Jumping,5,163,3,0,2,15,0,7,42
+Riding Bike,1,0,189,0,1,1,1,0,42
+Riding Horse,0,0,2,194,0,0,0,0,42
+Rowing Boat,0,0,0,0,83,1,1,0,42
+Running,1,4,1,1,0,132,0,12,42
+Shooting Arrow,1,1,0,1,1,1,108,1,42
+Throwing Frisbee,0,2,0,1,0,9,1,89,42
+Climbing,193,1,0,0,0,1,0,0,123
+Jumping,4,160,3,0,1,14,0,13,123
+Riding Bike,0,0,188,0,2,2,1,0,123
+Riding Horse,0,0,0,196,0,0,0,0,123
+Rowing Boat,0,0,0,0,84,0,1,0,123
+Running,1,4,1,1,0,129,0,15,123
+Shooting Arrow,0,1,0,0,1,1,110,1,123
+Throwing Frisbee,0,5,0,1,0,9,0,87,123
+Climbing,193,1,0,0,0,1,0,0,2026
+Jumping,4,157,2,0,0,19,0,13,2026
+Riding Bike,1,1,189,0,1,0,1,0,2026
+Riding Horse,0,0,0,196,0,0,0,0,2026
+Rowing Boat,0,0,0,0,84,1,0,0,2026
+Running,1,4,1,1,0,132,0,12,2026
+Shooting Arrow,0,3,0,1,1,0,108,1,2026
+Throwing Frisbee,0,4,0,1,0,8,1,88,2026

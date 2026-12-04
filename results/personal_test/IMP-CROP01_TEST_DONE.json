@@ -1,0 +1,27 @@
+{
+  "experiment_id": "IMP-CROP01",
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "checkpoints": [
+    "results\\error_based_improvement\\training\\IMP-CROP01_s42_e6bf40bf1808\\best.pt",
+    "results\\error_based_improvement\\training\\IMP-CROP01_s123_4e857018d645\\best.pt",
+    "results\\error_based_improvement\\training\\IMP-CROP01_s2026_896f942f08fc\\best.pt"
+  ],
+  "preprocessing": {
+    "id": 26,
+    "name": "320_centercrop_flip_color",
+    "size": 320,
+    "resize": "center_crop"
+  },
+  "environment": {
+    "device": "cuda",
+    "gpu_name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "torch_version": "2.10.0+cu128",
+    "cuda_version": "12.8"
+  },
+  "timestamp": "2026-12-04T14:41:59.451244",
+  "note": "팀 최종 모델 확정 후 수행한 개인 참고 평가. 모델 선택·튜닝에 사용하지 않음."
+}
