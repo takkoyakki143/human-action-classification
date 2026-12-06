@@ -1,0 +1,5 @@
+﻿candidate,base,n,mean_diff,min_diff_rule,win,tie,loss,passed
+mark_fr,res448,3,0.017660854117762526,0.01,3,0,0,True
+inset_fr,res448,3,0.03140468371525059,0.01,3,0,0,True
+combo_mark_inset,res448,3,0.03351854207910895,0.01,3,0,0,True
+combo_mark_inset,inset_fr,3,0.0021138583638583563,0.01,1,2,0,False

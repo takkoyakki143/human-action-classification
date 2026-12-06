@@ -1,0 +1,2 @@
+experiment_name,split,epoch,loss,accuracy,macro_precision,macro_recall,macro_f1
+EXP09_scaling_feature_extraction_s42_ba7576f24304,validation,17,0.4090729892253876,0.8875,0.8917499554109461,0.8875,0.883283914029033

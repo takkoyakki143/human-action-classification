@@ -1,0 +1,2 @@
+experiment_name,split,epoch,loss,accuracy,macro_precision,macro_recall,macro_f1
+ft03_res320_s8763,validation,2,0.3240222007036209,0.91875,0.9296630520895226,0.91875,0.9187644287378329

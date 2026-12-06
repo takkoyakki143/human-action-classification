@@ -1,0 +1,2 @@
+experiment_name,split,epoch,loss,accuracy,macro_precision,macro_recall,macro_f1
+EXP10_brightness_scratch_s42_e4cf7b928be4,validation,25,1.8374958515167237,0.54375,0.5677732683982684,0.54375,0.5284459901939522

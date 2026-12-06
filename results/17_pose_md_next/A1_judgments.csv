@@ -1,0 +1,4 @@
+﻿candidate,base,which,n,mean_diff,std_base,win,tie,loss,passed
+ctrl_md30,res448_ctrl,main,8,-0.0012777495075706746,0.006933815444857572,4,1,3,False
+md30,ctrl_md30,main,8,0.02016999673449428,0.006552483516579061,8,0,0,True
+md30,res448_ctrl,main,8,0.018892247226923606,0.006933815444857572,8,0,0,True

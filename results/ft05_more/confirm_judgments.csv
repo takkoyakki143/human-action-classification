@@ -1,0 +1,2 @@
+﻿candidate,n,mean_diff,std_ctrl,win,tie,loss,passed
+res448,5,0.012151946229047472,0.0045285499508635856,5,0,0,True

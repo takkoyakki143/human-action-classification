@@ -1,0 +1,4 @@
+﻿candidate,base,n,mean_diff,std_base,win,tie,loss,passed
+pose_concat,res448_ctrl,8,0.0011991090135215071,0.006933815444857572,5,0,3,False
+pose_branch,res448_ctrl,8,0.004235162872096049,0.006933815444857572,6,0,2,False
+pose_branch,pose_concat,8,0.0030360538585745417,0.006706340839437787,5,0,3,False

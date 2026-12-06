@@ -1,0 +1,2 @@
+experiment_name,split,epoch,loss,accuracy,macro_precision,macro_recall,macro_f1
+EXP10_brightness_feature_extraction_s42_f18a5f94bdf7,validation,19,0.42084612846374514,0.875,0.8863187799043062,0.875,0.8698510141527969

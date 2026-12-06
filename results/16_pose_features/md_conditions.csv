@@ -1,0 +1,2 @@
+﻿exp,desc,base,img_drop,img_size,epochs,trainable,lrs
+pose_branch_md,가지 추가 + 사진 가리기 30%,pose_branch,0.3,448,30,layer4+fc+pose_mlp,"{""layer4"": 0.0003, ""fc"": 0.001, ""pose_mlp"": 0.001}"

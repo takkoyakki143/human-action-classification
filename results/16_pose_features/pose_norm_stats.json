@@ -1,0 +1,28 @@
+{
+  "mean": {
+    "wrist_above_head": -0.20386996621790218,
+    "ankle_height_diff": 0.08669538254531613,
+    "knee_angle_mean": 133.79707692254226,
+    "knee_angle_diff": 29.24854480719341,
+    "elbow_angle_mean": 124.19988478238065
+  },
+  "std": {
+    "wrist_above_head": 0.19433420409314947,
+    "ankle_height_diff": 0.08568249812446017,
+    "knee_angle_mean": 39.17328732018556,
+    "knee_angle_diff": 31.142721289854713,
+    "elbow_angle_mean": 37.92074630563229
+  },
+  "columns": [
+    "wrist_above_head",
+    "ankle_height_diff",
+    "knee_angle_mean",
+    "knee_angle_diff",
+    "elbow_angle_mean",
+    "wrist_above_head_missing",
+    "ankle_height_diff_missing",
+    "knee_angle_mean_missing",
+    "knee_angle_diff_missing",
+    "elbow_angle_mean_missing"
+  ]
+}

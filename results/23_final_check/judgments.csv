@@ -1,0 +1,4 @@
+﻿step,candidate,ref,f1_diff_mean,f1_diffs,val_loss_change_mean,val_loss_wins,noninferior,loss_ok,passed
+1,inset_flip,inset,0.004505517992360097,"[0.0002, -0.0, 0.0133]",-0.04515572916966099,3,True,False,False
+3,inset_color,inset,-0.0024976778803394253,"[-0.0005, 0.0, -0.007]",-0.01134553178638826,2,True,False,False
+3,inset_affine,inset,0.0002800152110165044,"[-0.0124, -0.0, 0.0133]",0.11377252144170284,0,True,False,False

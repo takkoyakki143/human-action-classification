@@ -1,0 +1,11 @@
+image_id,no,true_class,main_pred,base,flip,scale,erase,res320
+s40_e2709cc33291158aec9b,#1,Jumping,Throwing Frisbee,0,1,2,0,1
+s40_6a57733cf098a8d69fa7,#2,Running,Riding Bike,0,0,0,0,0
+s40_095e4ae395f5b0a66a65,#3,Running,Jumping,0,0,0,0,0
+s40_7d86e38dedf2410e2847,#4,Running,Jumping,0,0,0,1,0
+s40_f19bbfc4498a1929c0a3,#5,Running,Jumping,0,1,2,0,1
+s40_7c7994ed193a3535ddc3,#6,Running,Throwing Frisbee,0,2,0,1,0
+s40_6e58f8b80c338761eae5,#7,Throwing Frisbee,Shooting Arrow,0,0,0,0,0
+s40_029af1e3d7b9729f517c,#8,Throwing Frisbee,Running,0,0,0,0,0
+s40_f15ed94d85c5aecd8d69,#9,Throwing Frisbee,Riding Horse,0,0,0,1,0
+s40_d1d1175e26edf4a368a2,#10,Throwing Frisbee,Jumping,0,0,2,0,0

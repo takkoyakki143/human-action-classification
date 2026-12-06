@@ -1,0 +1,2 @@
+experiment_name,split,epoch,loss,accuracy,macro_precision,macro_recall,macro_f1
+EXP06_rotation10_feature_extraction_s42_8b35d63bfd8d,validation,29,0.3877752751111984,0.8875,0.8890202490745969,0.8875,0.8838702260765189

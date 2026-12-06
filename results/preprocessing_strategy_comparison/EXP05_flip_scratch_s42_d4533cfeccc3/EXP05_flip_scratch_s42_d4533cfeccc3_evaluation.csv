@@ -1,0 +1,2 @@
+experiment_name,split,epoch,loss,accuracy,macro_precision,macro_recall,macro_f1
+EXP05_flip_scratch_s42_d4533cfeccc3,validation,17,1.9654539823532104,0.51875,0.5403802341981689,0.51875,0.5015207490893598

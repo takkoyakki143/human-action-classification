@@ -1,0 +1,93 @@
+{
+  "final_exp": "sgd",
+  "desc": "SGD 모멘텀 마지막 Epoch",
+  "structure": "serial: detectors → inset transform → ResNet18 (fc 512→8)",
+  "config": {
+    "model": "resnet18",
+    "variant": "inset",
+    "augs": [],
+    "trainable": [
+      "layer4",
+      "fc"
+    ],
+    "epochs": 30,
+    "img_size": 448,
+    "optimizer": "sgd",
+    "lrs": {
+      "layer4": 0.01,
+      "fc": 0.01
+    },
+    "momentum": 0.9,
+    "inset_thresh": 0.5,
+    "inset_size_448": 160,
+    "inset_context": 1.6,
+    "inset_border_448": 3
+  },
+  "swa": {
+    "used": false
+  },
+  "augs_train_only": [],
+  "weights_seed42": "c:\\Users\\power\\Documents\\human-action-classification\\results\\23_3_sgd_swa\\main\\sgd\\model_seed42.pt",
+  "final_train_seed": 42,
+  "train_data": "Train 640장 (Val 160장으로 검증)",
+  "val_f1_seed42": 0.9614804402914159,
+  "val_f1_mean": 0.963548735538951,
+  "val_loss_mean": 0.1794000913699468,
+  "cv": {
+    "oof_f1_final": 0.945269444073927,
+    "oof_f1_inset": 0.9389049718896898,
+    "oof_f1_sgd": 0.945269444073927,
+    "fold_wins": 5,
+    "fold_ties": 0,
+    "cv_pass": true,
+    "rule": "640장 Macro F1 차이 > 0 AND F1 4/5겹 이상 승리 (22번 규칙)"
+  },
+  "decision_history": "23-3번: SGD는 과적합 완화 기준(Val Loss 3승 0패 & 5%↓) 미달, Val F1은 3 seed 모두 inset보다 높음(+0.0147). 결과를 본 뒤의 관찰이므로 24번에서 22번 교차검증 규칙으로 사후 확인 → 통과하여 SGD로 변경.",
+  "frisbee_detector": {
+    "model": "fasterrcnn_resnet50_fpn_v2",
+    "weights": "COCO_V1",
+    "label": "frisbee",
+    "box_score_thresh": 0.01,
+    "inset_thresh": 0.5
+  },
+  "person_detector": {
+    "model": "keypointrcnn (16번 설정)",
+    "person_score_thresh": 0.5,
+    "pick": "highest score person",
+    "use": "확대 창 구석 고르기"
+  },
+  "inset": {
+    "size_448": 160,
+    "context": 1.6,
+    "border_448": 3,
+    "color": [
+      0,
+      255,
+      255
+    ],
+    "corner_rule": "원반(+여유)·사람 상자를 가장 적게 가리는 구석, 같으면 검은 여백 쪽, 그다음 TR→TL→BR→BL"
+  },
+  "preprocess": {
+    "img_size": 448,
+    "letterbox_fill": [
+      0,
+      0,
+      0
+    ],
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "test_aug": null
+  },
+  "pose_ms_per_img": 73.7478323749383,
+  "obj_ms_per_img": 83.67705562501214,
+  "analysis_source": "24_sgd_cv",
+  "note": "25번: Test 1,231장에 같은 검출 모델·기준·inset 변환을 적용하고, 이 가중치로 한 번만 평가"
+}

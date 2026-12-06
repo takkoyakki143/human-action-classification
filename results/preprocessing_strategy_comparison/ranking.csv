@@ -1,0 +1,13 @@
+training_strategy,experiment_id,preprocessing_name,macro_f1,f1_std,delta_f1_pp,seeds
+feature_extraction,8,translation,0.8905215074571806,,,1
+feature_extraction,5,flip,0.8897128886076535,,,1
+feature_extraction,6,rotation10,0.8838702260765189,,,1
+feature_extraction,9,scaling,0.883283914029033,,,1
+feature_extraction,7,rotation20,0.8791899255715045,,,1
+feature_extraction,10,brightness,0.8698510141527969,,,1
+scratch,6,rotation10,0.5896951099020926,,,1
+scratch,9,scaling,0.5839474358006335,,,1
+scratch,7,rotation20,0.5460189796742496,,,1
+scratch,10,brightness,0.5284459901939522,,,1
+scratch,8,translation,0.5261519623810382,,,1
+scratch,5,flip,0.5015207490893598,,,1

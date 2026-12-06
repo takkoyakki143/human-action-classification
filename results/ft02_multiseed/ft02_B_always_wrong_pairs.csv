@@ -1,0 +1,9 @@
+true_class,main_pred,사진 수
+Running,Jumping,3
+Jumping,Throwing Frisbee,1
+Running,Riding Bike,1
+Running,Throwing Frisbee,1
+Throwing Frisbee,Jumping,1
+Throwing Frisbee,Riding Horse,1
+Throwing Frisbee,Running,1
+Throwing Frisbee,Shooting Arrow,1

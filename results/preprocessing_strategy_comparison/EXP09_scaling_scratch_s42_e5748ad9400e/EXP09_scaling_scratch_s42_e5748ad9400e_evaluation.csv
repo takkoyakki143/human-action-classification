@@ -1,0 +1,2 @@
+experiment_name,split,epoch,loss,accuracy,macro_precision,macro_recall,macro_f1
+EXP09_scaling_scratch_s42_e5748ad9400e,validation,25,1.8448265075683594,0.58125,0.6176696627647714,0.58125,0.5839474358006335

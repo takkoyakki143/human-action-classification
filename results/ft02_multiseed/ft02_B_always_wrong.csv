@@ -1,0 +1,11 @@
+image_id,true_class,main_pred,preds_by_seed,same_wrong_pred,mean_true_prob,mean_confidence,width,height,source_filename,image_path
+s40_e2709cc33291158aec9b,Jumping,Throwing Frisbee,Throwing Frisbee / Throwing Frisbee / Throwing Frisbee,True,0.15640679995218912,0.6481488347053528,300,451,jumping_230.jpg,images/val/s40_e2709cc33291158aec9b.jpg
+s40_6a57733cf098a8d69fa7,Running,Riding Bike,Riding Bike / Riding Bike / Riding Bike,True,0.0037419579457491636,0.864280084768931,409,300,running_214.jpg,images/val/s40_6a57733cf098a8d69fa7.jpg
+s40_095e4ae395f5b0a66a65,Running,Jumping,Jumping / Jumping / Climbing,False,0.03262435629342993,0.4587892492612203,415,300,running_055.jpg,images/val/s40_095e4ae395f5b0a66a65.jpg
+s40_7d86e38dedf2410e2847,Running,Jumping,Jumping / Jumping / Jumping,True,0.09849699462453525,0.7764073808987936,300,400,running_213.jpg,images/val/s40_7d86e38dedf2410e2847.jpg
+s40_f19bbfc4498a1929c0a3,Running,Jumping,Jumping / Throwing Frisbee / Jumping,False,0.14836728324492773,0.6445228258768717,437,300,running_223.jpg,images/val/s40_f19bbfc4498a1929c0a3.jpg
+s40_7c7994ed193a3535ddc3,Running,Throwing Frisbee,Throwing Frisbee / Throwing Frisbee / Throwing Frisbee,True,0.20709408074617386,0.7391957640647888,460,300,running_108.jpg,images/val/s40_7c7994ed193a3535ddc3.jpg
+s40_6e58f8b80c338761eae5,Throwing Frisbee,Shooting Arrow,Shooting Arrow / Shooting Arrow / Shooting Arrow,True,0.005168346067269643,0.8711836338043213,814,400,throwing_frisby_067.jpg,images/val/s40_6e58f8b80c338761eae5.jpg
+s40_029af1e3d7b9729f517c,Throwing Frisbee,Running,Running / Running / Running,True,0.043703801309069,0.9355694254239401,200,300,throwing_frisby_138.jpg,images/val/s40_029af1e3d7b9729f517c.jpg
+s40_f15ed94d85c5aecd8d69,Throwing Frisbee,Riding Horse,Riding Horse / Jumping / Riding Horse,False,0.06765222549438477,0.3051450351874034,800,600,throwing_frisby_024.jpg,images/val/s40_f15ed94d85c5aecd8d69.jpg
+s40_d1d1175e26edf4a368a2,Throwing Frisbee,Jumping,Jumping / Jumping / Jumping,True,0.10309479385614395,0.6308394769827524,400,300,throwing_frisby_050.jpg,images/val/s40_d1d1175e26edf4a368a2.jpg

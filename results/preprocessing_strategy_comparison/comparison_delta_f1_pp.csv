@@ -1,0 +1,7 @@
+experiment_id,preprocessing_name,scratch,feature_extraction,fine_tuning
+5,flip,,,
+6,rotation10,,,
+7,rotation20,,,
+8,translation,,,
+9,scaling,,,
+10,brightness,,,

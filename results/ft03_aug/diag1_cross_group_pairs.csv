@@ -1,0 +1,10 @@
+true,pred,횟수 (8 seed 합계)
+Running,Riding Bike,9
+Shooting Arrow,Throwing Frisbee,7
+Throwing Frisbee,Shooting Arrow,5
+Jumping,Shooting Arrow,5
+Jumping,Riding Bike,4
+Running,Riding Horse,2
+Riding Horse,Jumping,2
+Running,Climbing,1
+Running,Shooting Arrow,1

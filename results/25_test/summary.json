@@ -1,0 +1,147 @@
+{
+  "final_model": {
+    "exp": "sgd",
+    "desc": "SGD 모멘텀 마지막 Epoch",
+    "weights": "results\\23_3_sgd_swa\\main\\sgd\\model_seed42.pt",
+    "weights_sha256": "bdc9a9560bff79680013f037ce285603ac087c0df665aaaa70d8573e328c64be",
+    "structure": "serial: detectors → inset transform → ResNet18 (fc 512→8)"
+  },
+  "evaluated_at": "2026-12-04T14:25:06",
+  "val_check": {
+    "val_f1": 0.9614804402914159,
+    "expected": 0.9614804402914159
+  },
+  "test": {
+    "macro_f1": 0.9378953935817627,
+    "accuracy": 0.9390739236393176,
+    "macro_precision": 0.9370774058148483,
+    "macro_recall": 0.9388820052126541,
+    "weighted_f1": 0.9388004515072471,
+    "n": 1231,
+    "n_errors": 75,
+    "macro_f1_ci95": [
+      0.9231031544184292,
+      0.9519759257513624
+    ]
+  },
+  "test_class_counts": {
+    "climbing": 195,
+    "jumping": 195,
+    "riding_a_bike": 193,
+    "riding_a_horse": 196,
+    "rowing_a_boat": 85,
+    "running": 151,
+    "shooting_an_arrow": 114,
+    "throwing_frisby": 102
+  },
+  "test_imbalance_ratio": 2.3058823529411763,
+  "per_class": {
+    "climbing": {
+      "precision": 0.9695431472081218,
+      "recall": 0.9794871794871794,
+      "f1": 0.9744897959183674,
+      "support": 195
+    },
+    "jumping": {
+      "precision": 0.8829787234042553,
+      "recall": 0.8512820512820513,
+      "f1": 0.8668407310704961,
+      "support": 195
+    },
+    "riding_a_bike": {
+      "precision": 0.9844559585492227,
+      "recall": 0.9844559585492227,
+      "f1": 0.9844559585492227,
+      "support": 193
+    },
+    "riding_a_horse": {
+      "precision": 0.9798994974874372,
+      "recall": 0.9948979591836735,
+      "f1": 0.9873417721518988,
+      "support": 196
+    },
+    "rowing_a_boat": {
+      "precision": 0.9534883720930233,
+      "recall": 0.9647058823529412,
+      "f1": 0.9590643274853801,
+      "support": 85
+    },
+    "running": {
+      "precision": 0.847682119205298,
+      "recall": 0.847682119205298,
+      "f1": 0.847682119205298,
+      "support": 151
+    },
+    "shooting_an_arrow": {
+      "precision": 0.9642857142857143,
+      "recall": 0.9473684210526315,
+      "f1": 0.9557522123893806,
+      "support": 114
+    },
+    "throwing_frisby": {
+      "precision": 0.9142857142857143,
+      "recall": 0.9411764705882353,
+      "f1": 0.927536231884058,
+      "support": 102
+    }
+  },
+  "detector": {
+    "frisbee_detect_rate": 0.9313725490196079,
+    "false_inset_rate": 0.011514614703277236,
+    "frisbee_missed_wrong": 3,
+    "false_inset_to_frisbee": 4,
+    "detector_related_errors": 7,
+    "total_errors": 75
+  },
+  "top_confusions": [
+    {
+      "true_short": "jump",
+      "pred_short": "run",
+      "n": 18,
+      "share_of_errors": 0.24
+    },
+    {
+      "true_short": "run",
+      "pred_short": "jump",
+      "n": 14,
+      "share_of_errors": 0.18666666666666668
+    },
+    {
+      "true_short": "run",
+      "pred_short": "frisbee",
+      "n": 7,
+      "share_of_errors": 0.09333333333333334
+    },
+    {
+      "true_short": "jump",
+      "pred_short": "climb",
+      "n": 5,
+      "share_of_errors": 0.06666666666666667
+    },
+    {
+      "true_short": "climb",
+      "pred_short": "jump",
+      "n": 3,
+      "share_of_errors": 0.04
+    }
+  ],
+  "val_vs_test": {
+    "val_macro_f1": 0.9614804402914159,
+    "test_macro_f1": 0.9378953935817627,
+    "diff": -0.023585046709653223
+  },
+  "cost_ms": {
+    "total": 621.5871710078314,
+    "detector_share": 0.9914345220044758,
+    "person_ms_mean": 272.5128344434212,
+    "person_ms_median": 69.30020000436343,
+    "frisbee_ms_mean": 343.75014532884256,
+    "frisbee_ms_median": 81.61669999390142,
+    "inset_transform_ms": 2.9207912266517706,
+    "classify_ms_batch64": 2.563675792026655,
+    "classify_ms_batch1": 2.4034000089159235,
+    "ref_person_ms_trainval": 73.7478323749383,
+    "ref_frisbee_ms_trainval": 83.67705562501214,
+    "device": "NVIDIA GeForce RTX 5060 Laptop GPU"
+  }
+}

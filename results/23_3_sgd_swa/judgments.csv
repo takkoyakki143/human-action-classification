@@ -1,0 +1,4 @@
+﻿candidate,ref,f1_diff_mean,f1_diffs,val_loss_change_mean,val_loss_wins,noninferior,loss_ok,passed
+inset_swa,inset,-0.0022193411302883583,"[-0.0064, 0.0005, -0.0008]",-0.008391542882836061,1,True,False,False
+sgd,inset,0.014676231596963296,"[0.0129, 0.0123, 0.0188]",-0.0032022572750706607,2,True,False,False
+sgd_swa,inset,0.012472578230519246,"[0.0129, 0.0123, 0.0122]",-0.007199994532908959,2,True,False,False

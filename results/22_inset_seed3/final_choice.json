@@ -1,0 +1,76 @@
+{
+  "final_exp": "inset_fr",
+  "base": "res448",
+  "structure": "serial: detectors → image transform → ResNet18 (fc 512→8)",
+  "config": {
+    "model": "resnet18",
+    "variant": "inset",
+    "trainable": [
+      "layer4",
+      "fc"
+    ],
+    "lrs": {
+      "layer4": 0.0003,
+      "fc": 0.001
+    },
+    "epochs": 30,
+    "img_size": 448,
+    "mark_thresh": null,
+    "mark_width_448": null,
+    "inset_thresh": 0.5,
+    "inset_size_448": 160,
+    "inset_context": 1.6,
+    "inset_border_448": 3,
+    "desc": "검출된 원반 확대 창(inset)을 구석에 붙임"
+  },
+  "variant": "inset",
+  "uses_frisbee_detector": true,
+  "uses_person_detector": true,
+  "frisbee_detector": {
+    "model": "fasterrcnn_resnet50_fpn_v2",
+    "weights": "COCO_V1",
+    "label": "frisbee",
+    "box_score_thresh": 0.01,
+    "mark_thresh": 0.5,
+    "inset_thresh": 0.5
+  },
+  "person_detector": {
+    "model": "keypointrcnn (16번 설정)",
+    "person_score_thresh": 0.5,
+    "pick": "highest score person"
+  },
+  "mark_color": [
+    0,
+    255,
+    255
+  ],
+  "mark_width_448": 3,
+  "inset_size_448": 160,
+  "inset_context": 1.6,
+  "inset_border_448": 3,
+  "inset_color": [
+    0,
+    255,
+    255
+  ],
+  "inset_corner_rule": "원반+사람 상자를 가장 적게 가리는 구석, 같으면 검은 여백 쪽, 그다음 TR→TL→BR→BL",
+  "pose_ms_per_img": 73.7478323749383,
+  "obj_ms_per_img": 83.67705562501214,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "judge_rule": "3승 0패 AND 평균 차이 ≥ 0.01",
+  "cv_rule": "seed [42], 5겹: 640장 전체 Macro F1 차이 > 0 AND 4겹 이상 승리",
+  "rule_change_note": "22번부터 팀 공통 seed 42/43/44와 위 판정 규칙으로 변경(결과 보기 전에 고정). 21번까지는 8 seed(697 등) + 새 seed 5개 재확인 + 교차검증 규칙. mark_fr는 21번 옛 규칙에서 재확인 탈락했고, 22번에서 새 규칙으로 재평가함.",
+  "n_candidates_tested_vs_res448": 2,
+  "passed_main": [
+    "mark_fr",
+    "inset_fr"
+  ],
+  "combo": "combo_mark_inset",
+  "cv_candidate": "inset_fr",
+  "cv_pass": true,
+  "note": "Test 최종 학습 seed는 42로 미리 고정. Test에도 같은 검출 모델·기준·변환을 한 번만 적용"
+}

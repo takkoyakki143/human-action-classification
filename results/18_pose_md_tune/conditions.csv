@@ -1,0 +1,7 @@
+﻿exp,desc,fusion,img_size,epochs,batch,optimizer,trainable,lr_layer4,lr_pose_mlp,lr_fc,pose_dim,pose_hidden,pose_layers,pose_params,fc_params
+res448_ctrl,"대조군 res448 (15번, 참고용)",none,448,30,32,Adam,layer4+fc,0.0003,,0.001,0,0,0,0,4104
+md30,"pose_branch_md (16번, 기준)",branch@md0.3,448,30,32,Adam,layer4+fc+pose_mlp,0.0003,0.001,0.001,10,16,1,176,4232
+md30_fc3e-4,md30 + fc 학습률 3e-4,branch@md0.3,448,30,32,Adam,layer4+fc+pose_mlp,0.0003,0.001,0.0003,10,16,1,176,4232
+md30_fc3e-3,md30 + fc 학습률 3e-3,branch@md0.3,448,30,32,Adam,layer4+fc+pose_mlp,0.0003,0.001,0.003,10,16,1,176,4232
+md30_h32,md30 + 포즈 신경망 뉴런 32,branch@md0.3,448,30,32,Adam,layer4+fc+pose_mlp,0.0003,0.001,0.001,10,32,1,352,4360
+md30_2layer,md30 + 포즈 신경망 2층,branch@md0.3,448,30,32,Adam,layer4+fc+pose_mlp,0.0003,0.001,0.001,10,16,2,448,4232

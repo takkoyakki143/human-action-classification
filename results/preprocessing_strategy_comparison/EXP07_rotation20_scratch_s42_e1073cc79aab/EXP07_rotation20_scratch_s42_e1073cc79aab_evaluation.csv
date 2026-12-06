@@ -1,0 +1,2 @@
+experiment_name,split,epoch,loss,accuracy,macro_precision,macro_recall,macro_f1
+EXP07_rotation20_scratch_s42_e1073cc79aab,validation,25,1.6412330865859985,0.55625,0.5518162393162394,0.55625,0.5460189796742496

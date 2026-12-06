@@ -1,0 +1,17 @@
+image_id,group,true_class,y_true,preds_by_seed,image_path
+s40_e2709cc33291158aec9b,wrong #1,Jumping,1,Throwing Frisbee / Throwing Frisbee / Throwing Frisbee,images/val/s40_e2709cc33291158aec9b.jpg
+s40_6a57733cf098a8d69fa7,wrong #2,Running,5,Riding Bike / Riding Bike / Riding Bike,images/val/s40_6a57733cf098a8d69fa7.jpg
+s40_095e4ae395f5b0a66a65,wrong #3,Running,5,Jumping / Jumping / Climbing,images/val/s40_095e4ae395f5b0a66a65.jpg
+s40_7d86e38dedf2410e2847,wrong #4,Running,5,Jumping / Jumping / Jumping,images/val/s40_7d86e38dedf2410e2847.jpg
+s40_f19bbfc4498a1929c0a3,wrong #5,Running,5,Jumping / Throwing Frisbee / Jumping,images/val/s40_f19bbfc4498a1929c0a3.jpg
+s40_7c7994ed193a3535ddc3,wrong #6,Running,5,Throwing Frisbee / Throwing Frisbee / Throwing Frisbee,images/val/s40_7c7994ed193a3535ddc3.jpg
+s40_6e58f8b80c338761eae5,wrong #7,Throwing Frisbee,7,Shooting Arrow / Shooting Arrow / Shooting Arrow,images/val/s40_6e58f8b80c338761eae5.jpg
+s40_029af1e3d7b9729f517c,wrong #8,Throwing Frisbee,7,Running / Running / Running,images/val/s40_029af1e3d7b9729f517c.jpg
+s40_f15ed94d85c5aecd8d69,wrong #9,Throwing Frisbee,7,Riding Horse / Jumping / Riding Horse,images/val/s40_f15ed94d85c5aecd8d69.jpg
+s40_d1d1175e26edf4a368a2,wrong #10,Throwing Frisbee,7,Jumping / Jumping / Jumping,images/val/s40_d1d1175e26edf4a368a2.jpg
+s40_7efa6b8e74daf839cf70,correct Running,Running,5,Running / Running / Running,images/val/s40_7efa6b8e74daf839cf70.jpg
+s40_6889bbb7cecad7b3385b,correct Running,Running,5,Running / Running / Running,images/val/s40_6889bbb7cecad7b3385b.jpg
+s40_19ce03e123d5e52fdaa1,correct Throwing Frisbee,Throwing Frisbee,7,Throwing Frisbee / Throwing Frisbee / Throwing Frisbee,images/val/s40_19ce03e123d5e52fdaa1.jpg
+s40_9bfdfaf8f6c318e97e31,correct Throwing Frisbee,Throwing Frisbee,7,Throwing Frisbee / Throwing Frisbee / Throwing Frisbee,images/val/s40_9bfdfaf8f6c318e97e31.jpg
+s40_1d13218e9f7091f78bab,correct Jumping,Jumping,1,Jumping / Jumping / Jumping,images/val/s40_1d13218e9f7091f78bab.jpg
+s40_7ec1b912dd51dd0717c6,correct Jumping,Jumping,1,Jumping / Jumping / Jumping,images/val/s40_7ec1b912dd51dd0717c6.jpg

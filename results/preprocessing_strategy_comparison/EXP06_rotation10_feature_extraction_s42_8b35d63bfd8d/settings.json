@@ -1,0 +1,27 @@
+{
+  "config": {
+    "id": 6,
+    "name": "rotation10",
+    "size": 224,
+    "resize": "pad",
+    "aug": [
+      "rot10"
+    ]
+  },
+  "strategy": "feature_extraction",
+  "seed": 42,
+  "epochs": 30,
+  "batch_size": 32,
+  "lr": 0.001,
+  "backbone_lr": 0.0001,
+  "weight_decay": 0.0,
+  "torch_version": "2.10.0+cu128",
+  "transform_source": "def build_transform(cfg, train=False):\n    size = cfg[\"size\"]\n    aug = cfg[\"aug\"] if train else []\n    if \"rrc\" in aug:\n        ops = [T.RandomResizedCrop(size, scale=(0.8, 1.0), ratio=(0.85, 1.18))]\n    elif cfg[\"resize\"] == \"pad\":\n        ops = [T.Lambda(partial(resize_with_padding, size=size))]\n    elif cfg[\"resize\"] == \"direct\":\n        ops = [T.Resize((size, size))]\n    elif cfg[\"resize\"] == \"crop\":\n        ops = [T.Resize(round(size * 256 / 224)), T.CenterCrop(size)]\n    else:\n        raise ValueError(cfg[\"resize\"])\n\n    choices = {\n        \"flip\": T.RandomHorizontalFlip(p=0.5),\n        \"rot10\": T.RandomRotation(10, fill=PADDING_COLOR),\n        \"rot20\": T.RandomRotation(20, fill=PADDING_COLOR),\n        \"translate\": T.RandomAffine(0, translate=(0.1, 0.1), fill=PADDING_COLOR),\n        \"scale\": T.RandomAffine(0, scale=(0.9, 1.1), fill=PADDING_COLOR),\n        \"brightness\": T.ColorJitter(brightness=0.2),\n        \"contrast\": T.ColorJitter(contrast=0.2),\n        \"saturation\": T.ColorJitter(saturation=0.2),\n        \"color\": T.ColorJitter(brightness=0.2, contrast=0.2, saturation=0.2, hue=0.02),\n        \"blur\": T.RandomApply([T.GaussianBlur(3, sigma=(0.1, 1.0))], p=0.3),\n    }\n    ops.extend(choices[a] for a in aug if a not in (\"rrc\", \"erase\"))\n    ops.extend([T.ToTensor(), T.Normalize(MEAN, STD)])\n    if \"erase\" in aug:\n        ops.append(T.RandomErasing(p=0.25, scale=(0.02, 0.1), value=0))\n    return T.Compose(ops)\n",
+  "model_source": "def make_model(strategy):\n    if strategy not in (\"scratch\", \"feature_extraction\", \"fine_tuning\"):\n        raise ValueError(strategy)\n    weights = None if strategy == \"scratch\" else ResNet18_Weights.IMAGENET1K_V1\n    model = resnet18(weights=weights)\n    if strategy == \"feature_extraction\":\n        for p in model.parameters():\n            p.requires_grad = False\n    model.fc = nn.Linear(model.fc.in_features, NUM_CLASSES)\n    model = model.to(DEVICE)\n    if strategy == \"fine_tuning\":\n        groups = [{\"params\": [p for name,p in model.named_parameters() if not name.startswith(\"fc.\")], \"lr\": BACKBONE_LR},\n                  {\"params\": model.fc.parameters(), \"lr\": LR}]\n    else:\n        groups = [p for p in model.parameters() if p.requires_grad]\n    optimizer = torch.optim.Adam(groups, lr=LR, weight_decay=WEIGHT_DECAY)\n    return model, optimizer, strategy == \"feature_extraction\"\n",
+  "source_hashes": {
+    "preprocessing.py": "2fd574b9eceae09709c75e55f00310d352a0e5169143525c2d122d4642a488d2",
+    "training.py": "3a063c5c4ef06cc7beb96f19ddb42a166614599808885908fefb8a0869e21cb0",
+    "evaluation.py": "893643080c741e730e844c48d48385186c01ae08071a246f9f5d6bfafea2783f"
+  },
+  "metadata_hash": "893167f3ca78db9e0709972904f0b026911d518414aac87fdb1eca12f29b3f0e"
+}

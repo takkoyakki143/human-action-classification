@@ -1,0 +1,2 @@
+experiment_name,split,epoch,loss,accuracy,macro_precision,macro_recall,macro_f1
+EXP08_translation_scratch_s42_b2872b70da82,validation,23,1.764862561225891,0.54375,0.5850437537079414,0.54375,0.5261519623810382
