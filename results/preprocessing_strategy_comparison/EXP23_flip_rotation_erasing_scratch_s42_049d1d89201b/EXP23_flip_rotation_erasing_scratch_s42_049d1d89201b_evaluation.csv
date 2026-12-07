@@ -1,0 +1,2 @@
+experiment_name,split,epoch,loss,accuracy,macro_precision,macro_recall,macro_f1
+EXP23_flip_rotation_erasing_scratch_s42_049d1d89201b,validation,28,1.9953020095825196,0.54375,0.5496195144724556,0.54375,0.5310427568356286

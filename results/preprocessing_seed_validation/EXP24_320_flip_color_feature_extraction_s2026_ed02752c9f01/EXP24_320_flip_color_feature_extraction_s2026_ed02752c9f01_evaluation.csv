@@ -1,0 +1,2 @@
+experiment_name,split,epoch,loss,accuracy,macro_precision,macro_recall,macro_f1
+EXP24_320_flip_color_feature_extraction_s2026_ed02752c9f01,validation,17,0.35114794671535493,0.91875,0.9178639934234563,0.91875,0.9144190727677681

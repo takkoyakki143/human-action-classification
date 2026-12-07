@@ -1,0 +1,35 @@
+true_class,predicted_class,count
+Riding Horse,Rowing Boat,7
+Riding Bike,Riding Horse,6
+Throwing Frisbee,Shooting Arrow,6
+Jumping,Running,4
+Jumping,Shooting Arrow,4
+Jumping,Riding Horse,4
+Running,Throwing Frisbee,3
+Shooting Arrow,Riding Horse,3
+Riding Bike,Rowing Boat,3
+Riding Bike,Running,3
+Throwing Frisbee,Running,3
+Shooting Arrow,Throwing Frisbee,3
+Throwing Frisbee,Jumping,2
+Climbing,Riding Horse,2
+Riding Horse,Running,2
+Running,Jumping,2
+Jumping,Throwing Frisbee,2
+Climbing,Running,2
+Running,Rowing Boat,2
+Shooting Arrow,Running,2
+Running,Shooting Arrow,2
+Climbing,Jumping,1
+Riding Bike,Climbing,1
+Climbing,Shooting Arrow,1
+Climbing,Throwing Frisbee,1
+Jumping,Rowing Boat,1
+Riding Horse,Jumping,1
+Riding Horse,Climbing,1
+Riding Bike,Throwing Frisbee,1
+Riding Bike,Shooting Arrow,1
+Running,Riding Horse,1
+Rowing Boat,Shooting Arrow,1
+Shooting Arrow,Climbing,1
+Throwing Frisbee,Rowing Boat,1

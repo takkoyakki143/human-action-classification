@@ -1,0 +1,2 @@
+experiment_name,split,epoch,loss,accuracy,macro_precision,macro_recall,macro_f1
+EXP01_direct_resize_scratch_s42_0b8f0347a31e,validation,15,1.7653326511383056,0.54375,0.5587968318231477,0.54375,0.5387248175177412

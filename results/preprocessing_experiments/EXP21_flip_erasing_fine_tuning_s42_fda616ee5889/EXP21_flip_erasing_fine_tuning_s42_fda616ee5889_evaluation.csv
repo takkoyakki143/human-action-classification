@@ -1,0 +1,2 @@
+experiment_name,split,epoch,loss,accuracy,macro_precision,macro_recall,macro_f1
+EXP21_flip_erasing_fine_tuning_s42_fda616ee5889,validation,10,0.44071843326091764,0.8875,0.891667141338194,0.8875,0.8867873666413462

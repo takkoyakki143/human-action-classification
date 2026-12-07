@@ -1,0 +1,2 @@
+experiment_name,split,epoch,loss,accuracy,macro_precision,macro_recall,macro_f1
+EXP04_padding_320_fine_tuning_s42_c9f82fa82efe,validation,22,0.3472175121307373,0.90625,0.9102001326846527,0.90625,0.9061641118685406

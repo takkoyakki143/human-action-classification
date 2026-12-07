@@ -1,0 +1,2 @@
+experiment_name,split,epoch,loss,accuracy,macro_precision,macro_recall,macro_f1
+EXP11_contrast_fine_tuning_s42_37bf6117c955,validation,4,0.44058831930160525,0.875,0.8812533722316331,0.875,0.8731300386530706

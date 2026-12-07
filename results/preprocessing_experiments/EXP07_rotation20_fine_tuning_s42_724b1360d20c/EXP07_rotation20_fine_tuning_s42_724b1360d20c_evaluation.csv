@@ -1,0 +1,2 @@
+experiment_name,split,epoch,loss,accuracy,macro_precision,macro_recall,macro_f1
+EXP07_rotation20_fine_tuning_s42_724b1360d20c,validation,10,0.4255795329809189,0.8875,0.8944266463259598,0.8875,0.886897121306546

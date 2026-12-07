@@ -1,0 +1,2 @@
+experiment_name,split,epoch,loss,accuracy,macro_precision,macro_recall,macro_f1
+EXP00_baseline_scratch_s42_0ce6666459c4,validation,24,1.874263858795166,0.54375,0.5341318649885584,0.54375,0.5304262698211224

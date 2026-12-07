@@ -1,0 +1,2 @@
+experiment_name,split,epoch,loss,accuracy,macro_precision,macro_recall,macro_f1
+EXP14_blur_fine_tuning_s42_636e634ebaed,validation,4,0.47048664689064024,0.875,0.8849906070881303,0.875,0.8743788931502312
