@@ -167,15 +167,42 @@ if file is not None:
             canvas = paste_inset(canvas, img, plan)
         probs = classify(canvas, clf)
 
+
     top = int(np.argmax(probs))
+
+    # 화면 표시용 원본 이미지 크기 조정
+    display_img = ImageOps.pad(
+        img.copy(),
+        (448, 448),
+        color=(255, 255, 255)
+    )
+
+    # 원본 이미지와 전처리 이미지 비교
     c1, c2 = st.columns(2)
-    c1.image(img, caption="원본 사진")
-    c2.image(canvas, caption="모델 입력 (448×448)")
+
+    c1.image(
+        display_img,
+        caption="원본 이미지",
+        width=350
+    )
+
+    c2.image(
+        canvas,
+        caption="전처리 이미지 (448×448)",
+        width=350
+    )
+
+    # 예측 결과 출력
     st.subheader(f"예측: {CLASS_KO[top]} ({CLASS_NAMES[top]}) · {probs[top]:.1%}")
+
     for i in np.argsort(probs)[::-1]:
         st.progress(float(probs[i]), text=f"{CLASS_KO[i]} ({CLASS_NAMES[i]}) {probs[i]:.1%}")
+
+    # 객체 검출 결과 출력
     info = [f"사람: {'점수 %.2f' % person[0] if person else '못 찾음'}",
             f"원반: {'점수 %.2f' % frisbee[0] if frisbee else '못 찾음 (확대 창 없음)'}"]
+
     if plan is not None:
         info.append(f"확대 창 위치: {CORNER_KO[plan['corner']]}")
+
     st.caption(" · ".join(info))
