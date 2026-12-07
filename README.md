@@ -32,7 +32,7 @@ ResNet18의 학습 전략 4종, 전처리 6종, 입력 해상도 3종을 3개 Se
 
 | 항목 | 내용 |
 |---|---|
-| 기간 | [기간 입력] |
+| 기간 | 2026.11.26 ~ 2026.12.07 |
 | 사용 데이터 | Stanford 40 Actions 중 8개 행동 ([데이터셋 출처](http://vision.stanford.edu/Datasets/40actions.html)) — Yao et al., *Human Action Recognition by Learning Bases of Action Attributes and Parts*, ICCV 2011 |
 | 주요 기술 | Python 3.14, PyTorch 2.10, torchvision 0.25, Ultralytics 8.4 (YOLO-World v2, YOLO11-pose), scikit-learn 1.9, pandas, Matplotlib, seaborn, uv, Jupyter Notebook |
 | 실행 환경 | NVIDIA GeForce RTX 3060 Laptop GPU, CUDA 12.8 |
