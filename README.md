@@ -124,12 +124,25 @@ human-action-classification/
 │   ├── class_counts.csv
 │   └── images/{train,val,test}/
 ├── notebooks/
-│   ├── 01 ~ 10                    # 팀 공통 기준선: EDA, 전처리, 세 학습 방식 비교
-│   ├── 11 ~ 15                    # Fine-tuning 범위, 여러 seed 검증, 증강, 해상도, 과적합 억제
-│   ├── 16 ~ 20                    # 오류 원인 확인: 자세 정보·원반 정보를 붙여 보기
-│   ├── 21 ~ 22                    # 사진을 바꾸는 방식(직렬 구조): 원반 확대 창 → 최종 후보
-│   ├── 23, 23_2, 23_3, 24         # 과적합 최종 점검(증강, L2-SP, SGD·SWA), SGD 교차검증
-│   └── 25_test.ipynb              # Test 단 1회 평가
+│   ├── 01 ~ 10                                        # 팀 공통 기준선: EDA, 전처리, 세 학습 방식 비교
+│   │   # 11번부터는 개인 실험 (파일명 끝 _태상)
+│   ├── 11_finetuning_scope_태상.ipynb                 # Fine-tuning 학습 범위 비교
+│   ├── 12_multiseed_error_analysis_태상.ipynb         # 여러 seed 검증, 오류 분석, Grad-CAM
+│   ├── 13_augmentation_resolution_태상.ipynb          # 오류 분석 기반 증강·해상도 비교
+│   ├── 14_scratch_long_labelsmoothing_layer3_태상.ipynb  # Scratch 장기 학습, Label Smoothing, layer3 확장
+│   ├── 15_epoch_resolution_regularization_태상.ipynb  # Epoch 단축, 해상도 448, 규제
+│   ├── 16_pose_feature_fusion_태상.ipynb              # 오류 원인 확인: 자세 피처 붙이기
+│   ├── 17_pose_fusion_validation_태상.ipynb           # 자세 피처 효과 검증
+│   ├── 18_pose_fusion_tuning_태상.ipynb               # 자세 피처 세부 조정
+│   ├── 19_error_pair_analysis_태상.ipynb              # 남은 오답 쌍 분석
+│   ├── 20_pose_frisbee_features_태상.ipynb            # 자세 피처 추가, 원반 검출
+│   ├── 21_detection_image_transform_태상.ipynb        # 직렬 구조: 검출 → 사진 바꾸기 → ResNet18
+│   ├── 22_frisbee_inset_태상.ipynb                    # 원반 확대 창(inset) → 최종 후보
+│   ├── 23_overfitting_shortcut_check_태상.ipynb       # 약한 증강, 과적합·지름길 점검
+│   ├── 23_2_l2sp_regularization_태상.ipynb            # L2-SP 규제
+│   ├── 23_3_sgd_swa_태상.ipynb                        # SGD(모멘텀)·SWA → 최종 가중치 생성
+│   ├── 24_sgd_cross_validation_태상.ipynb             # SGD 교차검증, 최종 모델 선택
+│   └── 25_final_test_태상.ipynb                       # Test 단 1회 평가
 ├── results/                       # 실험별 폴더: 조건 파일, seed별 결과, 판정표, 검출 결과, 최종 선택(final_choice.json)
 ├── figures/                       # 그래프
 └── outputs/                       # 체크포인트 (Git에 포함하지 않음)
@@ -201,7 +214,7 @@ flowchart LR
 | 공정한 비교 규칙 | 같은 seed끼리 짝지어 비교, 결과를 보기 전에 판정 규칙 고정, 교차검증으로 재확인 | `12` ~ `24`의 판정표 |
 | 오류 분석 | 반복해서 틀리는 사진 찾기, Grad-CAM, 혼동 쌍 집계, 지름길 점검 | `12`, `15`, `19`, `23`, `24` |
 | 개선 실험 | 해상도, 증강, 규제, 자세·원반 정보, 사진 변환, Optimizer | `13` ~ `24` |
-| 최종 평가 | 검출·Val 재현 확인 후 Test 1회 평가, 검출기 관련 오류와 비용 분석 | `25_test` |
+| 최종 평가 | 검출·Val 재현 확인 후 Test 1회 평가, 검출기 관련 오류와 비용 분석 | `25_final_test_태상` |
 
 ## 5. 문제 해결 과정
 
@@ -502,7 +515,7 @@ flowchart LR
 5. **구석 고르기:** 원반 주변과 사람 상자를 가장 덜 가리는 구석을 고릅니다. 비기면 실제 사진을 덜 가리는 구석, 그래도 같으면 오른쪽 위 → 왼쪽 위 → 오른쪽 아래 → 왼쪽 아래 순서.
 6. **정규화:** ImageNet 평균 (0.485, 0.456, 0.406), 표준편차 (0.229, 0.224, 0.225).
 
-구현은 `notebooks/23_final_check.ipynb`의 "2. 검출 결과 + inset 함수" 셀이며, 25번 Test도 이 셀을 그대로 씁니다.
+구현은 `notebooks/23_overfitting_shortcut_check_태상.ipynb`의 "2. 검출 결과 + inset 함수" 셀이며, 25번 Test도 이 셀을 그대로 씁니다.
 
 </details>
 
