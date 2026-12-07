@@ -1,0 +1,2 @@
+experiment_name,split,epoch,loss,accuracy,macro_precision,macro_recall,macro_f1
+fine_tuning_baseline,validation,2,0.49907737970352173,0.86875,0.8771350141086983,0.8687499999999999,0.8659007659007658
