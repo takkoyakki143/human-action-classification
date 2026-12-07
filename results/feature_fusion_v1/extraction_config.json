@@ -1,0 +1,17 @@
+{
+    "object_model": "yolov8s-worldv2.pt",
+    "pose_model": "yolo11n-pose.pt",
+    "object_classes": [
+        "frisbee",
+        "archery bow",
+        "bicycle",
+        "horse",
+        "boat"
+    ],
+    "detect_conf": 0.25,
+    "keypoint_conf": 0.5,
+    "imgsz": 640,
+    "person_selection": "largest_box",
+    "ultralytics_version": "8.4.226",
+    "torch_version": "2.10.0+cu128"
+}

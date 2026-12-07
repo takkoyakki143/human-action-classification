@@ -1,0 +1,11 @@
+﻿check,comparison,overlap_count,result
+image_id,train - val,0,PASS
+image_id,train - test,0,PASS
+image_id,val - test,0,PASS
+image_path,train - val,0,PASS
+image_path,train - test,0,PASS
+image_path,val - test,0,PASS
+group_id,train - val,0,PASS
+group_id,train - test,0,PASS
+group_id,val - test,0,PASS
+SHA256,train - val,0,PASS

@@ -1,0 +1,11 @@
+{
+    "strategy": "feature_extraction",
+    "preprocess": "zoom_crop",
+    "image_size": 320,
+    "epoch_condition": "30",
+    "seeds": [
+        42,
+        123,
+        2026
+    ]
+}

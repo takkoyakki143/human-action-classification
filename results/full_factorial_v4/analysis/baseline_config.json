@@ -1,0 +1,12 @@
+{
+    "strategy": "partial_finetuning",
+    "preprocess": "center_crop",
+    "image_size": 320,
+    "epoch_condition": "15",
+    "seeds": [
+        42,
+        123,
+        2026
+    ],
+    "deployment_seed": 42
+}

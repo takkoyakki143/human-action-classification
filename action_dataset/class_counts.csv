@@ -1,0 +1,9 @@
+﻿target_id,class_name,class_name_ko,train,val,test,total
+0,climbing,등반,80,20,195,295
+1,jumping,점프,80,20,195,295
+2,riding_a_bike,자전거 타기,80,20,193,293
+3,riding_a_horse,승마,80,20,196,296
+4,rowing_a_boat,보트 노 젓기,80,20,85,185
+5,running,달리기,80,20,151,251
+6,shooting_an_arrow,활쏘기,80,20,114,214
+7,throwing_frisby,프리스비 던지기,80,20,102,202
