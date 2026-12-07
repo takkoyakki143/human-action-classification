@@ -1,0 +1,18 @@
+{
+  "evaluated_at": "2026-12-04T14:25:06",
+  "n_test": 1231,
+  "final_exp": "sgd",
+  "weights": "results\\23_3_sgd_swa\\main\\sgd\\model_seed42.pt",
+  "weights_sha256": "bdc9a9560bff79680013f037ce285603ac087c0df665aaaa70d8573e328c64be",
+  "final_choice_sha256": "f9ba443c8e354036c8c085e06026f4fc01480c1fd31ae4ca0d57e895fc1ddda4",
+  "val_f1_check": 0.9614804402914159,
+  "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "torch": "2.10.0+cu128",
+  "torchvision": "0.25.0+cu128",
+  "timing": {
+    "inset_transform_ms": 2.9207912266517706,
+    "classify_ms_batch": 2.563675792026655,
+    "batch": 64
+  },
+  "note": "Test 단 1회 평가. 이 파일이 있으면 25번은 Test를 다시 계산하지 않는다."
+}

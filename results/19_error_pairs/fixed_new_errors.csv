@@ -1,0 +1,9 @@
+﻿split,kind,image_id,true,wrong_as,pair,pose_missing
+val,fixed,s40_2bed7f28812f4c7a35c0,run,horse,horse ↔ run,0
+val,fixed,s40_7d86e38dedf2410e2847,run,jump,jump ↔ run,0
+train_oof,fixed,s40_45224420b5f43e607c9c,run,jump,jump ↔ run,0
+train_oof,fixed,s40_4ef67b5c9a2fc0a3bce8,jump,run,jump ↔ run,3
+train_oof,fixed,s40_da8b2e56b7183ec3d01d,run,jump,jump ↔ run,0
+train_oof,new,s40_31246c74114d97ca7356,run,frisbee,frisbee ↔ run,3
+train_oof,new,s40_3dc75de340fcee38b62c,frisbee,jump,frisbee ↔ jump,0
+train_oof,new,s40_65cc43e103a23fe243d3,run,row,row ↔ run,0

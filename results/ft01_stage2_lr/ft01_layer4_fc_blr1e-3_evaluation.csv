@@ -1,0 +1,2 @@
+experiment_name,split,epoch,loss,accuracy,macro_precision,macro_recall,macro_f1
+ft01_layer4_fc_blr1e-3,validation,7,0.3479895114898682,0.9,0.9066230963729365,0.9,0.8999195911986609

@@ -1,0 +1,2 @@
+experiment_name,split,epoch,loss,accuracy,macro_precision,macro_recall,macro_f1
+ft02_C_s5025,validation,8,0.32391167879104615,0.91875,0.9218823522492001,0.91875,0.9178016741371295

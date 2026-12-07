@@ -1,0 +1,2 @@
+experiment_name,split,epoch,loss,accuracy,macro_precision,macro_recall,macro_f1
+ft03_base_s1712,validation,15,0.36293858885765073,0.88125,0.8835642610313663,0.8812500000000001,0.8793085569401359

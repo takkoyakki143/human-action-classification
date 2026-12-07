@@ -1,0 +1,34 @@
+{
+  "final_exp": "md30",
+  "config": {
+    "fusion": "branch@md0.3",
+    "trainable": [
+      "layer4",
+      "fc",
+      "pose_mlp"
+    ],
+    "lrs": {
+      "layer4": 0.0003,
+      "fc": 0.001,
+      "pose_mlp": 0.001
+    },
+    "img_size": 448,
+    "epochs": 30,
+    "pose_set": "v1",
+    "desc": "pose_branch_md (16번, 새 기준)"
+  },
+  "pose_set_columns": [
+    "wrist_above_head",
+    "ankle_height_diff",
+    "knee_angle_mean",
+    "knee_angle_diff",
+    "elbow_angle_mean"
+  ],
+  "person_score_thresh": 0.5,
+  "kp_score_thresh": 2.0,
+  "pose_standardization": "Train 640장 평균·표준편차 (fit=train)",
+  "pose_ms_per_img": 73.7478323749383,
+  "cv_pass": true,
+  "a1_pose_effect": true,
+  "note": "Test 전에 최종 학습 seed를 미리 정할 것 (Val 최고 seed를 고르지 않기)"
+}

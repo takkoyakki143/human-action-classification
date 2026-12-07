@@ -1,0 +1,5 @@
+﻿exp,desc,init,img_size,epochs,batch,optimizer,trainable,lrs,label_smoothing,augmentation,n_seeds,seeds
+res320_ctrl,대조군: B + 해상도 320 (13번 최종 후보 재실행),imagenet,320,30,32,Adam,layer4+fc,"{""layer4"": 0.0003, ""fc"": 0.001}",0.0,none,8,"[697, 5025, 8763, 1712, 2430, 3941, 7428, 9292]"
+res320_ls,② res320 + Label Smoothing 0.1,imagenet,320,30,32,Adam,layer4+fc,"{""layer4"": 0.0003, ""fc"": 0.001}",0.1,none,8,"[697, 5025, 8763, 1712, 2430, 3941, 7428, 9292]"
+res320_l34,③ res320 + 학습 범위 layer3~4+fc,imagenet,320,30,32,Adam,layer3+layer4+fc,"{""layer3"": 0.0001, ""layer4"": 0.0003, ""fc"": 0.001}",0.0,none,8,"[697, 5025, 8763, 1712, 2430, 3941, 7428, 9292]"
+scratch_long,① Scratch 장기 학습 (100 Epoch),scratch,224,100,32,Adam,all,"{""all"": 0.001}",0.0,none,3,"[697, 5025, 8763]"

@@ -1,0 +1,161 @@
+image_id,image_path,source_filename,y_true,width,height,mean_true_prob,mean_confidence,n_wrong,true_class,preds_by_seed
+s40_0216b979b86639cf5693,images/val/s40_0216b979b86639cf5693.jpg,running_043.jpg,5,903,600,0.6678606371084849,0.6678606371084849,0,Running,Running / Running / Running
+s40_029af1e3d7b9729f517c,images/val/s40_029af1e3d7b9729f517c.jpg,throwing_frisby_138.jpg,7,200,300,0.043703801309069,0.9355694254239401,3,Throwing Frisbee,Running / Running / Running
+s40_02d39f1725b5d618f932,images/val/s40_02d39f1725b5d618f932.jpg,riding_a_bike_030.jpg,2,300,347,0.9999130765597025,0.9999130765597025,0,Riding Bike,Riding Bike / Riding Bike / Riding Bike
+s40_0318ccfcfa1ee7a6bd3a,images/val/s40_0318ccfcfa1ee7a6bd3a.jpg,climbing_092.jpg,0,400,455,0.9999205072720846,0.9999205072720846,0,Climbing,Climbing / Climbing / Climbing
+s40_036fd8dc9a335330714a,images/val/s40_036fd8dc9a335330714a.jpg,shooting_an_arrow_174.jpg,6,300,400,0.999920924504598,0.999920924504598,0,Shooting Arrow,Shooting Arrow / Shooting Arrow / Shooting Arrow
+s40_04058d1f29ea3929d31c,images/val/s40_04058d1f29ea3929d31c.jpg,jumping_117.jpg,1,533,400,0.7362071772416433,0.769525001446406,1,Jumping,Shooting Arrow / Jumping / Jumping
+s40_058e0f42bb44d06e08db,images/val/s40_058e0f42bb44d06e08db.jpg,climbing_266.jpg,0,300,400,0.9926112691561381,0.9926112691561381,0,Climbing,Climbing / Climbing / Climbing
+s40_05fe2210e23b14a42366,images/val/s40_05fe2210e23b14a42366.jpg,climbing_184.jpg,0,300,451,0.9998215238253275,0.9998215238253275,0,Climbing,Climbing / Climbing / Climbing
+s40_07438de0d50b0254f484,images/val/s40_07438de0d50b0254f484.jpg,throwing_frisby_001.jpg,7,300,429,0.8861656387646993,0.8861656387646993,0,Throwing Frisbee,Throwing Frisbee / Throwing Frisbee / Throwing Frisbee
+s40_08ea3fb51a13897f9003,images/val/s40_08ea3fb51a13897f9003.jpg,climbing_147.jpg,0,400,400,0.9995109637578329,0.9995109637578329,0,Climbing,Climbing / Climbing / Climbing
+s40_095e4ae395f5b0a66a65,images/val/s40_095e4ae395f5b0a66a65.jpg,running_055.jpg,5,415,300,0.03262435629342993,0.4587892492612203,3,Running,Jumping / Jumping / Climbing
+s40_0cbc5a88c52f0c3504ad,images/val/s40_0cbc5a88c52f0c3504ad.jpg,riding_a_bike_041.jpg,2,242,200,0.9996116558710734,0.9996116558710734,0,Riding Bike,Riding Bike / Riding Bike / Riding Bike
+s40_0f6e1676f29b6925e30d,images/val/s40_0f6e1676f29b6925e30d.jpg,riding_a_bike_183.jpg,2,300,402,0.48411551117897034,0.48411551117897034,0,Riding Bike,Riding Bike / Riding Bike / Riding Bike
+s40_11742b75ade8e86bc7c1,images/val/s40_11742b75ade8e86bc7c1.jpg,climbing_073.jpg,0,300,451,0.9991661707560221,0.9991661707560221,0,Climbing,Climbing / Climbing / Climbing
+s40_14174cf1a88caf8785bc,images/val/s40_14174cf1a88caf8785bc.jpg,riding_a_horse_017.jpg,3,200,368,0.9963446855545044,0.9963446855545044,0,Riding Horse,Riding Horse / Riding Horse / Riding Horse
+s40_186d2fde4f04ceef73eb,images/val/s40_186d2fde4f04ceef73eb.jpg,jumping_147.jpg,1,400,300,0.9985033472379049,0.9985033472379049,0,Jumping,Jumping / Jumping / Jumping
+s40_19ce03e123d5e52fdaa1,images/val/s40_19ce03e123d5e52fdaa1.jpg,throwing_frisby_167.jpg,7,601,400,0.9632814526557922,0.9632814526557922,0,Throwing Frisbee,Throwing Frisbee / Throwing Frisbee / Throwing Frisbee
+s40_1c15d833db9bce712018,images/val/s40_1c15d833db9bce712018.jpg,climbing_028.jpg,0,300,400,0.9997508724530538,0.9997508724530538,0,Climbing,Climbing / Climbing / Climbing
+s40_1d13218e9f7091f78bab,images/val/s40_1d13218e9f7091f78bab.jpg,jumping_225.jpg,1,268,200,0.999837597211202,0.999837597211202,0,Jumping,Jumping / Jumping / Jumping
+s40_21b8df1d9d9c4dded03f,images/val/s40_21b8df1d9d9c4dded03f.jpg,running_022.jpg,5,603,400,0.7691377003987631,0.7691377003987631,0,Running,Running / Running / Running
+s40_22d21ba5dca59ebea834,images/val/s40_22d21ba5dca59ebea834.jpg,running_052.jpg,5,448,300,0.9939095576604208,0.9939095576604208,0,Running,Running / Running / Running
+s40_260dddc2fd04ae4782e1,images/val/s40_260dddc2fd04ae4782e1.jpg,shooting_an_arrow_120.jpg,6,569,400,0.999984860420227,0.999984860420227,0,Shooting Arrow,Shooting Arrow / Shooting Arrow / Shooting Arrow
+s40_2bed7f28812f4c7a35c0,images/val/s40_2bed7f28812f4c7a35c0.jpg,running_008.jpg,5,450,400,0.5169556935628256,0.5169556935628256,0,Running,Running / Running / Running
+s40_2e717688913ef8bce1e9,images/val/s40_2e717688913ef8bce1e9.jpg,shooting_an_arrow_193.jpg,6,468,400,0.9999645551045736,0.9999645551045736,0,Shooting Arrow,Shooting Arrow / Shooting Arrow / Shooting Arrow
+s40_2e9c7675ee4da86f76f7,images/val/s40_2e9c7675ee4da86f76f7.jpg,shooting_an_arrow_119.jpg,6,474,400,0.9998246828715006,0.9998246828715006,0,Shooting Arrow,Shooting Arrow / Shooting Arrow / Shooting Arrow
+s40_344e62dcdb420d2cfed3,images/val/s40_344e62dcdb420d2cfed3.jpg,running_160.jpg,5,300,359,0.9940278728802999,0.9940278728802999,0,Running,Running / Running / Running
+s40_36e4d02cffdcd6aa5cce,images/val/s40_36e4d02cffdcd6aa5cce.jpg,riding_a_bike_139.jpg,2,770,600,0.9882919390996298,0.9882919390996298,0,Riding Bike,Riding Bike / Riding Bike / Riding Bike
+s40_3727d11bf7fd75c4c550,images/val/s40_3727d11bf7fd75c4c550.jpg,rowing_a_boat_072.jpg,4,443,300,0.9970810015996298,0.9970810015996298,0,Rowing Boat,Rowing Boat / Rowing Boat / Rowing Boat
+s40_376cb9d1e5667b21b93b,images/val/s40_376cb9d1e5667b21b93b.jpg,jumping_229.jpg,1,200,267,0.9865740736325582,0.9865740736325582,0,Jumping,Jumping / Jumping / Jumping
+s40_380f077384e739624b73,images/val/s40_380f077384e739624b73.jpg,riding_a_horse_115.jpg,3,400,300,0.9999802907307943,0.9999802907307943,0,Riding Horse,Riding Horse / Riding Horse / Riding Horse
+s40_390b537ae10817b61237,images/val/s40_390b537ae10817b61237.jpg,shooting_an_arrow_084.jpg,6,600,800,0.9456740816434225,0.9456740816434225,0,Shooting Arrow,Shooting Arrow / Shooting Arrow / Shooting Arrow
+s40_3b77ca8207bd1f31e6aa,images/val/s40_3b77ca8207bd1f31e6aa.jpg,riding_a_horse_076.jpg,3,300,451,0.3377723793188731,0.6500258445739746,2,Riding Horse,Riding Bike / Riding Bike / Riding Horse
+s40_3dbb421f822c027ac040,images/val/s40_3dbb421f822c027ac040.jpg,rowing_a_boat_125.jpg,4,751,500,0.999076247215271,0.999076247215271,0,Rowing Boat,Rowing Boat / Rowing Boat / Rowing Boat
+s40_4008967e9f1786f74e40,images/val/s40_4008967e9f1786f74e40.jpg,shooting_an_arrow_124.jpg,6,500,667,0.23926139126221338,0.6005228658517202,2,Shooting Arrow,Jumping / Shooting Arrow / Climbing
+s40_4038ccd3814974d07dd6,images/val/s40_4038ccd3814974d07dd6.jpg,shooting_an_arrow_202.jpg,6,600,915,0.9070787827173868,0.9070787827173868,0,Shooting Arrow,Shooting Arrow / Shooting Arrow / Shooting Arrow
+s40_441f7fc0d5bc3967a998,images/val/s40_441f7fc0d5bc3967a998.jpg,climbing_132.jpg,0,800,600,0.9998876849810282,0.9998876849810282,0,Climbing,Climbing / Climbing / Climbing
+s40_448353d15304d976b8a1,images/val/s40_448353d15304d976b8a1.jpg,riding_a_horse_130.jpg,3,350,200,0.9348062872886658,0.9348062872886658,0,Riding Horse,Riding Horse / Riding Horse / Riding Horse
+s40_4b8a17c55def90c06959,images/val/s40_4b8a17c55def90c06959.jpg,climbing_155.jpg,0,300,421,0.9997429450352987,0.9997429450352987,0,Climbing,Climbing / Climbing / Climbing
+s40_4ddcf0e6f718411e23b1,images/val/s40_4ddcf0e6f718411e23b1.jpg,shooting_an_arrow_186.jpg,6,534,400,0.998255729675293,0.998255729675293,0,Shooting Arrow,Shooting Arrow / Shooting Arrow / Shooting Arrow
+s40_4e023fc0d819110e9944,images/val/s40_4e023fc0d819110e9944.jpg,jumping_234.jpg,1,450,300,0.34224289655685425,0.5412089427312216,1,Jumping,Jumping / Jumping / Climbing
+s40_4ea34e7785bd0d2f6132,images/val/s40_4ea34e7785bd0d2f6132.jpg,rowing_a_boat_035.jpg,4,528,500,0.9968681335449219,0.9968681335449219,0,Rowing Boat,Rowing Boat / Rowing Boat / Rowing Boat
+s40_4f3eecf930648b7ab1b2,images/val/s40_4f3eecf930648b7ab1b2.jpg,rowing_a_boat_039.jpg,4,438,300,0.9994001388549805,0.9994001388549805,0,Rowing Boat,Rowing Boat / Rowing Boat / Rowing Boat
+s40_4fa745891ca910b68b2c,images/val/s40_4fa745891ca910b68b2c.jpg,jumping_196.jpg,1,486,400,0.9756384293238322,0.9756384293238322,0,Jumping,Jumping / Jumping / Jumping
+s40_50aa0913a452c7b53045,images/val/s40_50aa0913a452c7b53045.jpg,throwing_frisby_049.jpg,7,238,200,0.9879508217175802,0.9879508217175802,0,Throwing Frisbee,Throwing Frisbee / Throwing Frisbee / Throwing Frisbee
+s40_52c1c18a5c21a2746a04,images/val/s40_52c1c18a5c21a2746a04.jpg,rowing_a_boat_153.jpg,4,400,300,0.6905525128046671,0.7210261623064677,1,Rowing Boat,Riding Bike / Rowing Boat / Rowing Boat
+s40_57d67bac5b0c01f94319,images/val/s40_57d67bac5b0c01f94319.jpg,rowing_a_boat_091.jpg,4,452,300,0.9973160624504089,0.9973160624504089,0,Rowing Boat,Rowing Boat / Rowing Boat / Rowing Boat
+s40_57fbff74bea160911ee4,images/val/s40_57fbff74bea160911ee4.jpg,jumping_026.jpg,1,400,300,0.7570315996805826,0.7570315996805826,0,Jumping,Jumping / Jumping / Jumping
+s40_58104c0deac415a346c0,images/val/s40_58104c0deac415a346c0.jpg,running_001.jpg,5,600,794,0.9992977579434713,0.9992977579434713,0,Running,Running / Running / Running
+s40_5818907476e9a90587fc,images/val/s40_5818907476e9a90587fc.jpg,climbing_033.jpg,0,751,500,0.9970467885335287,0.9970467885335287,0,Climbing,Climbing / Climbing / Climbing
+s40_5a70a924d26aadf2fdaf,images/val/s40_5a70a924d26aadf2fdaf.jpg,jumping_185.jpg,1,300,451,0.9982017079989115,0.9982017079989115,0,Jumping,Jumping / Jumping / Jumping
+s40_5b2b71faec235d580945,images/val/s40_5b2b71faec235d580945.jpg,shooting_an_arrow_113.jpg,6,300,400,0.9770938356717428,0.9770938356717428,0,Shooting Arrow,Shooting Arrow / Shooting Arrow / Shooting Arrow
+s40_63734a4aaddc557ed7d8,images/val/s40_63734a4aaddc557ed7d8.jpg,jumping_029.jpg,1,300,451,0.46997373302777606,0.7217250068982443,2,Jumping,Throwing Frisbee / Throwing Frisbee / Jumping
+s40_639459f79e5140315b9e,images/val/s40_639459f79e5140315b9e.jpg,shooting_an_arrow_028.jpg,6,451,300,0.2503754496574402,0.6985649863878886,2,Shooting Arrow,Shooting Arrow / Throwing Frisbee / Throwing Frisbee
+s40_6721ecf9866f7c8b8731,images/val/s40_6721ecf9866f7c8b8731.jpg,riding_a_horse_096.jpg,3,300,419,0.9998597304026285,0.9998597304026285,0,Riding Horse,Riding Horse / Riding Horse / Riding Horse
+s40_6889bbb7cecad7b3385b,images/val/s40_6889bbb7cecad7b3385b.jpg,running_185.jpg,5,411,400,0.9906357725461324,0.9906357725461324,0,Running,Running / Running / Running
+s40_6a57733cf098a8d69fa7,images/val/s40_6a57733cf098a8d69fa7.jpg,running_214.jpg,5,409,300,0.0037419579457491636,0.864280084768931,3,Running,Riding Bike / Riding Bike / Riding Bike
+s40_6bfee54ec27be3740da9,images/val/s40_6bfee54ec27be3740da9.jpg,riding_a_bike_019.jpg,2,451,300,0.9975558916727701,0.9975558916727701,0,Riding Bike,Riding Bike / Riding Bike / Riding Bike
+s40_6e58f8b80c338761eae5,images/val/s40_6e58f8b80c338761eae5.jpg,throwing_frisby_067.jpg,7,814,400,0.005168346067269643,0.8711836338043213,3,Throwing Frisbee,Shooting Arrow / Shooting Arrow / Shooting Arrow
+s40_6fd2b4cb50a586c139ef,images/val/s40_6fd2b4cb50a586c139ef.jpg,rowing_a_boat_056.jpg,4,900,600,0.9997243483861288,0.9997243483861288,0,Rowing Boat,Rowing Boat / Rowing Boat / Rowing Boat
+s40_708a76fa88d20dd6bbcc,images/val/s40_708a76fa88d20dd6bbcc.jpg,shooting_an_arrow_092.jpg,6,550,500,0.49964553117752075,0.49964553117752075,0,Shooting Arrow,Shooting Arrow / Shooting Arrow / Shooting Arrow
+s40_75295295a8824a93a863,images/val/s40_75295295a8824a93a863.jpg,riding_a_horse_236.jpg,3,488,300,0.6820655266443888,0.6820655266443888,0,Riding Horse,Riding Horse / Riding Horse / Riding Horse
+s40_756aa15d6705a6d94e79,images/val/s40_756aa15d6705a6d94e79.jpg,rowing_a_boat_141.jpg,4,451,300,0.9986626505851746,0.9986626505851746,0,Rowing Boat,Rowing Boat / Rowing Boat / Rowing Boat
+s40_757cd2c2e901b3c9e625,images/val/s40_757cd2c2e901b3c9e625.jpg,shooting_an_arrow_188.jpg,6,400,300,0.9838337699572245,0.9838337699572245,0,Shooting Arrow,Shooting Arrow / Shooting Arrow / Shooting Arrow
+s40_762c544fe130664503fe,images/val/s40_762c544fe130664503fe.jpg,jumping_221.jpg,1,400,437,0.39462171991666156,0.6405167182286581,1,Jumping,Running / Jumping / Jumping
+s40_762db609e8b8058c8e3e,images/val/s40_762db609e8b8058c8e3e.jpg,running_041.jpg,5,600,798,0.9998311400413513,0.9998311400413513,0,Running,Running / Running / Running
+s40_7c5c2aed2c981b024b2b,images/val/s40_7c5c2aed2c981b024b2b.jpg,riding_a_horse_025.jpg,3,200,360,0.9976492126782736,0.9976492126782736,0,Riding Horse,Riding Horse / Riding Horse / Riding Horse
+s40_7c7994ed193a3535ddc3,images/val/s40_7c7994ed193a3535ddc3.jpg,running_108.jpg,5,460,300,0.20709408074617386,0.7391957640647888,3,Running,Throwing Frisbee / Throwing Frisbee / Throwing Frisbee
+s40_7d86e38dedf2410e2847,images/val/s40_7d86e38dedf2410e2847.jpg,running_213.jpg,5,300,400,0.09849699462453525,0.7764073808987936,3,Running,Jumping / Jumping / Jumping
+s40_7ec1b912dd51dd0717c6,images/val/s40_7ec1b912dd51dd0717c6.jpg,jumping_163.jpg,1,348,200,0.5922283927599589,0.5922283927599589,0,Jumping,Jumping / Jumping / Jumping
+s40_7ef8b176d9c4f946792a,images/val/s40_7ef8b176d9c4f946792a.jpg,climbing_247.jpg,0,300,451,0.9989537199338278,0.9989537199338278,0,Climbing,Climbing / Climbing / Climbing
+s40_7efa6b8e74daf839cf70,images/val/s40_7efa6b8e74daf839cf70.jpg,running_061.jpg,5,362,200,0.9726348916689554,0.9726348916689554,0,Running,Running / Running / Running
+s40_80a7bd9f95f26aa09154,images/val/s40_80a7bd9f95f26aa09154.jpg,shooting_an_arrow_187.jpg,6,400,401,0.9973253607749939,0.9973253607749939,0,Shooting Arrow,Shooting Arrow / Shooting Arrow / Shooting Arrow
+s40_826121b2dcffa7720b24,images/val/s40_826121b2dcffa7720b24.jpg,throwing_frisby_044.jpg,7,564,500,0.9905020197232565,0.9905020197232565,0,Throwing Frisbee,Throwing Frisbee / Throwing Frisbee / Throwing Frisbee
+s40_82778c69480db6aeea8c,images/val/s40_82778c69480db6aeea8c.jpg,throwing_frisby_078.jpg,7,300,311,0.9998088280359904,0.9998088280359904,0,Throwing Frisbee,Throwing Frisbee / Throwing Frisbee / Throwing Frisbee
+s40_8322703e7c95fe1b54ba,images/val/s40_8322703e7c95fe1b54ba.jpg,climbing_084.jpg,0,300,400,0.9966072042783102,0.9966072042783102,0,Climbing,Climbing / Climbing / Climbing
+s40_8343780e88cfc385326c,images/val/s40_8343780e88cfc385326c.jpg,jumping_158.jpg,1,300,450,0.9998646378517151,0.9998646378517151,0,Jumping,Jumping / Jumping / Jumping
+s40_835fb4340fd1f1fa3934,images/val/s40_835fb4340fd1f1fa3934.jpg,riding_a_bike_110.jpg,2,400,577,0.8279940684636434,0.8279940684636434,0,Riding Bike,Riding Bike / Riding Bike / Riding Bike
+s40_83d254c4e207f6f6a67d,images/val/s40_83d254c4e207f6f6a67d.jpg,climbing_087.jpg,0,300,451,0.9920923511187235,0.9920923511187235,0,Climbing,Climbing / Climbing / Climbing
+s40_84ace49d03b54d55609b,images/val/s40_84ace49d03b54d55609b.jpg,jumping_249.jpg,1,604,400,0.990014652411143,0.990014652411143,0,Jumping,Jumping / Jumping / Jumping
+s40_857041f8f4f67b7d70c2,images/val/s40_857041f8f4f67b7d70c2.jpg,riding_a_horse_114.jpg,3,302,200,0.9978019793828329,0.9978019793828329,0,Riding Horse,Riding Horse / Riding Horse / Riding Horse
+s40_88221c281b4b2ced89fd,images/val/s40_88221c281b4b2ced89fd.jpg,climbing_072.jpg,0,300,450,0.9965355594952902,0.9965355594952902,0,Climbing,Climbing / Climbing / Climbing
+s40_89902a1cfc8e7d2a166e,images/val/s40_89902a1cfc8e7d2a166e.jpg,throwing_frisby_121.jpg,7,451,300,0.9994010925292969,0.9994010925292969,0,Throwing Frisbee,Throwing Frisbee / Throwing Frisbee / Throwing Frisbee
+s40_8c81c5c0ef511c5dd0ea,images/val/s40_8c81c5c0ef511c5dd0ea.jpg,rowing_a_boat_010.jpg,4,451,300,0.9996248284975687,0.9996248284975687,0,Rowing Boat,Rowing Boat / Rowing Boat / Rowing Boat
+s40_8ddb8266d5b48a05d5c6,images/val/s40_8ddb8266d5b48a05d5c6.jpg,rowing_a_boat_179.jpg,4,451,300,0.9998524387677511,0.9998524387677511,0,Rowing Boat,Rowing Boat / Rowing Boat / Rowing Boat
+s40_919e4aa5f288ad3fb3d6,images/val/s40_919e4aa5f288ad3fb3d6.jpg,rowing_a_boat_092.jpg,4,385,200,0.9985569715499878,0.9985569715499878,0,Rowing Boat,Rowing Boat / Rowing Boat / Rowing Boat
+s40_93c5cbd1cba6d3cdb452,images/val/s40_93c5cbd1cba6d3cdb452.jpg,climbing_023.jpg,0,267,200,0.9998205701510111,0.9998205701510111,0,Climbing,Climbing / Climbing / Climbing
+s40_93d42d96a469ad1c53cb,images/val/s40_93d42d96a469ad1c53cb.jpg,jumping_019.jpg,1,300,396,0.9706720113754272,0.9706720113754272,0,Jumping,Jumping / Jumping / Jumping
+s40_96ea95477e203f748299,images/val/s40_96ea95477e203f748299.jpg,jumping_131.jpg,1,300,400,0.9764137069384257,0.9764137069384257,0,Jumping,Jumping / Jumping / Jumping
+s40_9beb737fdfa29919a623,images/val/s40_9beb737fdfa29919a623.jpg,running_009.jpg,5,400,533,0.7167752385139465,0.7167752385139465,0,Running,Running / Running / Running
+s40_9bfdfaf8f6c318e97e31,images/val/s40_9bfdfaf8f6c318e97e31.jpg,throwing_frisby_086.jpg,7,300,400,0.7892796198527018,0.7892796198527018,0,Throwing Frisbee,Throwing Frisbee / Throwing Frisbee / Throwing Frisbee
+s40_9caa2f0b13cbb4e542b6,images/val/s40_9caa2f0b13cbb4e542b6.jpg,riding_a_horse_208.jpg,3,399,300,0.9985841512680054,0.9985841512680054,0,Riding Horse,Riding Horse / Riding Horse / Riding Horse
+s40_9f7cfce8f2c41e3566b6,images/val/s40_9f7cfce8f2c41e3566b6.jpg,shooting_an_arrow_138.jpg,6,600,800,0.9997300505638123,0.9997300505638123,0,Shooting Arrow,Shooting Arrow / Shooting Arrow / Shooting Arrow
+s40_a09f3ca5518ee84e627d,images/val/s40_a09f3ca5518ee84e627d.jpg,rowing_a_boat_181.jpg,4,320,200,0.9941672881444296,0.9941672881444296,0,Rowing Boat,Rowing Boat / Rowing Boat / Rowing Boat
+s40_a248b7badcab97937a8f,images/val/s40_a248b7badcab97937a8f.jpg,riding_a_horse_133.jpg,3,449,400,0.9985879063606262,0.9985879063606262,0,Riding Horse,Riding Horse / Riding Horse / Riding Horse
+s40_a265dd88fa855417f7f7,images/val/s40_a265dd88fa855417f7f7.jpg,climbing_174.jpg,0,300,400,0.9999949932098389,0.9999949932098389,0,Climbing,Climbing / Climbing / Climbing
+s40_a40547ba05c2ec1c9883,images/val/s40_a40547ba05c2ec1c9883.jpg,throwing_frisby_060.jpg,7,450,300,0.9913841287295023,0.9913841287295023,0,Throwing Frisbee,Throwing Frisbee / Throwing Frisbee / Throwing Frisbee
+s40_a4a8b9ff073bab267660,images/val/s40_a4a8b9ff073bab267660.jpg,riding_a_bike_064.jpg,2,711,500,0.9987667798995972,0.9987667798995972,0,Riding Bike,Riding Bike / Riding Bike / Riding Bike
+s40_a6118297a7b5980f7324,images/val/s40_a6118297a7b5980f7324.jpg,throwing_frisby_002.jpg,7,400,300,0.9739600022633871,0.9739600022633871,0,Throwing Frisbee,Throwing Frisbee / Throwing Frisbee / Throwing Frisbee
+s40_a7dc556f366d022f59c3,images/val/s40_a7dc556f366d022f59c3.jpg,riding_a_horse_123.jpg,3,568,400,0.9990629553794861,0.9990629553794861,0,Riding Horse,Riding Horse / Riding Horse / Riding Horse
+s40_ab2c69ebf48485f4e2f7,images/val/s40_ab2c69ebf48485f4e2f7.jpg,riding_a_bike_005.jpg,2,450,300,0.9891120592753092,0.9891120592753092,0,Riding Bike,Riding Bike / Riding Bike / Riding Bike
+s40_abe022ed6549fbcf8972,images/val/s40_abe022ed6549fbcf8972.jpg,rowing_a_boat_090.jpg,4,334,200,0.9978448947270712,0.9978448947270712,0,Rowing Boat,Rowing Boat / Rowing Boat / Rowing Boat
+s40_abffb3b674ee517a2441,images/val/s40_abffb3b674ee517a2441.jpg,jumping_210.jpg,1,452,300,0.9908552765846252,0.9908552765846252,0,Jumping,Jumping / Jumping / Jumping
+s40_aca9ef59f0f98c0e6161,images/val/s40_aca9ef59f0f98c0e6161.jpg,riding_a_bike_133.jpg,2,300,368,0.9995407263437907,0.9995407263437907,0,Riding Bike,Riding Bike / Riding Bike / Riding Bike
+s40_ae40c531b1efbd378b10,images/val/s40_ae40c531b1efbd378b10.jpg,throwing_frisby_158.jpg,7,400,597,0.8756946722666422,0.8756946722666422,0,Throwing Frisbee,Throwing Frisbee / Throwing Frisbee / Throwing Frisbee
+s40_af3315ca8c3399ed803e,images/val/s40_af3315ca8c3399ed803e.jpg,running_209.jpg,5,400,512,0.9998330076535543,0.9998330076535543,0,Running,Running / Running / Running
+s40_b06c4ce33849965fd97a,images/val/s40_b06c4ce33849965fd97a.jpg,riding_a_bike_061.jpg,2,500,500,0.9650138219197592,0.9650138219197592,0,Riding Bike,Riding Bike / Riding Bike / Riding Bike
+s40_b0893eb2217211b45dc8,images/val/s40_b0893eb2217211b45dc8.jpg,rowing_a_boat_174.jpg,4,500,400,0.9982940355936686,0.9982940355936686,0,Rowing Boat,Rowing Boat / Rowing Boat / Rowing Boat
+s40_b217758595ca2e048307,images/val/s40_b217758595ca2e048307.jpg,riding_a_horse_075.jpg,3,400,300,0.9987931648890177,0.9987931648890177,0,Riding Horse,Riding Horse / Riding Horse / Riding Horse
+s40_b44a82f7664c7de7fd3c,images/val/s40_b44a82f7664c7de7fd3c.jpg,running_189.jpg,5,500,633,0.45122339328130084,0.6289068460464478,1,Running,Jumping / Running / Running
+s40_bc125df52b87c67e0136,images/val/s40_bc125df52b87c67e0136.jpg,jumping_136.jpg,1,400,481,0.7966195344924927,0.7966195344924927,0,Jumping,Jumping / Jumping / Jumping
+s40_bcba8346d33b780ec027,images/val/s40_bcba8346d33b780ec027.jpg,climbing_018.jpg,0,300,400,0.9959343075752258,0.9959343075752258,0,Climbing,Climbing / Climbing / Climbing
+s40_bd7305a4d4dc2b1bad1c,images/val/s40_bd7305a4d4dc2b1bad1c.jpg,riding_a_horse_028.jpg,3,900,600,0.9973265131314596,0.9973265131314596,0,Riding Horse,Riding Horse / Riding Horse / Riding Horse
+s40_bf0059d1f8273306f6ed,images/val/s40_bf0059d1f8273306f6ed.jpg,riding_a_bike_086.jpg,2,400,524,0.8916775385538737,0.8916775385538737,0,Riding Bike,Riding Bike / Riding Bike / Riding Bike
+s40_bf3194b084b1b66ea79a,images/val/s40_bf3194b084b1b66ea79a.jpg,riding_a_horse_153.jpg,3,400,300,0.9979163408279419,0.9979163408279419,0,Riding Horse,Riding Horse / Riding Horse / Riding Horse
+s40_c0e6b9c1a1f32f7e3327,images/val/s40_c0e6b9c1a1f32f7e3327.jpg,climbing_251.jpg,0,300,399,0.999980092048645,0.999980092048645,0,Climbing,Climbing / Climbing / Climbing
+s40_c11687f39d3d56c7b497,images/val/s40_c11687f39d3d56c7b497.jpg,shooting_an_arrow_147.jpg,6,800,600,0.9998963077863058,0.9998963077863058,0,Shooting Arrow,Shooting Arrow / Shooting Arrow / Shooting Arrow
+s40_c5c2d987d3b7a73c835a,images/val/s40_c5c2d987d3b7a73c835a.jpg,shooting_an_arrow_076.jpg,6,500,669,0.9587041338284811,0.9587041338284811,0,Shooting Arrow,Shooting Arrow / Shooting Arrow / Shooting Arrow
+s40_c7af4ac36a1f3b34686d,images/val/s40_c7af4ac36a1f3b34686d.jpg,running_176.jpg,5,600,900,0.9977827469507853,0.9977827469507853,0,Running,Running / Running / Running
+s40_c7fd32d69638fa9645eb,images/val/s40_c7fd32d69638fa9645eb.jpg,riding_a_bike_043.jpg,2,451,300,0.9845975438753763,0.9845975438753763,0,Riding Bike,Riding Bike / Riding Bike / Riding Bike
+s40_c8b963fa206c2294b784,images/val/s40_c8b963fa206c2294b784.jpg,riding_a_horse_063.jpg,3,413,300,0.16766849905252457,0.3808651367823283,2,Riding Horse,Riding Bike / Riding Horse / Jumping
+s40_c999a3ca83a1d6badb37,images/val/s40_c999a3ca83a1d6badb37.jpg,riding_a_bike_013.jpg,2,400,300,0.9957687258720398,0.9957687258720398,0,Riding Bike,Riding Bike / Riding Bike / Riding Bike
+s40_ca8cd509373e4220c5d6,images/val/s40_ca8cd509373e4220c5d6.jpg,rowing_a_boat_137.jpg,4,451,300,0.9998007615407308,0.9998007615407308,0,Rowing Boat,Rowing Boat / Rowing Boat / Rowing Boat
+s40_ccba8fe2ae8efc4cdbcf,images/val/s40_ccba8fe2ae8efc4cdbcf.jpg,rowing_a_boat_040.jpg,4,800,600,0.9818229079246521,0.9818229079246521,0,Rowing Boat,Rowing Boat / Rowing Boat / Rowing Boat
+s40_cd2c634d5f3bdee3771f,images/val/s40_cd2c634d5f3bdee3771f.jpg,shooting_an_arrow_070.jpg,6,451,300,0.9932538270950317,0.9932538270950317,0,Shooting Arrow,Shooting Arrow / Shooting Arrow / Shooting Arrow
+s40_ce0e81ad4fd2fa8a14e1,images/val/s40_ce0e81ad4fd2fa8a14e1.jpg,climbing_046.jpg,0,500,750,0.9999643961588541,0.9999643961588541,0,Climbing,Climbing / Climbing / Climbing
+s40_cfdb888b73fe325d459f,images/val/s40_cfdb888b73fe325d459f.jpg,running_031.jpg,5,500,728,0.4690353075663249,0.4690353075663249,0,Running,Running / Running / Running
+s40_d0b689bfb19d878e5bfe,images/val/s40_d0b689bfb19d878e5bfe.jpg,riding_a_bike_280.jpg,2,487,400,0.994619349638621,0.994619349638621,0,Riding Bike,Riding Bike / Riding Bike / Riding Bike
+s40_d1d1175e26edf4a368a2,images/val/s40_d1d1175e26edf4a368a2.jpg,throwing_frisby_050.jpg,7,400,300,0.10309479385614395,0.6308394769827524,3,Throwing Frisbee,Jumping / Jumping / Jumping
+s40_d28d67efec96fd12abe0,images/val/s40_d28d67efec96fd12abe0.jpg,throwing_frisby_126.jpg,7,451,300,0.9980807304382324,0.9980807304382324,0,Throwing Frisbee,Throwing Frisbee / Throwing Frisbee / Throwing Frisbee
+s40_d2b8daf5bfe0ece8d9ca,images/val/s40_d2b8daf5bfe0ece8d9ca.jpg,riding_a_horse_041.jpg,3,801,600,0.9996195038159689,0.9996195038159689,0,Riding Horse,Riding Horse / Riding Horse / Riding Horse
+s40_d35a6dcf70eee9629f0e,images/val/s40_d35a6dcf70eee9629f0e.jpg,throwing_frisby_103.jpg,7,899,600,0.9988989035288492,0.9988989035288492,0,Throwing Frisbee,Throwing Frisbee / Throwing Frisbee / Throwing Frisbee
+s40_d536f75541f942ce5811,images/val/s40_d536f75541f942ce5811.jpg,climbing_133.jpg,0,300,447,0.9997064669926962,0.9997064669926962,0,Climbing,Climbing / Climbing / Climbing
+s40_d65d908e3fb75ad92774,images/val/s40_d65d908e3fb75ad92774.jpg,climbing_275.jpg,0,800,600,0.8524020512898763,0.8524020512898763,0,Climbing,Climbing / Climbing / Climbing
+s40_d7c54df0808ea004ad35,images/val/s40_d7c54df0808ea004ad35.jpg,riding_a_bike_171.jpg,2,300,400,0.8395758668581644,0.8395758668581644,0,Riding Bike,Riding Bike / Riding Bike / Riding Bike
+s40_d8f163afe45340205ade,images/val/s40_d8f163afe45340205ade.jpg,riding_a_horse_097.jpg,3,400,300,0.9854051868120829,0.9854051868120829,0,Riding Horse,Riding Horse / Riding Horse / Riding Horse
+s40_d8fd42cc88afb1da2c3f,images/val/s40_d8fd42cc88afb1da2c3f.jpg,riding_a_bike_012.jpg,2,200,203,0.999480406443278,0.999480406443278,0,Riding Bike,Riding Bike / Riding Bike / Riding Bike
+s40_da63ddec4b0b083436a3,images/val/s40_da63ddec4b0b083436a3.jpg,throwing_frisby_155.jpg,7,475,300,0.9974768757820129,0.9974768757820129,0,Throwing Frisbee,Throwing Frisbee / Throwing Frisbee / Throwing Frisbee
+s40_db96820a3acb7ace149b,images/val/s40_db96820a3acb7ace149b.jpg,riding_a_bike_270.jpg,2,300,452,0.9993143081665039,0.9993143081665039,0,Riding Bike,Riding Bike / Riding Bike / Riding Bike
+s40_dbce57802f5b11dc81f9,images/val/s40_dbce57802f5b11dc81f9.jpg,throwing_frisby_088.jpg,7,439,400,0.9997756083806356,0.9997756083806356,0,Throwing Frisbee,Throwing Frisbee / Throwing Frisbee / Throwing Frisbee
+s40_dd8a5579f2fa0952cb64,images/val/s40_dd8a5579f2fa0952cb64.jpg,rowing_a_boat_073.jpg,4,800,600,0.9987618327140808,0.9987618327140808,0,Rowing Boat,Rowing Boat / Rowing Boat / Rowing Boat
+s40_de66f7549b2b328029a3,images/val/s40_de66f7549b2b328029a3.jpg,shooting_an_arrow_101.jpg,6,200,200,0.9987195531527201,0.9987195531527201,0,Shooting Arrow,Shooting Arrow / Shooting Arrow / Shooting Arrow
+s40_e06c808bd5c98dc6c587,images/val/s40_e06c808bd5c98dc6c587.jpg,riding_a_bike_218.jpg,2,525,300,0.9970394174257914,0.9970394174257914,0,Riding Bike,Riding Bike / Riding Bike / Riding Bike
+s40_e1ed52f5ad8464e395f3,images/val/s40_e1ed52f5ad8464e395f3.jpg,riding_a_horse_116.jpg,3,451,300,0.9906085928281149,0.9906085928281149,0,Riding Horse,Riding Horse / Riding Horse / Riding Horse
+s40_e2709cc33291158aec9b,images/val/s40_e2709cc33291158aec9b.jpg,jumping_230.jpg,1,300,451,0.15640679995218912,0.6481488347053528,3,Jumping,Throwing Frisbee / Throwing Frisbee / Throwing Frisbee
+s40_ea122b3d0fc93ab8e42c,images/val/s40_ea122b3d0fc93ab8e42c.jpg,riding_a_bike_001.jpg,2,600,900,0.9999318917592367,0.9999318917592367,0,Riding Bike,Riding Bike / Riding Bike / Riding Bike
+s40_eaf5e3ddc53a6916f975,images/val/s40_eaf5e3ddc53a6916f975.jpg,shooting_an_arrow_205.jpg,6,800,600,0.9993650714556376,0.9993650714556376,0,Shooting Arrow,Shooting Arrow / Shooting Arrow / Shooting Arrow
+s40_eb0faa9c45b3afa3ec78,images/val/s40_eb0faa9c45b3afa3ec78.jpg,riding_a_horse_067.jpg,3,600,752,0.9995352625846863,0.9995352625846863,0,Riding Horse,Riding Horse / Riding Horse / Riding Horse
+s40_eb2bf4d7a16c587334ac,images/val/s40_eb2bf4d7a16c587334ac.jpg,throwing_frisby_181.jpg,7,200,274,0.9991895953814188,0.9991895953814188,0,Throwing Frisbee,Throwing Frisbee / Throwing Frisbee / Throwing Frisbee
+s40_ebbb3d861216757f54fb,images/val/s40_ebbb3d861216757f54fb.jpg,rowing_a_boat_130.jpg,4,451,300,0.9957245588302612,0.9957245588302612,0,Rowing Boat,Rowing Boat / Rowing Boat / Rowing Boat
+s40_ec8bdf72936259503c33,images/val/s40_ec8bdf72936259503c33.jpg,riding_a_horse_137.jpg,3,889,500,0.9949024717013041,0.9949024717013041,0,Riding Horse,Riding Horse / Riding Horse / Riding Horse
+s40_ed472c2743bee59bd543,images/val/s40_ed472c2743bee59bd543.jpg,throwing_frisby_028.jpg,7,300,451,0.9682873288790385,0.9682873288790385,0,Throwing Frisbee,Throwing Frisbee / Throwing Frisbee / Throwing Frisbee
+s40_f15ed94d85c5aecd8d69,images/val/s40_f15ed94d85c5aecd8d69.jpg,throwing_frisby_024.jpg,7,800,600,0.06765222549438477,0.3051450351874034,3,Throwing Frisbee,Riding Horse / Jumping / Riding Horse
+s40_f19bbfc4498a1929c0a3,images/val/s40_f19bbfc4498a1929c0a3.jpg,running_223.jpg,5,437,300,0.14836728324492773,0.6445228258768717,3,Running,Jumping / Throwing Frisbee / Jumping
+s40_f3f9c59e978b1614abdf,images/val/s40_f3f9c59e978b1614abdf.jpg,riding_a_bike_191.jpg,2,900,600,0.2423325777053833,0.3339440921942393,2,Riding Bike,Rowing Boat / Rowing Boat / Riding Bike
+s40_f603542e66b1ce417813,images/val/s40_f603542e66b1ce417813.jpg,jumping_214.jpg,1,600,800,0.9932692249615988,0.9932692249615988,0,Jumping,Jumping / Jumping / Jumping
+s40_f73e1058a4cdef838618,images/val/s40_f73e1058a4cdef838618.jpg,shooting_an_arrow_123.jpg,6,400,300,0.9997823635737101,0.9997823635737101,0,Shooting Arrow,Shooting Arrow / Shooting Arrow / Shooting Arrow
+s40_f78b44150d68a72bd13d,images/val/s40_f78b44150d68a72bd13d.jpg,jumping_192.jpg,1,500,764,0.9019469221433004,0.9019469221433004,0,Jumping,Jumping / Jumping / Jumping
+s40_f96a52bb4bc0adaef957,images/val/s40_f96a52bb4bc0adaef957.jpg,running_229.jpg,5,300,400,0.9869734843571981,0.9869734843571981,0,Running,Running / Running / Running
+s40_fb35fe82871c1fb2e763,images/val/s40_fb35fe82871c1fb2e763.jpg,rowing_a_boat_088.jpg,4,306,200,0.9999116063117981,0.9999116063117981,0,Rowing Boat,Rowing Boat / Rowing Boat / Rowing Boat
+s40_fbc9a5d6191d6fd48cf9,images/val/s40_fbc9a5d6191d6fd48cf9.jpg,rowing_a_boat_169.jpg,4,533,400,0.8402360677719116,0.8402360677719116,0,Rowing Boat,Rowing Boat / Rowing Boat / Rowing Boat

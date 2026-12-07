@@ -1,0 +1,17 @@
+﻿image_id,true,res448_wrong,res448_main_wrong,pose_pred,pose_correct
+s40_835fb4340fd1f1fa3934,riding_a_bike,8/8,climbing,riding_a_bike,True
+s40_095e4ae395f5b0a66a65,running,8/8,jumping,running,True
+s40_2bed7f28812f4c7a35c0,running,7/8,riding_a_horse,running,True
+s40_6a57733cf098a8d69fa7,running,8/8,riding_a_bike,running,True
+s40_7d86e38dedf2410e2847,running,8/8,jumping,running,True
+s40_f19bbfc4498a1929c0a3,running,8/8,throwing_frisby,running,True
+s40_639459f79e5140315b9e,shooting_an_arrow,2/8,throwing_frisby,shooting_an_arrow,True
+s40_6e58f8b80c338761eae5,throwing_frisby,8/8,shooting_an_arrow,throwing_frisby,True
+s40_762c544fe130664503fe,jumping,3/8,running,throwing_frisby,False
+s40_e2709cc33291158aec9b,jumping,1/8,shooting_an_arrow,throwing_frisby,False
+s40_21b8df1d9d9c4dded03f,running,8/8,throwing_frisby,climbing,False
+s40_7c7994ed193a3535ddc3,running,8/8,throwing_frisby,rowing_a_boat,False
+s40_4008967e9f1786f74e40,shooting_an_arrow,4/8,riding_a_bike,riding_a_bike,False
+s40_029af1e3d7b9729f517c,throwing_frisby,8/8,running,riding_a_bike,False
+s40_d1d1175e26edf4a368a2,throwing_frisby,8/8,jumping,rowing_a_boat,False
+s40_f15ed94d85c5aecd8d69,throwing_frisby,8/8,jumping,riding_a_bike,False

@@ -1,0 +1,64 @@
+{
+  "final_exp": "res448",
+  "base": "res448",
+  "structure": "serial: detectors → image transform → ResNet18 (fc 512→8)",
+  "config": {
+    "model": "resnet18",
+    "variant": "orig",
+    "trainable": [
+      "layer4",
+      "fc"
+    ],
+    "lrs": {
+      "layer4": 0.0003,
+      "fc": 0.001
+    },
+    "epochs": 30,
+    "img_size": 448,
+    "crop_margin": null,
+    "frisbee_crop_thresh": null,
+    "skel_width_448": null,
+    "mark_thresh": null,
+    "mark_width_448": null,
+    "desc": "기준: 원본 Resize+Padding 448 (15번)"
+  },
+  "variant": "orig",
+  "uses_person_detector": false,
+  "uses_frisbee_detector": false,
+  "person_detector": {
+    "model": "keypointrcnn (16번 설정)",
+    "person_score_thresh": 0.5,
+    "kp_score_thresh": 2.0,
+    "pick": "highest score person"
+  },
+  "frisbee_detector": {
+    "model": "fasterrcnn_resnet50_fpn_v2",
+    "weights": "COCO_V1",
+    "label": "frisbee",
+    "box_score_thresh": 0.01,
+    "crop_union_thresh": 0.5
+  },
+  "crop_margin": 0.25,
+  "skel_color": [
+    255,
+    0,
+    255
+  ],
+  "skel_width_448": 3,
+  "mark_thresh": 0.5,
+  "mark_color": [
+    0,
+    255,
+    255
+  ],
+  "mark_width_448": 3,
+  "pose_ms_per_img": 73.7478323749383,
+  "obj_ms_per_img": 83.67705562501214,
+  "n_candidates_tested_vs_res448": 3,
+  "passed_main": [
+    "mark_fr"
+  ],
+  "confirm_pass": false,
+  "cv_pass": null,
+  "note": "Test 전에 최종 학습 seed를 미리 정할 것. Test에도 같은 검출 모델·기준·변환을 적용"
+}

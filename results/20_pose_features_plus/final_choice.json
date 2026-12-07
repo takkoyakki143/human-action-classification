@@ -1,0 +1,92 @@
+{
+  "final_exp": "add_frisbee_score",
+  "base": "md30",
+  "config": {
+    "fusion": "branch@md0.3",
+    "trainable": [
+      "layer4",
+      "fc",
+      "pose_mlp"
+    ],
+    "lrs": {
+      "layer4": 0.0003,
+      "fc": 0.001,
+      "pose_mlp": 0.001
+    },
+    "pose_hidden": 16,
+    "pose_layers": 1,
+    "epochs": 30,
+    "pose_cols": [
+      "wrist_above_head",
+      "ankle_height_diff",
+      "knee_angle_mean",
+      "knee_angle_diff",
+      "elbow_angle_mean",
+      "frisbee_score"
+    ],
+    "desc": "md30 + 원반 검출 점수"
+  },
+  "pose_columns": [
+    "wrist_above_head",
+    "ankle_height_diff",
+    "knee_angle_mean",
+    "knee_angle_diff",
+    "elbow_angle_mean",
+    "frisbee_score"
+  ],
+  "uses_frisbee_detector": true,
+  "person_score_thresh": 0.5,
+  "kp_score_thresh": 2.0,
+  "frisbee_detector": {
+    "model": "fasterrcnn_resnet50_fpn_v2",
+    "weights": "COCO_V1",
+    "label": "frisbee",
+    "box_score_thresh": 0.01,
+    "feature": "max score, 0 if none"
+  },
+  "standardization": "Train 640장 평균·표준편차 (fit=train)",
+  "pose_ms_per_img": 73.7478323749383,
+  "obj_ms_per_img": 83.67705562501214,
+  "screening_passed": [
+    "box_center_y",
+    "wrist_cross_body",
+    "wrist_height_diff",
+    "knee_height_diff",
+    "arms_up_count",
+    "wrist_below_hip",
+    "hip_angle_min",
+    "thigh_drop",
+    "torso_lean",
+    "arm_extension_max",
+    "arm_horizontal",
+    "wrist_distance",
+    "torso_twist",
+    "visible_kp_ratio",
+    "box_aspect",
+    "hip_to_ankle",
+    "wrist_near_face",
+    "ankle_x_spread",
+    "shoulder_width",
+    "box_area_ratio",
+    "n_persons"
+  ],
+  "tested_single": [
+    "box_center_y",
+    "wrist_cross_body",
+    "wrist_height_diff",
+    "knee_height_diff",
+    "arms_up_count",
+    "wrist_below_hip",
+    "hip_angle_min",
+    "thigh_drop",
+    "torso_lean",
+    "arm_extension_max"
+  ],
+  "n_candidates_tested_vs_md30": 20,
+  "passed_main": [
+    "add_frisbee_score"
+  ],
+  "confirm_pass": true,
+  "cv_pass": true,
+  "note": "Test 전에 최종 학습 seed를 미리 정할 것. Test에도 같은 포즈·원반 추출 설정과 Train 표준화 값을 적용"
+}

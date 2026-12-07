@@ -1,0 +1,3 @@
+﻿run,seeds,swa_start,outputs,model,variant,augs,trainable,epochs,img_size,optimizer,lrs,momentum,inset_thresh,inset_size_448,inset_context,inset_border_448
+adam,"[42, 43, 44]",16,"[""inset_rerun"", ""inset_swa""]",resnet18,inset,[],"[""layer4"", ""fc""]",30,448,adam,"{""layer4"": 0.0003, ""fc"": 0.001}",,0.5,160,1.6,3
+sgd,"[42, 43, 44]",16,"[""sgd"", ""sgd_swa""]",resnet18,inset,[],"[""layer4"", ""fc""]",30,448,sgd,"{""layer4"": 0.01, ""fc"": 0.01}",0.9,0.5,160,1.6,3
