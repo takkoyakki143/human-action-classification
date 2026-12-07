@@ -222,7 +222,7 @@ flowchart LR
 | 관찰 | 박태상 | 서윤하 | 정현진 | 신유정 |
 |---|---|---|---|---|
 | 사전학습 효과 | 공통 기준선: Scratch 0.575 → FE 0.877 / Full FT 0.866 | (공통 기준선 정리·재학습 담당) | Scratch 최고 0.517 → TL 최고 0.922 ~ 0.924 | 0.521 → FE 0.877 / layer4+fc 0.900 / Full FT 0.838 |
-| TL 전략 간 차이 | layer4+fc가 3 seed 모두 FE·Full FT보다 높음 | 1%p 미만, Partial FT(layer3+4+fc)가 가장 높음 | 0.002 이내, 평균은 Partial FT가 가장 높음 | 256에서 layer4+fc 0.912가 fc만 0.877, layer3까지 0.886, 전체 0.885보다 높음 |
+| TL 전략 간 차이 | layer4 LR 3e-4에서 layer4+fc가 3 seed 모두 FE·Full FT보다 높음 | 1%p 미만, Partial FT(layer3+4+fc)가 가장 높음 | 0.002 이내, 평균은 Partial FT가 가장 높음 | 256에서 layer4+fc 0.912가 fc만 0.877, layer3까지 0.886, 전체 0.885보다 높음 |
 | 입력 해상도 | 224 → 448까지 꾸준히 상승, 512부터 정체 | 224 → 320 Padding에서 3 seed 모두 상승 | 224 → 256 → 320 평균 0.892 → 0.901 → 0.909 | 224 → 256에서 0.900 → 0.911 |
 | 전처리 | Padding 유지 + 원반 확대 창이 가장 효과적, 사람·원반만 잘라내기는 악화 | CenterCrop 320이 Padding 320보다 높음 | ZoomCrop·CenterCrop이 높고 Padding이 가장 낮음 | 인물 주변 맥락을 남기는 Crop(N3) 0.925가 Padding 0.911보다 높음 (정답 인물 박스 사용) |
 | 증강·규제 | 증강 3종, Label Smoothing, WD, Dropout, Mixup, L2-SP 모두 미채택 | 기본 튜닝 변화가 모두 seed 간 표준편차 이내 | 증강·규제 미사용 | 회전·색 변화·LR·SGD·WD 단독 변경은 ±0.01 이내 또는 하락, Crop 위 좌우 반전(N5)만 상승 |
