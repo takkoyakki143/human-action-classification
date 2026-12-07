@@ -92,16 +92,19 @@ human-action-classification/
 │   ├── 21 ~ 22                    # 사진을 바꾸는 방식(직렬 구조): 원반 확대 창 → 최종 후보
 │   ├── 23, 23_2, 23_3, 24         # 과적합 최종 점검(증강, L2-SP, SGD·SWA), SGD 교차검증
 │   └── 25_test.ipynb              # Test 단 1회 평가
-├── results/                       # 실험별 조건·seed별 결과·판정표
+├── results/                       # 실험별 폴더: 조건 파일, seed별 결과, 판정표, 검출 결과, 최종 선택(final_choice.json)
 ├── figures/                       # 그래프
 └── outputs/                       # 체크포인트 (Git에 포함하지 않음)
 ```
+
+> 공통 코드를 `src/` 같은 별도 모듈로 나누지 않고 각 노트북 안에 두었습니다. 노트북 하나만 위에서 아래로 읽으면 그 실험의 전체 과정을 따라갈 수 있습니다.
 
 ## 3. 설치 및 실행 방법
 
 ### 환경 설치
 
-- Python 버전은 `.python-version`(3.14), 패키지와 버전은 `pyproject.toml` 및 `uv.lock`을 확인합니다. PyTorch는 CUDA 12.8 빌드를 사용합니다.
+- 검증한 환경: Python 3.14, PyTorch 2.10.0, torchvision 0.25.0, CUDA 12.8, Windows + RTX 5060 Laptop GPU(8GB). 전체 패키지와 버전은 `pyproject.toml` 및 `uv.lock`을 확인합니다.
+- `pyproject.toml`은 CUDA 12.8용 PyTorch를 받도록 고정되어 있습니다. GPU가 없는 환경과 다른 CUDA 버전은 검증하지 않았고, GPU 없이 실행하면 검출(16·20·25번)과 학습이 매우 느립니다. macOS처럼 CUDA용 PyTorch를 설치할 수 없는 환경에서는 `pyproject.toml`의 PyTorch 설치 주소(`cu128`)를 바꿔야 합니다.
 - [uv 공식 설치 안내](https://docs.astral.sh/uv/getting-started/installation/)에 따라 uv를 설치한 뒤, 프로젝트 폴더에서 의존성을 설치합니다.
 
 ```bash
@@ -110,6 +113,21 @@ cd human-action-classification
 git checkout 태상
 uv sync
 ```
+
+### 목적별 안내
+
+```mermaid
+flowchart LR
+    Q{"무엇을 하려나요?"} -->|결과만 확인| R["실행 없이 확인<br/>README · results/ · figures/<br/>노트북에 저장된 출력"]
+    Q -->|실험 재현| P["data/ 준비 → uv sync<br/>→ 01 ~ 24번 순서대로 실행"]
+    P --> T["25번: Test 결과 확인<br/>(잠금 규칙은 아래 참고)"]
+```
+
+### Git에 포함되지 않는 것
+
+- **데이터(`data/`):** 튜터에게 받은 데이터라 저장소에 올리지 않았습니다. 새로 받은 사람은 데이터를 따로 받아 아래 구조대로 넣어야 합니다.
+- **모델 가중치(`*.pt`, `*.pth`)와 `outputs/`:** 용량 때문에 제외했습니다. 최종 모델 가중치(`results/23_3_sgd_swa/main/sgd/model_seed42.pt`)는 `23_3_sgd_swa.ipynb`를 실행하면 만들어집니다.
+- **25번 Test 잠금과 재학습 가중치:** `results/25_test/TEST_LOCK.json`에 Test에 쓴 가중치의 SHA-256 값(파일 지문)이 기록되어 있습니다. 잠금 파일이 있으면 25번은 Test를 다시 계산하지 않고 저장된 결과만 보여주며, 가중치가 기록과 다르면 멈춥니다. 다시 학습한 가중치는 GPU 연산의 미세한 차이로 지문이 달라질 수 있으므로, Test 결과는 저장된 기록(`results/25_test/`, 25번 노트북 출력)으로 확인합니다.
 
 ### 데이터 준비 및 실행
 
@@ -125,6 +143,19 @@ uv sync
 | 21 ~ 22 | 사진 변환 실험, 원반 확대 창 | 각 약 20 ~ 50분 |
 | 23 ~ 24 | 과적합 최종 점검, SGD 교차검증 | 각 약 10 ~ 25분 |
 | 25 | Test 1회 평가 | 약 5 ~ 6분 |
+
+노트북끼리는 저장된 결과 파일로 이어집니다.
+
+```mermaid
+flowchart LR
+    D[("data/<br/>튜터 제공")] --> A["01 ~ 15<br/>기준선 · 개선 실험"]
+    D --> B["16 · 20<br/>사람·원반 검출 결과 저장"]
+    B --> C["21 ~ 24<br/>사진 변환 · 최종 점검"]
+    C --> W["23_3: 최종 가중치<br/>model_seed42.pt"]
+    C --> F["24: final_choice.json<br/>최종 모델 선택 기록"]
+    W --> T["25: Test 1회 평가"]
+    F --> T
+```
 
 - 16번과 20번은 처음 실행할 때 COCO로 사전학습된 검출 모델(Keypoint R-CNN, Faster R-CNN) 가중치를 내려받습니다. 검출 결과는 `results/`에 저장되어 이후 노트북에서 다시 씁니다.
 - 25번은 Test를 **한 번만** 평가하도록 잠금 파일(`results/25_test/TEST_LOCK.json`)을 만들고, 사용한 가중치의 SHA-256 값도 함께 기록합니다. 다시 실행하면 새로 계산하지 않고 저장된 결과만 보여줍니다.
@@ -145,10 +176,24 @@ uv sync
 
 ### 공정하게 비교하기 위해 지킨 것
 
-- **같은 조건:** 모든 방식에 같은 분할, 같은 전처리, 같은 지표를 썼습니다. 실험마다 바뀐 조건은 `results/` 안의 `conditions.csv`에 자동으로 기록했습니다.
+- **같은 조건:** 모든 방식에 같은 분할, 같은 전처리, 같은 지표를 썼습니다. 실험마다 바뀐 조건은 자동으로 기록했습니다. 13번까지는 실험마다 저장한 `*_summary.csv`에, 14번부터는 실험별 결과 폴더의 `conditions.csv`(예: `results/24_sgd_cv/conditions.csv`, 16번만 `conditions.json`)에 남아 있습니다.
 - **여러 seed로 짝 비교:** 후보마다 여러 seed로 학습하고, 같은 seed끼리 짝지어 "몇 번 이기고 몇 번 졌는지"를 봤습니다. 평균이 조금 높아도 한 번이라도 지면 채택하지 않았습니다.
 - **규칙은 결과보다 먼저:** 판정 규칙을 실험 전에 노트북에 적어 두고 결과를 본 뒤에는 바꾸지 않았습니다. 22번부터는 팀 공통 seed 42/43/44로 바꾸면서 규칙도 새로 정했는데, 이것도 실험 전에 기록했습니다.
 - **Validation만 믿지 않기:** 같은 Validation 160장으로 후보를 여러 번 고르면 우연히 잘 맞은 후보가 뽑힐 수 있습니다. 그래서 최종 후보는 Train 640장을 5등분해 번갈아 평가하는 **교차검증**으로 한 번 더 확인했습니다.
+
+```mermaid
+flowchart LR
+    A["판정 규칙을<br/>노트북에 먼저 기록"] --> B["후보를 여러 seed로 학습<br/>(22번부터 42 · 43 · 44)"]
+    B --> C{"같은 seed끼리 짝 비교<br/>한 번도 지지 않았나?"}
+    C -->|아니오| X["미채택"]
+    C -->|예| D{"최종 후보라면<br/>Train 5겹 교차검증에서도 앞서나?"}
+    D -->|아니오| X
+    D -->|예| E["채택"]
+    classDef ok fill:#d4edda,stroke:#28a745,color:#000
+    classDef no fill:#f8d7da,stroke:#dc3545,color:#000
+    class E ok
+    class X no
+```
 
 ### 점수 흐름 한눈에 보기
 
@@ -361,26 +406,49 @@ uv sync
 
 ### 실험 흐름 한눈에 보기
 
-| 단계 | 시도 | 판단 | Val Macro F1 |
-|---|---|---|---|
-| 기준선 | Scratch / Feature Extraction / Full Fine-tuning | 사전학습이 필수 | 0.584 / 0.876 / 0.891 |
-| 사이클 1 | layer4+fc만 학습, 학습률 분리 | **채택** | 0.901 |
-| 사이클 2 | 증강 3종 / 해상도 448 | 증강 미채택, **해상도 채택** | 0.917 |
-| 사이클 3 | Label Smoothing, layer3 확장, Weight Decay, Dropout, Mixup | 모두 미채택 → 과적합은 병목이 아님 | - |
-| 사이클 4 | 자세 숫자 + 원반 확률 붙이기 | 원인 확인 (구조 제약으로 최종 후보 불가) | - |
-| 사이클 5 | 자르기 / 골격 그리기 / 원반 테두리 | 미채택 (원반 쪽만 가능성 확인) | (테두리 0.935) |
-| 사이클 6 | 원반 확대 창 | **채택** | 0.949 |
-| 사이클 7 | 증강 / L2-SP / SWA / **SGD** | **SGD로 교체** (교차검증으로 사후 확인) | **0.964** |
+초록은 채택, 빨강은 미채택, 노랑은 원인 확인용 분석입니다. 숫자는 Validation Macro F1입니다.
+
+```mermaid
+flowchart TD
+    B["기준선<br/>Scratch 0.584 · Feature Extraction 0.876 · Full Fine-tuning 0.891<br/>→ 사전학습이 필수"]
+    C1["사이클 1 · layer4+fc만 학습, 학습률 분리<br/>채택 · 0.901"]
+    C2["사이클 2 · 증강 3종은 미채택, 해상도 448 채택<br/>0.917"]
+    C3["사이클 3 · Label Smoothing, layer3 확장, Weight Decay, Dropout, Mixup<br/>모두 미채택 → 과적합은 병목이 아님"]
+    C4["사이클 4 · 자세 숫자 + 원반 확률 붙이기<br/>원인 확인 (구조 제약으로 최종 후보 불가)"]
+    C5["사이클 5 · 자르기 / 골격 그리기 / 원반 테두리<br/>미채택 (원반 쪽만 가능성 확인, 테두리 0.935)"]
+    C6["사이클 6 · 원반 확대 창<br/>채택 · 0.949"]
+    C7["사이클 7 · 증강 / L2-SP / SWA / SGD<br/>SGD로 교체 (교차검증으로 사후 확인) · 0.964"]
+    T["Test 1회 평가 · 0.938"]
+    B --> C1 --> C2 --> C3 --> C4 --> C5 --> C6 --> C7 --> T
+    classDef ok fill:#d4edda,stroke:#28a745,color:#000
+    classDef no fill:#f8d7da,stroke:#dc3545,color:#000
+    classDef info fill:#fff3cd,stroke:#e0a800,color:#000
+    class C1,C2,C6,C7 ok
+    class C3,C5 no
+    class C4 info
+```
 
 ## 6. 최종 모델과 Test 결과
 
 ### 최종 모델
 
-```text
-원본 사진 → 사람 검출(Keypoint R-CNN) · 원반 검출(Faster R-CNN v2)   ← COCO 사전학습, 고정
-          → 원반이 있으면 확대해서 구석에 창으로 붙이기 (없으면 원본 그대로)
-          → 비율 유지 Resize + 검은 Padding, 448×448
-          → ResNet18 (ImageNet 가중치에서 시작, layer4와 fc만 학습) → 8개 행동 중 하나
+```mermaid
+flowchart LR
+    A["원본 사진<br/>(RGB 픽셀만)"] --> L["비율 유지 Resize<br/>+ 검은 Padding<br/>448×448"]
+    A --> F["원반 검출<br/>Faster R-CNN v2"]
+    A --> P["사람 검출<br/>Keypoint R-CNN"]
+    L --> Q{"원반 점수<br/>0.5 이상?"}
+    F -.->|"원반 상자"| Q
+    Q -->|예| I["원반 주변을 원본에서 잘라<br/>확대한 창을 구석에 붙이기"]
+    Q -->|아니오| N["창 없이 그대로"]
+    P -.->|"사람 상자<br/>(구석 고를 때만)"| I
+    I --> R["ResNet18<br/>ImageNet 가중치에서 시작<br/>layer4 + fc만 학습"]
+    N --> R
+    R --> O["8개 행동 중 하나"]
+    subgraph DET ["검출 모델 · COCO 사전학습 · 고정"]
+        F
+        P
+    end
 ```
 
 | 항목 | 설정 |
@@ -485,13 +553,16 @@ Test 전에 두 가지를 확인했습니다. 첫째, 검출 모델을 다시 �
 
 #### 비용
 
-| 단계 | 사진 1장당 시간 (Test 1,231장 중앙값, RTX 5060 Laptop) |
-|---|---|
-| 사람 검출 (Keypoint R-CNN) | 69ms |
-| 원반 검출 (Faster R-CNN v2) | 82ms |
-| 사진 바꾸기 (CPU) | 2.9ms |
-| ResNet18 분류 (1장씩) | 2.4ms |
-| **합계** | **약 156ms (약 0.16초, 초당 약 6장), 그중 97%가 검출** |
+```mermaid
+pie showData
+    title 사진 1장당 처리 시간 (ms, Test 1,231장 중앙값, RTX 5060 Laptop)
+    "사람 검출 (Keypoint R-CNN)" : 69
+    "원반 검출 (Faster R-CNN v2)" : 82
+    "사진 바꾸기 (CPU)" : 2.9
+    "ResNet18 분류 (1장씩)" : 2.4
+```
+
+**합계 약 156ms (약 0.16초, 초당 약 6장)이고, 그중 97%가 검출 모델 시간입니다.**
 
 - 평균값(사람 273ms, 원반 344ms)은 11%의 사진에서 몇 초씩 튄 지연 때문에 부풀려져 있어 중앙값을 썼습니다. 튄 사진은 사람이 많이 잡힌 경우(평균 6.8명 vs 2.8명)가 많았지만, 원인은 확정하지 못했습니다(노트북 GPU의 메모리·초기화 부담으로 추정).
 - ResNet18 단독은 장당 2.4ms라, 검출 때문에 전체가 약 65배 무거워졌습니다.
