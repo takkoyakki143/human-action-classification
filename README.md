@@ -1,5 +1,5 @@
 # 사진 한 장으로 사람의 행동 맞히기: ResNet18 학습 전략 비교와 오류 분석 기반 개선
-![Uploading zzal.png…]()
+![zzal](figures/zzal.png)
 사람이 찍힌 정지 사진을 8가지 행동(등반, 점프, 자전거, 승마, 보트, 달리기, 활쏘기, 프리스비) 중 하나로 분류했습니다. 팀원 네 명이 문제 정의부터 개인 최종 후보 선정까지 각자 진행한 뒤, Validation 결과로 비교해 팀 최종 모델을 골랐습니다.
 
 같은 ResNet18로 Scratch와 Transfer Learning을 비교한 팀 공통 기준선(윤하, `notebooks/01` ~ `10`)에서 Validation Macro F1은 Scratch 0.575, Feature Extraction 0.877, Full Fine-tuning 0.866(seed 42)이었습니다. 이후 오류 분석에서 세운 가설로 개선 실험을 반복해, **원반 검출 → 확대 창(inset) 합성 → ResNet18(layer4+fc, 448 입력, SGD)** 직렬 구조를 팀 최종 모델로 정했습니다. 최종 모델의 Validation Macro F1은 0.962(seed 42), Train 5겹 교차검증 0.945, **Test Macro F1 0.938**(1,231장, 1회 평가)입니다.
