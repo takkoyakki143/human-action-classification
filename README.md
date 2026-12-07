@@ -216,8 +216,8 @@ flowchart LR
 | 방식 | 하는 일 | 학습하는 파라미터 | Validation Macro F1 | 학습 시간 |
 |---|---|---|---|---|
 | Scratch | 무작위 상태에서 전부 학습 | 11,180,616 (전체) | 0.584 | 약 100초 |
-| Feature Extraction | ImageNet에서 배운 부분은 고정, 마지막 분류층(fc)만 학습 | 4,104 | 0.876 | 약 73초 |
-| Full Fine-tuning | 사전학습 가중치에서 시작해 전체를 조금씩 학습 | 11,180,616 (전체) | 0.891 | 약 98초 |
+| Feature Extraction | ImageNet에서 배운 부분은 고정, 마지막 분류층(fc)만 학습 | 4,104 | 0.876 | 약 71초 |
+| Full Fine-tuning | 사전학습 가중치에서 시작해 전체를 조금씩 학습 | 11,180,616 (전체) | 0.891 | 약 100초 |
 
 (seed 42, 224px, 30 Epoch, Batch 32, Adam 기준)
 
