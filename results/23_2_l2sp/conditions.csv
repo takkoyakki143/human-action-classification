@@ -1,0 +1,4 @@
+﻿exp,seeds,model,variant,augs,trainable,lrs,epochs,img_size,inset_thresh,inset_size_448,inset_context,inset_border_448,l2sp_alpha,l2sp_beta,optimizer,desc
+inset,"[42, 43, 44]",resnet18,inset,[],"[""layer4"", ""fc""]","{""layer4"": 0.0003, ""fc"": 0.001}",30,448,0.5,160,1.6,3,0.0,0.0,Adam,"기준: 23번 inset (L2-SP 없음, 저장 결과 재사용)"
+inset_l2sp_a0.01,"[42, 43, 44]",resnet18,inset,[],"[""layer4"", ""fc""]","{""layer4"": 0.0003, ""fc"": 0.001}",30,448,0.5,160,1.6,3,0.01,0.01,Adam,"inset + L2-SP (α=0.01, β=0.01)"
+inset_l2sp_a0.1,"[42, 43, 44]",resnet18,inset,[],"[""layer4"", ""fc""]","{""layer4"": 0.0003, ""fc"": 0.001}",30,448,0.5,160,1.6,3,0.1,0.01,Adam,"inset + L2-SP (α=0.1, β=0.01)"

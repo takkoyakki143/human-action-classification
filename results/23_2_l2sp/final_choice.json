@@ -1,0 +1,95 @@
+{
+  "final_exp": "inset",
+  "desc": "기준: 23번 inset (L2-SP 없음, 저장 결과 재사용)",
+  "structure": "serial: detectors → inset transform → ResNet18 (fc 512→8)",
+  "config": {
+    "model": "resnet18",
+    "variant": "inset",
+    "augs": [],
+    "trainable": [
+      "layer4",
+      "fc"
+    ],
+    "lrs": {
+      "layer4": 0.0003,
+      "fc": 0.001
+    },
+    "epochs": 30,
+    "img_size": 448,
+    "inset_thresh": 0.5,
+    "inset_size_448": 160,
+    "inset_context": 1.6,
+    "inset_border_448": 3,
+    "l2sp_alpha": 0.0,
+    "l2sp_beta": 0.0,
+    "optimizer": "Adam",
+    "desc": "기준: 23번 inset (L2-SP 없음, 저장 결과 재사용)"
+  },
+  "augs_train_only": [],
+  "l2sp_alpha": 0.0,
+  "l2sp_beta": 0.0,
+  "weights_seed42": "c:\\Users\\power\\Documents\\human-action-classification\\results\\23_final_check\\main\\inset\\model_seed42.pt",
+  "final_train_seed": 42,
+  "train_data": "Train 640장 (Val 160장으로 검증)",
+  "val_f1_seed42": 0.9486240621734099,
+  "val_f1_mean": 0.9488725039419877,
+  "val_loss_mean": 0.18020745615164438,
+  "frisbee_detector": {
+    "model": "fasterrcnn_resnet50_fpn_v2",
+    "weights": "COCO_V1",
+    "label": "frisbee",
+    "box_score_thresh": 0.01,
+    "inset_thresh": 0.5
+  },
+  "person_detector": {
+    "model": "keypointrcnn (16번 설정)",
+    "person_score_thresh": 0.5,
+    "pick": "highest score person",
+    "use": "확대 창 구석 고르기"
+  },
+  "inset": {
+    "size_448": 160,
+    "context": 1.6,
+    "border_448": 3,
+    "color": [
+      0,
+      255,
+      255
+    ],
+    "corner_rule": "원반(+여유)·사람 상자를 가장 적게 가리는 구석, 같으면 검은 여백 쪽, 그다음 TR→TL→BR→BL"
+  },
+  "preprocess": {
+    "img_size": 448,
+    "letterbox_fill": [
+      0,
+      0,
+      0
+    ],
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "test_aug": null
+  },
+  "pose_ms_per_img": 73.7478323749383,
+  "obj_ms_per_img": 83.67705562501214,
+  "rules": {
+    "adopt": "F1 차이 ≥ -0.01 AND Val Loss 3승 0패 & 평균 5% 이상 감소 (기준: 23번 inset)",
+    "cv": "seed [42], 5겹: 640장 Macro F1 차이 ≥ -0.01 AND Val Loss 4겹 이상 낮음"
+  },
+  "l2sp_alphas_tested": [
+    0.01,
+    0.1
+  ],
+  "l2sp_passed": [],
+  "final_candidate": "inset",
+  "cv_pass": null,
+  "analysis_source": "23_final_check",
+  "note": "24번: Test 1,231장에 같은 검출 모델·기준·inset 변환을 적용하고, 이 가중치로 한 번만 평가"
+}

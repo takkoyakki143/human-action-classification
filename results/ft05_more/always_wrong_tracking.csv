@@ -1,0 +1,12 @@
+﻿image_id,true,most_common_wrong_pred,res320_ctrl,res224,res384,res448,res320_wd,res320_drop,res320_mixup,judgment
+s40_095e4ae395f5b0a66a65,running,jumping,8,8,8,8,8,8,8,running
+s40_2bed7f28812f4c7a35c0,running,riding_a_horse,8,2,8,7,8,6,1,running
+s40_6a57733cf098a8d69fa7,running,riding_a_bike,8,8,8,8,8,8,8,running
+s40_7c7994ed193a3535ddc3,running,throwing_frisby,8,8,8,8,8,8,8,running
+s40_7d86e38dedf2410e2847,running,jumping,8,8,8,8,8,8,4,running
+s40_b44a82f7664c7de7fd3c,running,jumping,8,2,1,0,8,8,4,running
+s40_639459f79e5140315b9e,shooting_an_arrow,throwing_frisby,8,8,8,2,8,8,8,shooting_an_arrow
+s40_029af1e3d7b9729f517c,throwing_frisby,running,8,8,8,8,8,8,8,throwing_frisby
+s40_6e58f8b80c338761eae5,throwing_frisby,shooting_an_arrow,8,8,8,8,8,8,8,throwing_frisby
+s40_d1d1175e26edf4a368a2,throwing_frisby,jumping,8,7,8,8,8,8,6,throwing_frisby
+s40_f15ed94d85c5aecd8d69,throwing_frisby,jumping,8,8,8,8,8,8,8,throwing_frisby

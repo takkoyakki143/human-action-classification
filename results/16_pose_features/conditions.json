@@ -1,0 +1,22 @@
+{
+  "pose_model": "torchvision keypointrcnn_resnet50_fpn",
+  "weights": "KeypointRCNN_ResNet50_FPN_Weights.COCO_V1",
+  "input": "original image (no resize/padding), RGB 0~1",
+  "split_used": "train only",
+  "person_selection": "highest score among score >= PERSON_SCORE_THRESH",
+  "PERSON_SCORE_THRESH": 0.5,
+  "KP_SCORE_THRESH": 2.0,
+  "RAW_SCORE_FLOOR": 0.3,
+  "scale_norm": "person box height",
+  "features": [
+    "wrist_above_head",
+    "ankle_height_diff",
+    "knee_angle_mean",
+    "knee_angle_diff",
+    "elbow_angle_mean"
+  ],
+  "extract_time_s": 46.51609589997679,
+  "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "torch": "2.10.0+cu128",
+  "torchvision": "0.25.0+cu128"
+}

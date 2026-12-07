@@ -1,0 +1,2 @@
+experiment_name,split,epoch,loss,accuracy,macro_precision,macro_recall,macro_f1
+ft03_flip_s5025,validation,12,0.3454375833272934,0.90625,0.9118754767353165,0.90625,0.9043526652298466

@@ -1,0 +1,2 @@
+﻿candidate,ref,oof_f1_cand,oof_f1_inset,oof_diff,oof_acc_cand,oof_acc_inset,fold_wins,fold_ties,cv_pass
+sgd,inset,0.945269444073927,0.9389049718896898,0.006364472184237191,0.9453125,0.9390625,5,0,True

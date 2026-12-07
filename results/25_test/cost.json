@@ -1,0 +1,12 @@
+{
+  "person_ms_mean": 272.5128344434212,
+  "person_ms_median": 69.30020000436343,
+  "frisbee_ms_mean": 343.75014532884256,
+  "frisbee_ms_median": 81.61669999390142,
+  "inset_transform_ms": 2.9207912266517706,
+  "classify_ms_batch64": 2.563675792026655,
+  "classify_ms_batch1": 2.4034000089159235,
+  "ref_person_ms_trainval": 73.7478323749383,
+  "ref_frisbee_ms_trainval": 83.67705562501214,
+  "device": "NVIDIA GeForce RTX 5060 Laptop GPU"
+}

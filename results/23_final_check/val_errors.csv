@@ -1,0 +1,12 @@
+﻿image_id,true,pred_seed42,n_wrong,has_inset
+s40_095e4ae395f5b0a66a65,run,horse,3,False
+s40_6e58f8b80c338761eae5,frisbee,jump,3,False
+s40_6a57733cf098a8d69fa7,run,horse,3,False
+s40_835fb4340fd1f1fa3934,bike,climb,3,False
+s40_7c7994ed193a3535ddc3,run,frisbee,3,False
+s40_7d86e38dedf2410e2847,run,jump,3,False
+s40_4008967e9f1786f74e40,arrow,arrow,2,False
+s40_2bed7f28812f4c7a35c0,run,horse,1,False
+s40_029af1e3d7b9729f517c,frisbee,run,1,True
+s40_762c544fe130664503fe,jump,jump,1,False
+s40_f19bbfc4498a1929c0a3,run,run,1,False

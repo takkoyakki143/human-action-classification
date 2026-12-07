@@ -1,0 +1,5 @@
+﻿exp,seeds,model,variant,trainable,lrs,epochs,img_size,mark_thresh,mark_width_448,inset_thresh,inset_size_448,inset_context,inset_border_448,desc
+res448,"[42, 43, 44]",resnet18,orig,"[""layer4"", ""fc""]","{""layer4"": 0.0003, ""fc"": 0.001}",30,448,,,,,,,기준: 원본 Resize+Padding 448
+mark_fr,"[42, 43, 44]",resnet18,mark,"[""layer4"", ""fc""]","{""layer4"": 0.0003, ""fc"": 0.001}",30,448,0.5,3.0,,,,,"검출된 원반에 테두리 표시 (21번과 같음, 새 규칙으로 재평가)"
+inset_fr,"[42, 43, 44]",resnet18,inset,"[""layer4"", ""fc""]","{""layer4"": 0.0003, ""fc"": 0.001}",30,448,,,0.5,160.0,1.6,3.0,검출된 원반 확대 창(inset)을 구석에 붙임
+combo_mark_inset,"[42, 43, 44]",resnet18,mark_inset,"[""layer4"", ""fc""]","{""layer4"": 0.0003, ""fc"": 0.001}",30,448,0.5,3.0,0.5,160.0,1.6,3.0,"통과 변환 모두 적용 (조합): mark_fr, inset_fr"

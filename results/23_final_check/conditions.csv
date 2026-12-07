@@ -1,0 +1,5 @@
+﻿exp,seeds,model,variant,augs,trainable,lrs,epochs,img_size,inset_thresh,inset_size_448,inset_context,inset_border_448,flip_p,color_strength,affine,aug_seed_offset,desc
+inset,"[42, 43, 44]",resnet18,inset,[],"[""layer4"", ""fc""]","{""layer4"": 0.0003, ""fc"": 0.001}",30,448,0.5,160,1.6,3,,,,1000,기준: 22번 inset_fr 그대로 (증강 없음)
+inset_flip,"[42, 43, 44]",resnet18,inset,"[""flip""]","[""layer4"", ""fc""]","{""layer4"": 0.0003, ""fc"": 0.001}",30,448,0.5,160,1.6,3,0.5,,,1000,inset + 좌우 반전
+inset_color,"[42, 43, 44]",resnet18,inset,"[""color""]","[""layer4"", ""fc""]","{""layer4"": 0.0003, ""fc"": 0.001}",30,448,0.5,160,1.6,3,,0.2,,1000,inset + color
+inset_affine,"[42, 43, 44]",resnet18,inset,"[""affine""]","[""layer4"", ""fc""]","{""layer4"": 0.0003, ""fc"": 0.001}",30,448,0.5,160,1.6,3,,,"{""deg"": 5.0, ""trans"": 0.03, ""scale"": [0.95, 1.05]}",1000,inset + affine

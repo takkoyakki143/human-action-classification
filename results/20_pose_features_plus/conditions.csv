@@ -1,0 +1,15 @@
+﻿exp,desc,fusion,img_size,epochs,batch,optimizer,trainable,lrs,pose_hidden,pose_layers,n_features,n_pose_inputs,added
+res448_ctrl,"대조군 res448 (15번, 참고용)",none,448,30,32,Adam,layer4+fc,"{""layer4"": 0.0003, ""fc"": 0.001}",16,1,5,0,
+md30,pose_branch_md (16번),branch@md0.3,448,30,32,Adam,layer4+fc+pose_mlp,"{""layer4"": 0.0003, ""fc"": 0.001, ""pose_mlp"": 0.001}",16,1,5,10,
+add_frisbee_score,md30 + 원반 검출 점수,branch@md0.3,448,30,32,Adam,layer4+fc+pose_mlp,"{""layer4"": 0.0003, ""fc"": 0.001, ""pose_mlp"": 0.001}",16,1,6,12,frisbee_score
+add_box_center_y,md30 + box_center_y (C),branch@md0.3,448,30,32,Adam,layer4+fc+pose_mlp,"{""layer4"": 0.0003, ""fc"": 0.001, ""pose_mlp"": 0.001}",16,1,6,12,box_center_y
+add_wrist_cross_body,md30 + wrist_cross_body (D),branch@md0.3,448,30,32,Adam,layer4+fc+pose_mlp,"{""layer4"": 0.0003, ""fc"": 0.001, ""pose_mlp"": 0.001}",16,1,6,12,wrist_cross_body
+add_wrist_height_diff,md30 + wrist_height_diff (B),branch@md0.3,448,30,32,Adam,layer4+fc+pose_mlp,"{""layer4"": 0.0003, ""fc"": 0.001, ""pose_mlp"": 0.001}",16,1,6,12,wrist_height_diff
+add_knee_height_diff,md30 + knee_height_diff (A),branch@md0.3,448,30,32,Adam,layer4+fc+pose_mlp,"{""layer4"": 0.0003, ""fc"": 0.001, ""pose_mlp"": 0.001}",16,1,6,12,knee_height_diff
+add_arms_up_count,md30 + arms_up_count (A),branch@md0.3,448,30,32,Adam,layer4+fc+pose_mlp,"{""layer4"": 0.0003, ""fc"": 0.001, ""pose_mlp"": 0.001}",16,1,6,12,arms_up_count
+add_wrist_below_hip,md30 + wrist_below_hip (C),branch@md0.3,448,30,32,Adam,layer4+fc+pose_mlp,"{""layer4"": 0.0003, ""fc"": 0.001, ""pose_mlp"": 0.001}",16,1,6,12,wrist_below_hip
+add_hip_angle_min,md30 + hip_angle_min (A),branch@md0.3,448,30,32,Adam,layer4+fc+pose_mlp,"{""layer4"": 0.0003, ""fc"": 0.001, ""pose_mlp"": 0.001}",16,1,6,12,hip_angle_min
+add_thigh_drop,md30 + thigh_drop (C),branch@md0.3,448,30,32,Adam,layer4+fc+pose_mlp,"{""layer4"": 0.0003, ""fc"": 0.001, ""pose_mlp"": 0.001}",16,1,6,12,thigh_drop
+add_torso_lean,md30 + torso_lean (A),branch@md0.3,448,30,32,Adam,layer4+fc+pose_mlp,"{""layer4"": 0.0003, ""fc"": 0.001, ""pose_mlp"": 0.001}",16,1,6,12,torso_lean
+add_arm_extension_max,md30 + arm_extension_max (B),branch@md0.3,448,30,32,Adam,layer4+fc+pose_mlp,"{""layer4"": 0.0003, ""fc"": 0.001, ""pose_mlp"": 0.001}",16,1,6,12,arm_extension_max
+add_all23,md30 + 새 포즈 피처 23개 묶음,branch@md0.3,448,30,32,Adam,layer4+fc+pose_mlp,"{""layer4"": 0.0003, ""fc"": 0.001, ""pose_mlp"": 0.001}",16,1,28,56,"hip_angle_min, ankle_x_spread, knee_height_diff, hip_to_ankle, torso_lean, arms_up_count, arm_leg_opposite, box_aspect, arm_extension_max, arm_horizontal, wrist_near_face, wrist_distance, elbow_above_shoulder, wrist_height_diff, shoulder_width, n_persons, box_area_ratio, box_center_y, thigh_drop, wrist_below_hip, visible_kp_ratio, wrist_cross_body, torso_twist"

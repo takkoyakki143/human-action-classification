@@ -1,0 +1,3 @@
+﻿candidate,ref,f1_diff_mean,f1_diffs,val_loss_change_mean,val_loss_wins,noninferior,loss_ok,passed
+inset_l2sp_a0.01,inset,-0.009111721849967447,"[-0.0262, -0.0072, 0.0061]",0.2071815690832001,0,True,False,False
+inset_l2sp_a0.1,inset,-0.037074289389878334,"[-0.0455, -0.047, -0.0187]",0.6486751188431317,0,False,False,False

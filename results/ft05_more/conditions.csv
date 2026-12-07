@@ -1,0 +1,8 @@
+﻿exp,desc,img_size,epochs,trainable,lrs,optimizer,weight_decay,dropout,mixup_alpha,label_smoothing
+res320_ctrl,대조군: res320 (14번 결과 재사용),320,30,layer4+fc,"{""layer4"": 0.0003, ""fc"": 0.001}",Adam,0.0,0.0,0.0,0.0
+res224,"2단계: 해상도 224 (= B, 같은 코드로 추세 확인용)",224,30,layer4+fc,"{""layer4"": 0.0003, ""fc"": 0.001}",Adam,0.0,0.0,0.0,0.0
+res384,2단계: 해상도 384,384,30,layer4+fc,"{""layer4"": 0.0003, ""fc"": 0.001}",Adam,0.0,0.0,0.0,0.0
+res448,2단계: 해상도 448,448,30,layer4+fc,"{""layer4"": 0.0003, ""fc"": 0.001}",Adam,0.0,0.0,0.0,0.0
+res320_wd,3단계: weight decay 0.05 (AdamW),320,30,layer4+fc,"{""layer4"": 0.0003, ""fc"": 0.001}",AdamW,0.05,0.0,0.0,0.0
+res320_drop,3단계: fc 앞 Dropout 0.5,320,30,layer4+fc,"{""layer4"": 0.0003, ""fc"": 0.001}",Adam,0.0,0.5,0.0,0.0
+res320_mixup,3단계: Mixup alpha 0.2,320,30,layer4+fc,"{""layer4"": 0.0003, ""fc"": 0.001}",Adam,0.0,0.0,0.2,0.0

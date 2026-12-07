@@ -1,0 +1,4 @@
+﻿exp,desc,fusion,img_size,epochs,batch,trainable,lrs,optimizer,pose_dim,pose_hidden,kp_score_thresh,person_score_thresh
+res448_ctrl,"대조군: res448, 포즈 없음 (15번과 동일)",none,448,30,32,layer4+fc,"{""layer4"": 0.0003, ""fc"": 0.001}",Adam,0,0,2.0,0.5
+pose_concat,단순 연결: 이미지 512 + 포즈 10 → fc,concat,448,30,32,layer4+fc,"{""layer4"": 0.0003, ""fc"": 0.001}",Adam,10,0,2.0,0.5
+pose_branch,가지 추가: 이미지 512 + (포즈 10 → 16) → fc,branch,448,30,32,layer4+fc+pose_mlp,"{""layer4"": 0.0003, ""fc"": 0.001, ""pose_mlp"": 0.001}",Adam,10,16,2.0,0.5

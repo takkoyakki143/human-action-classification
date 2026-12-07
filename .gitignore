@@ -23,6 +23,11 @@ datasets/
 *.pth
 *.ckpt
 
+# 최종 모델 재현에 필요한 가중치 2개는 포함한다
+# (25번 Test 잠금 파일에 기록된 SHA-256과 같은 파일이어야 하므로 다시 학습한 파일로 대체할 수 없음)
+!results/23_3_sgd_swa/main/sgd/model_seed42.pt
+!results/23_final_check/main/inset/model_seed42.pt
+
 # Experiment outputs
 outputs/
 
