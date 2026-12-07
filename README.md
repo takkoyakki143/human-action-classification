@@ -37,7 +37,7 @@
 | `01_eda`, `02_preprocessing` | EDA, 전처리 | 학습 없음 | ✅ |
 | `03_scratch`, `04_feature_extraction`, `05_fine_tuning` | 세 학습 방식 기준선 | 각 약 2분 | 실행하면 다시 학습해 `results/baseline/`을 덮어씀 |
 | `06_baseline_comparison` | 기준선 비교 | 1분 이내 | ✅ |
-| `07` ~ `10` | 기본 튜닝, 전처리 탐색·Multi-Seed 검증 | 수십 분 ~ 수 시간 | 재실행 비권장, 저장된 출력으로 확인 |
+| `07_basic_tuning` ~ `10_preprocessing_seed_validation` | 기본 튜닝, 전처리 탐색·Multi-Seed 검증 | 수십 분 ~ 수 시간 | 재실행 비권장, 저장된 출력으로 확인 |
 | `11_finetuning_scope_태상` | Fine-tuning 학습 범위 비교 | 약 8분 | ✅ |
 | `12_multiseed_error_analysis_태상` | 여러 seed 검증, 오류 분석 | 약 30분 | ⚠️ Grad-CAM 셀은 체크포인트가 필요해 멈춤 |
 | `13_augmentation_resolution_태상` | 오류 분석 기반 증강·해상도 비교 | 약 1시간 | ⚠️ Grad-CAM 셀은 체크포인트가 필요해 멈춤 |
