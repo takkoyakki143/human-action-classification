@@ -4,7 +4,7 @@ ResNet18의 학습 전략 4종, 전처리 6종, 입력 해상도 3종을 3개 Se
 
 > Stanford 40 Actions 중 스포츠 관련 8개 행동을 활용하여 이미지 분류 모델의 학습·평가와 객체탐지·자세추정 기반 특징 결합 실험을 진행했습니다.
 
-*이 README는 `01_EDA.ipynb`부터 `06_08_Final_Comparison.ipynb`까지의 내용을 정리했습니다. 표의 수치는 각 Notebook의 실제 출력값이며, 그래프는 `figures/`에 저장했습니다. 최종 Test 평가는 `06_09_Final_Test_Evaluation.ipynb`에서 별도로 진행합니다.*
+*이 README는 정현진이 작성한 Notebook 13개(`01_eda_hyeonjin.ipynb` ~ `06_08_final_comparison_hyeonjin.ipynb`)의 내용을 정리했습니다. 같은 Notebook이 팀 저장소 `main` 브랜치의 `experiments/`(보기용)와 이 `현진` 브랜치의 `notebooks/`(실행용)에 있으며, 파일 이름 대응은 [3. 설치 및 실행 방법](#3-설치-및-실행-방법)의 표에 정리했습니다. 표의 수치는 각 Notebook의 실제 출력값이며, 그래프는 `figures/`에 저장했습니다.*
 
 ## 목차
 
@@ -40,16 +40,13 @@ ResNet18의 학습 전략 4종, 전처리 6종, 입력 해상도 3종을 3개 Se
 ## 2. 프로젝트 구조
 
 ```text
-active_dic/
+human-action-classification/  (현진 브랜치)
 ├── README.md
 ├── pyproject.toml
 ├── uv.lock
 ├── .python-version
 ├── .gitignore
-├── yolov8s-worldv2.pt                     # 객체탐지 (YOLO-World v2)
-├── yolo11n-pose.pt                        # 자세추정 (YOLO11-pose)
-├── weights/
-│   └── clip/ViT-B-32.pt                   # YOLO-World 클래스 지정용 텍스트 인코더
+├── notebooks/                             # 01_EDA.ipynb ~ 06_08_Final_Comparison.ipynb (13개)
 ├── action_dataset/
 │   ├── metadata.csv                       # 이미지 경로, split, 정답(target_id)
 │   ├── class_mapping.csv
@@ -57,15 +54,24 @@ active_dic/
 │       ├── train/                         # 640장
 │       ├── val/                           # 160장
 │       └── test/                          # 1,231장
-├── 01_EDA.ipynb ~ 06_08_Final_Comparison.ipynb
 ├── figures/                               # README 그래프
-└── results/
-    ├── full_factorial_v4/                 # 216회 학습의 설정·history·체크포인트·Validation 예측
-    ├── error_analysis/                    # Baseline 오분류 분석
-    ├── feature_fusion_v1/                 # 객체·자세 추출 결과, Partial Fine-tuning 기반 Feature Fusion
-    ├── feature_fusion_v2/                 # Feature Extraction 기반 Feature Fusion
-    └── feature_fusion_comparison_v2/      # 전체 비교, Selective_Fusion_3, 누수·과적합 검증(final_audit/)
+├── results/
+│   ├── full_factorial_v4/                 # 216회 학습의 설정·history·Validation 예측
+│   ├── error_analysis/                    # Baseline 오분류 분석
+│   ├── feature_fusion_v1/                 # 객체·자세 추출 결과, Partial Fine-tuning 기반 Feature Fusion
+│   ├── feature_fusion_v2/                 # Feature Extraction 기반 Feature Fusion
+│   └── feature_fusion_comparison_v2/      # 전체 비교, Selective_Fusion_3, 누수·과적합 검증(final_audit/)
+└── src/                                   # 현재 비어 있음
 ```
+
+아래 파일은 용량 때문에 GitHub에 올리지 않았습니다(`.gitignore`의 `*.pt`).
+
+| 파일 | 용도 |
+|---|---|
+| `yolov8s-worldv2.pt` | 객체탐지 (YOLO-World v2) |
+| `yolo11n-pose.pt` | 자세추정 (YOLO11-pose) |
+| `weights/clip/ViT-B-32.pt` | YOLO-World 클래스 지정용 텍스트 인코더 |
+| `results/full_factorial_v4/*/*.pt` | 216회 학습의 체크포인트 (약 27GB) |
 
 ## 3. 설치 및 실행 방법
 
@@ -76,33 +82,36 @@ Python 버전은 `.python-version`(3.14), 패키지와 버전은 `pyproject.toml
 [uv 공식 설치 안내](https://docs.astral.sh/uv/getting-started/installation/)에 따라 uv를 설치한 뒤 실행합니다.
 
 ```bash
-git clone <repository-url>
-cd <repository-name>
+git clone -b 현진 https://github.com/takkoyakki143/human-action-classification.git
+cd human-action-classification
 uv sync
 ```
 
 ### 데이터 준비 및 실행
 
-1. `action_dataset/` 폴더에 `metadata.csv`와 `images/train`, `images/val`, `images/test`를 준비합니다. 클래스별 하위 폴더가 없으므로 `metadata.csv`의 `image_path`와 `target_id`로 Dataset을 구성합니다. 클래스명·원본 파일명·경로는 모델 입력으로 사용하지 않습니다.
+1. `action_dataset/` 폴더에 `metadata.csv`, `class_mapping.csv`, `images/train`, `images/val`, `images/test`가 들어 있습니다. 클래스별 하위 폴더가 없으므로 `metadata.csv`의 `image_path`와 `target_id`로 Dataset을 구성합니다. 클래스명·원본 파일명·경로는 모델 입력으로 사용하지 않습니다.
 2. 프로젝트 폴더에 `yolov8s-worldv2.pt`, `yolo11n-pose.pt`를 두고, `weights/clip/`에 `ViT-B-32.pt`를 둡니다. 인터넷이 연결되어 있으면 처음 실행할 때 자동으로 내려받습니다.
-3. VS Code에서 Notebook을 열고 **Select Kernel**에서 프로젝트 **`.venv`의 Python 환경**을 선택합니다.
-4. 아래 순서대로 Notebook을 실행합니다.
+3. Notebook은 `notebooks/` 폴더에 있지만, 코드 안의 경로(`action_dataset/`, `results/` 등)는 **프로젝트 최상위 폴더 기준**으로 작성했습니다. VS Code 설정(`Ctrl + ,`)에서 **Jupyter: Notebook File Root**를 `${workspaceFolder}`로 바꾼 뒤 실행합니다. 이미 열려 있는 Notebook은 **Restart**로 커널을 다시 시작해야 적용됩니다.
+4. VS Code에서 Notebook을 열고 **Select Kernel**에서 프로젝트 **`.venv`의 Python 환경**을 선택합니다.
+5. 아래 순서대로 Notebook을 실행합니다. 팀 저장소 `main` 브랜치의 `experiments/`에는 같은 Notebook이 오른쪽 이름으로 올라가 있습니다(보기용).
 
-| 순서 | 파일 | 내용 |
-|---|---|---|
-| 1 | `01_EDA.ipynb` | 데이터 구성, 결측·중복, 클래스 분포, 분할 간 그룹 중복, 해상도·종횡비 확인 |
-| 2 | `02_Preprocessing.ipynb` | 전처리 6종 × 해상도 3종(18개 조합) 정의와 시각 비교, 입력 Tensor 검사 |
-| 3 | `03_Full_Experiment.ipynb` | 학습 전략 4종 × 전처리 6종 × 해상도 3종 × Seed 3종 = 216회 학습 |
-| 4 | `04_Full_Factorial_Analysis.ipynb` | Seed 평균 결과로 이후 실험의 기준 모델(Baseline) 설정 |
-| 5 | `05_Error_Analysis.ipynb` | Baseline의 클래스별 성능, Confusion Matrix, 반복 오분류 이미지 분석 |
-| 6 | `06_01_Object_Pose_Extraction.ipynb` | YOLO-World로 도구 5종 탐지, YOLO11-pose로 관절 17개 추출 |
-| 7 | `06_02_Feature_Engineering.ipynb` | 관절 각도·손목 위치·객체 크기 등 파생변수 30개 생성 |
-| 8 | `06_03_Feature_Fusion_Experiment.ipynb` | 이미지 특징 + 자세·객체 특징 결합(EXP01~05)과 Ablation(ABL01~05) 학습 |
-| 9 | `06_04_Ablation_Study.ipynb` | 특징 그룹별 효과와 제거 시 성능 변화 분석 |
-| 10 | `06_05_Improvement_Analysis.ipynb` | 개선 전후 오분류 변화, 추론 비용, 선정 기준 적용 |
-| 11 | `06_06_Selective_Fusion.ipynb` | Partial Fine-tuning 기준 선택적 Fusion(Protect_Arrow, Selective_Fusion) |
-| 12 | `06_07_Feature_Extraction_Fusion.ipynb` | 같은 Fusion 실험을 Feature Extraction 기준 모델에 적용 |
-| 13 | `06_08_Final_Comparison.ipynb` | 26개 조건 통합 비교, Selective_Fusion_3, 데이터 누수·과적합 검증 |
+| 순서 | 현진 브랜치 (`notebooks/`) | 팀 `main` (`experiments/`) | 내용 |
+|---|---|---|---|
+| 1 | `01_EDA.ipynb` | `01_eda_hyeonjin.ipynb` | 데이터 구성, 결측·중복, 클래스 분포, 분할 간 그룹 중복, 해상도·종횡비 확인 |
+| 2 | `02_Preprocessing.ipynb` | `02_preprocessing_hyeonjin.ipynb` | 전처리 6종 × 해상도 3종(18개 조합) 정의와 시각 비교, 입력 Tensor 검사 |
+| 3 | `03_Full_Experiment.ipynb` | `03_full_experiment_hyeonjin.ipynb` | 학습 전략 4종 × 전처리 6종 × 해상도 3종 × Seed 3종 = 216회 학습 |
+| 4 | `04_Full_Factorial_Analysis.ipynb` | `04_full_factorial_analysis_hyeonjin.ipynb` | Seed 평균 결과로 이후 실험의 기준 모델(Baseline) 설정 |
+| 5 | `05_Error_Analysis.ipynb` | `05_error_analysis_hyeonjin.ipynb` | Baseline의 클래스별 성능, Confusion Matrix, 반복 오분류 이미지 분석 |
+| 6 | `06_01_Object_Pose_Extraction.ipynb` | `06_01_object_pose_extraction_hyeonjin.ipynb` | YOLO-World로 도구 5종 탐지, YOLO11-pose로 관절 17개 추출 |
+| 7 | `06_02_Feature_Engineering.ipynb` | `06_02_feature_engineering_hyeonjin.ipynb` | 관절 각도·손목 위치·객체 크기 등 파생변수 30개 생성 |
+| 8 | `06_03_Feature_Fusion_Experiment.ipynb` | `06_03_feature_fusion_experiment_hyeonjin.ipynb` | 이미지 특징 + 자세·객체 특징 결합(EXP01~05)과 Ablation(ABL01~05) 학습 |
+| 9 | `06_04_Ablation_Study.ipynb` | `06_04_ablation_study_hyeonjin.ipynb` | 특징 그룹별 효과와 제거 시 성능 변화 분석 |
+| 10 | `06_05_Improvement_Analysis.ipynb` | `06_05_improvement_analysis_hyeonjin.ipynb` | 개선 전후 오분류 변화, 추론 비용, 선정 기준 적용 |
+| 11 | `06_06_Selective_Fusion.ipynb` | `06_06_selective_fusion_hyeonjin.ipynb` | Partial Fine-tuning 기준 선택적 Fusion(Protect_Arrow, Selective_Fusion) |
+| 12 | `06_07_Feature_Extraction_Fusion.ipynb` | `06_07_feature_extraction_fusion_hyeonjin.ipynb` | 같은 Fusion 실험을 Feature Extraction 기준 모델에 적용 |
+| 13 | `06_08_Final_Comparison.ipynb` | `06_08_final_comparison_hyeonjin.ipynb` | 26개 조건 통합 비교, Selective_Fusion_3, 데이터 누수·과적합 검증 |
+
+`06_03`, `06_07`, `06_08`은 `results/full_factorial_v4/`의 체크포인트(`.pt`)를 불러오므로, 다시 실행하려면 `03`을 먼저 실행해 체크포인트를 만들어야 합니다.
 
 `03_Full_Experiment.ipynb`는 Smoke Test(전략별 2 Epoch)를 먼저 확인한 뒤, `RUN_FULL = True`로 바꾼 셀만 따로 실행합니다. 이미 완료한 조합은 건너뛰며, 결과 폴더에는 약 29GB 이상의 여유 공간이 필요합니다. 각 실험의 설정, 실행 GPU, 라이브러리 버전, `metadata.csv`의 SHA256은 `results/full_factorial_v4/<실험명>/config.json`에 기록했습니다.
 
@@ -110,17 +119,17 @@ uv sync
 
 | 작업 구분 | 수행한 작업 | 근거 자료 |
 |---|---|---|
-| 데이터 분석 | 2,031장의 결측·중복과 클래스 분포를 확인했습니다. 분할 간 같은 그룹이 섞이지 않았는지 검사하고, Train·Validation 800장의 해상도와 종횡비를 분석했습니다. | `01_EDA.ipynb` |
-| 전처리 설계 | Resize, Padding, CenterCrop, ZoomCrop, Crop+Resize, Crop+Padding 6종을 224·256·320 해상도로 구현하고, 18개 조합의 입력 Tensor를 검사했습니다. | `02_Preprocessing.ipynb`, `03_Full_Experiment.ipynb` STEP 5~7 |
-| 모델 학습 및 비교 | ResNet18 학습 전략 4종의 전체 조합 216회를 30 Epoch씩 학습하고, 15 / 30 / 30+Early Stopping 시점의 결과 648개를 기록했습니다. | `03_Full_Experiment.ipynb`, `04_Full_Factorial_Analysis.ipynb` |
-| 오류 분석 | Baseline의 3개 Seed 예측 480건에서 클래스별 성능과 혼동 쌍, 3개 Seed 모두에서 틀린 이미지를 확인했습니다. | `05_Error_Analysis.ipynb` |
+| 데이터 분석 | 2,031장의 결측·중복과 클래스 분포를 확인했습니다. 분할 간 같은 그룹이 섞이지 않았는지 검사하고, Train·Validation 800장의 해상도와 종횡비를 분석했습니다. | `01_eda_hyeonjin.ipynb` |
+| 전처리 설계 | Resize, Padding, CenterCrop, ZoomCrop, Crop+Resize, Crop+Padding 6종을 224·256·320 해상도로 구현하고, 18개 조합의 입력 Tensor를 검사했습니다. | `02_preprocessing_hyeonjin.ipynb`, `03_full_experiment_hyeonjin.ipynb` STEP 5~7 |
+| 모델 학습 및 비교 | ResNet18 학습 전략 4종의 전체 조합 216회를 30 Epoch씩 학습하고, 15 / 30 / 30+Early Stopping 시점의 결과 648개를 기록했습니다. | `03_full_experiment_hyeonjin.ipynb`, `04_full_factorial_analysis_hyeonjin.ipynb` |
+| 오류 분석 | Baseline의 3개 Seed 예측 480건에서 클래스별 성능과 혼동 쌍, 3개 Seed 모두에서 틀린 이미지를 확인했습니다. | `05_error_analysis_hyeonjin.ipynb` |
 | 특징 추출 및 결합 | 사전학습된 YOLO-World와 YOLO11-pose로 도구·관절 정보를 추출해 파생변수 30개를 만들었습니다. ResNet18의 512차원 이미지 특징과 결합한 Logistic Regression 10종을 학습했습니다. | `06_01`~`06_04` |
 | 개선 실험 및 선정 | 기존 모델과 결합 모델의 예측을 클래스별로 다르게 적용하는 선택적 Fusion을 비교하고, 두 기준 모델(Partial Fine-tuning, Feature Extraction)에 같은 조건으로 적용했습니다. | `06_05`~`06_08` |
-| 검증 | 분할 간 ID·경로·그룹·파일 해시 중복, 결측치 처리·표준화 통계의 Train 전용 학습 여부, Train–Validation 성능 차이를 검사했습니다. | `06_08_Final_Comparison.ipynb` — 데이터 누수 검증 |
+| 검증 | 분할 간 ID·경로·그룹·파일 해시 중복, 결측치 처리·표준화 통계의 Train 전용 학습 여부, Train–Validation 성능 차이를 검사했습니다. | `06_08_final_comparison_hyeonjin.ipynb` — 데이터 누수 검증 |
 
 ## 5. 문제 해결 과정
 
-### 5-1. 데이터 살펴보기 (`01_EDA`)
+### 5-1. 데이터 살펴보기 (`01_eda`)
 
 #### 데이터 구성
 
@@ -165,7 +174,7 @@ Train과 Validation은 클래스별 80장, 20장으로 균형이 맞습니다. T
 
 자전거·승마·보트·활쏘기는 도구가 크게 보이지만, 달리기·점프·프리스비는 비슷한 야외 배경에서 사람 자세로 구분해야 하는 경우가 많았습니다. 프리스비는 원반이 작게 찍힌 사진도 있었습니다.
 
-### 5-2. 전처리 설계 (`02_Preprocessing`)
+### 5-2. 전처리 설계 (`02_preprocessing`)
 
 이미지 크기 조절 방식 6종 × 해상도 3종 = 18개 조합을 만들었습니다. 모든 Resize는 bilinear이고, Train과 Validation에 같은 전처리를 적용했습니다. 증강은 사용하지 않았습니다.
 
@@ -303,9 +312,9 @@ Train 640장으로 처음부터 학습한 Scratch는 F1 0.5를 넘기 어려웠�
 
 *2위는 1위와 같은 학습 기록의 30+Early Stopping 조건(같은 체크포인트)이라 표에서 생략했습니다.*
 
-상위 10개 조건이 모두 0.919~0.924 안에 있어, Validation 160장 기준으로 1~2장 차이입니다. `04_Full_Factorial_Analysis.ipynb`에서는 이후 오류 분석과 개선 실험의 기준 모델(Baseline)을 **Partial Fine-tuning, CenterCrop 320, 15 Epoch**로 정했습니다(F1 0.921 ± 0.003, 학습 1.3분).
+상위 10개 조건이 모두 0.919~0.924 안에 있어, Validation 160장 기준으로 1~2장 차이입니다. `04_full_factorial_analysis_hyeonjin.ipynb`에서는 이후 오류 분석과 개선 실험의 기준 모델(Baseline)을 **Partial Fine-tuning, CenterCrop 320, 15 Epoch**로 정했습니다(F1 0.921 ± 0.003, 학습 1.3분).
 
-### 5-4. 오류 분석 (`05_Error_Analysis`)
+### 5-4. 오류 분석 (`05_error_analysis`)
 
 Baseline 3개 Seed의 Validation 예측 480건(160장 × 3)을 분석했습니다.
 
@@ -687,9 +696,9 @@ Feature Extraction 기준 결합 모델들이 Partial Fine-tuning 기준 모델�
 
 ### 최종 결과 및 해석
 
-- **최종 후보:** Feature Extraction(ZoomCrop 320, 30 Epoch) 기반 Selective_Fusion_3을 Validation Macro F1 기준으로 선정했습니다. 최종 Test 평가는 `06_09_Final_Test_Evaluation.ipynb`에서 진행합니다.
+- **최종 후보:** Feature Extraction(ZoomCrop 320, 30 Epoch) 기반 Selective_Fusion_3을 Validation Macro F1 기준으로 선정했습니다.
 - **결과의 의미:** 이미지 특징만으로 구분하기 어려웠던 달리기(+12.0%p)와 프리스비(+8.5%p)가 사전학습 YOLO의 자세·도구 정보를 더했을 때 가장 크게 개선되었습니다. 같은 특징이라도 `fc`만 학습한 Feature Extraction 기준에서 효과가 더 컸습니다.
-- **근거 자료:** `06_08_Final_Comparison.ipynb`의 Selective_Fusion_3 비교와 데이터 누수 검증, `results/feature_fusion_comparison_v2/`의 결과표를 참고합니다.
+- **근거 자료:** `06_08_final_comparison_hyeonjin.ipynb`의 Selective_Fusion_3 비교와 데이터 누수 검증, `results/feature_fusion_comparison_v2/`의 결과표를 참고합니다.
 
 ## 7. 한계 및 배운 점
 
